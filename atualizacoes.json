@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T12:00:07-03:00",
+  "gerado_em": "2026-11-30T13:58:26-03:00",
   "versao": "2.0",
   "revisao_radar": "30 nov/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-11-30T11:59:37-03:00"
+        "verificado_em": "2026-11-30T13:57:56-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [Errno 104] Connection reset by peer>",
-        "verificado_em": "2026-11-30T11:59:48-03:00"
+        "verificado_em": "2026-11-30T13:58:07-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-11-30T11:59:50-03:00"
+        "verificado_em": "2026-11-30T13:58:10-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-11-30T11:59:52-03:00"
+        "verificado_em": "2026-11-30T13:58:12-03:00"
       }
     ]
   },
@@ -124,8 +124,7 @@
       "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81300/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
-      "resumo": "O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81300/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
-      "novo": true
+      "resumo": "O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81300/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/"
     },
     {
       "data": "30/11/2026",
@@ -185,74 +184,17 @@
     },
     {
       "data": "28/11/2026",
-      "titulo": "CBS na base do ICMS: ganhar a ação não é ganhar o caixa",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/cbs-na-base-do-icms-ganhar-a-acao-nao-e-ganhar-o-caixa/",
-      "resumo": "Por Matheus Bueno Direto ao ponto: A partir de 2027, quando a CBS passa a ser efetivamente cobrada, os Estados […] O post CBS na base do ICMS: ganhar a ação não é ganhar o caixa apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "28/11/2026",
       "titulo": "IRRF sobre aluguel: como calcular com dois proprietários",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/",
       "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash Empresa que aluga imóvel de mais de um proprietário deve calcular o IRRF por beneficiário. Veja como conferir contrato, rateio e pagamentos. Leia mais em https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/"
     },
     {
-      "data": "27/11/2026",
-      "titulo": "Condomínios terão modelo simplificado para emissão de notas fiscais com IBS/CBS",
+      "data": "28/11/2026",
+      "titulo": "CBS na base do ICMS: ganhar a ação não é ganhar o caixa",
       "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/iva/condominios-terao-modelo-simplificado-para-emissao-de-notas-fiscais-com-ibs-cbs/",
-      "resumo": "Por Redação A Receita Federal e o Comitê Gestor do IBS (Imposto sobre Bens e Serviços) disseram nesta 6ª feira […] O post Condomínios terão modelo simplificado para emissão de notas fiscais com IBS/CBS apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Denise Santos Bachiega assume cargo de gerente de tributos diretos na General Motors",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/como-anda-o-mercado/denise-santos-bachiega-assume-cargo-de-gerente-de-tributos-diretos-na-general-motors/",
-      "resumo": "Por Leonardo Alexandre, de São Paulo Denise Santos Bachiega assumiu o cargo de direct tax manager (gerente de tributos diretos) […] O post Denise Santos Bachiega assume cargo de gerente de tributos diretos na General Motors apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Evento do Portal reúne 100 pessoas para debater efeitos da reforma tributária na Zona Franca de Manaus",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/institucional-portal-reforma-tributaria/evento-do-portal-reune-100-pessoas-para-debater-efeitos-da-reforma-tributaria-na-zona-franca-de-manaus/",
-      "resumo": "Por Enzo Bernardes, de Brasília A implementação da reforma tributária exigirá mudanças nos processos internos, nos sistemas de gestão e […] O post Evento do Portal reúne 100 pessoas para debater efeitos da reforma tributária na Zona Franca de Manaus apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Apuração assistida da CBS exige controle das empresas e não substitui trabalho fiscal, diz CEO",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/apuracao-assistida-da-cbs-exige-controle-das-empresas-e-nao-substitui-trabalho-fiscal-diz-ceo/",
-      "resumo": "Por Enzo Bernardes, de Brasília A apuração assistida da CBS (Contribuição sobre Bens e Serviços) não dispensará as empresas de […] O post Apuração assistida da CBS exige controle das empresas e não substitui trabalho fiscal, diz CEO apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Reforma tributária exige prioridade para higienização de dados cadastrais, diz especialista",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/reforma-tributaria-exige-prioridade-para-higienizacao-de-dados-cadastrais-diz-especialista/",
-      "resumo": "Por Enzo Bernardes, de Brasília A higienização dos dados cadastrais deve ser uma das primeiras medidas adotadas pelas empresas na […] O post Reforma tributária exige prioridade para higienização de dados cadastrais, diz especialista apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Reforma tributária é oportunidade para a Zona Franca, diz presidente do Centro da Indústria do Amazonas",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/reforma-tributaria-e-oportunidade-para-a-zona-franca-diz-presidente-do-centro-da-industria-do-amazonas/",
-      "resumo": "Por Enzo Bernardes, de Brasília O presidente do Cieam (Centro da Indústria do Estado do Amazonas), Lúcio Flavio, considera que […] O post Reforma tributária é oportunidade para a Zona Franca, diz presidente do Centro da Indústria do Amazonas apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Futuro ministro da Fazenda já elogiou reforma tributária: “Frescor e modernidade”",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/futuro-ministro-da-fazenda-ja-elogiou-reforma-tributaria-frescor-e-modernidade/",
-      "resumo": "Por Redação Presidente do Conselho de Administração do Bradesco e futuro ministro da Fazenda, Luiz Carlos Trabuco Cappi, elogiou em […] O post Futuro ministro da Fazenda já elogiou reforma tributária: “Frescor e modernidade” apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "url": "https://www.reformatributaria.com/opiniao/cbs-na-base-do-icms-ganhar-a-acao-nao-e-ganhar-o-caixa/",
+      "resumo": "Por Matheus Bueno Direto ao ponto: A partir de 2027, quando a CBS passa a ser efetivamente cobrada, os Estados […] O post CBS na base do ICMS: ganhar a ação não é ganhar o caixa apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "27/11/2026",
@@ -274,6 +216,56 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81179/safs-e-associacoes-diferencas-na-tributacao-dos-clubes/",
       "resumo": "Entenda como a reforma tributária afeta SAFs e associações esportivas e quais fatores fiscais, financeiros e de governança pesam na escolha. Leia mais em https://www.contabeis.com.br/noticias/81179/safs-e-associacoes-diferencas-na-tributacao-dos-clubes/"
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "DANFE digital: quando a impressão pode ser dispensada em SP?",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81242/danfe-digital-quando-a-impressao-pode-ser-dispensada-em-sp/",
+      "resumo": "Sefaz-SP esclarece em quais operações o DANFE eletrônico pode substituir a versão impressa durante o transporte de mercadorias. Leia mais em https://www.contabeis.com.br/noticias/81242/danfe-digital-quando-a-impressao-pode-ser-dispensada-em-sp/",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Condomínios terão modelo simplificado para emissão de notas fiscais com IBS/CBS",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/iva/condominios-terao-modelo-simplificado-para-emissao-de-notas-fiscais-com-ibs-cbs/",
+      "resumo": "Por Redação A Receita Federal e o Comitê Gestor do IBS (Imposto sobre Bens e Serviços) disseram nesta 6ª feira […] O post Condomínios terão modelo simplificado para emissão de notas fiscais com IBS/CBS apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Denise Santos Bachiega assume cargo de gerente de tributos diretos na General Motors",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/como-anda-o-mercado/denise-santos-bachiega-assume-cargo-de-gerente-de-tributos-diretos-na-general-motors/",
+      "resumo": "Por Leonardo Alexandre, de São Paulo Denise Santos Bachiega assumiu o cargo de direct tax manager (gerente de tributos diretos) […] O post Denise Santos Bachiega assume cargo de gerente de tributos diretos na General Motors apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Evento do Portal reúne 100 pessoas para debater efeitos da reforma tributária na Zona Franca de Manaus",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/institucional-portal-reforma-tributaria/evento-do-portal-reune-100-pessoas-para-debater-efeitos-da-reforma-tributaria-na-zona-franca-de-manaus/",
+      "resumo": "Por Enzo Bernardes, de Brasília A implementação da reforma tributária exigirá mudanças nos processos internos, nos sistemas de gestão e […] O post Evento do Portal reúne 100 pessoas para debater efeitos da reforma tributária na Zona Franca de Manaus apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Apuração assistida da CBS exige controle das empresas e não substitui trabalho fiscal, diz CEO",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/apuracao-assistida-da-cbs-exige-controle-das-empresas-e-nao-substitui-trabalho-fiscal-diz-ceo/",
+      "resumo": "Por Enzo Bernardes, de Brasília A apuração assistida da CBS (Contribuição sobre Bens e Serviços) não dispensará as empresas de […] O post Apuração assistida da CBS exige controle das empresas e não substitui trabalho fiscal, diz CEO apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Reforma tributária exige prioridade para higienização de dados cadastrais, diz especialista",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/reforma-tributaria-exige-prioridade-para-higienizacao-de-dados-cadastrais-diz-especialista/",
+      "resumo": "Por Enzo Bernardes, de Brasília A higienização dos dados cadastrais deve ser uma das primeiras medidas adotadas pelas empresas na […] O post Reforma tributária exige prioridade para higienização de dados cadastrais, diz especialista apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Reforma tributária é oportunidade para a Zona Franca, diz presidente do Centro da Indústria do Amazonas",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/reforma-tributaria-e-oportunidade-para-a-zona-franca-diz-presidente-do-centro-da-industria-do-amazonas/",
+      "resumo": "Por Enzo Bernardes, de Brasília O presidente do Cieam (Centro da Indústria do Estado do Amazonas), Lúcio Flavio, considera que […] O post Reforma tributária é oportunidade para a Zona Franca, diz presidente do Centro da Indústria do Amazonas apareceu primeiro em Portal Reforma Tributária ."
     }
   ],
   "nts_criticas_lucro_real": [
