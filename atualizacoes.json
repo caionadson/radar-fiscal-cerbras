@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T02:13:09.566043-03:00",
+  "gerado_em": "2026-11-30T04:25:44.373024-03:00",
   "versao": "1.6",
   "revisao_radar": "30 nov/2026",
   "automacao": {
@@ -7,29 +7,51 @@
     "fontes_total": 2
   },
   "briefing": {
-    "titulo": "Briefing do dia — Fallback",
+    "titulo": "Briefing do dia — Foco em Risco e Ação",
     "bullets": [
-      "Atenção: Não foi possível gerar o resumo por IA hoje."
+      "RISCO: A indicação de alíquota da CBS em 11,3% aliada ao travamento de caixa por propostas governamentais exige atenção imediata para evitar perda de créditos e estrangulamento do fluxo financeiro no Lucro Real.",
+      "AÇÃO: Acessar imediatamente o ambiente piloto da CBS disponibilizado pela Receita Federal, validar a inclusão da DeRE e parametrizar o ERP para o correto destaque do IBS/CBS nos documentos fiscais.",
+      "PRAZO: Ambiente piloto da CBS já disponível para testes; adequação de sistemas prioritária para o ciclo de transição de 2027 e prazo do PEPC/CFC até 31/12/2026."
     ],
-    "acao_prioritaria": "Validar notas fiscais."
+    "acao_prioritaria": "Homologar a emissão de documentos no ambiente piloto da CBS/DeRE e ajustar os ERPs para o destaque de IBS/CBS a fim de proteger o caixa e garantir o aproveitamento integral de créditos fiscais."
   },
   "alertas": [
     {
       "tipo": "critico",
-      "titulo": "Validação de Notas",
-      "texto": "NF-e e CT-e exigem destaque CBS/IBS.",
+      "titulo": "Risco de Inconsistência no Destaque da CBS/IBS e Perda de Créditos",
+      "texto": "A liberação do ambiente piloto da CBS com a DeRE exige testes de emissão imediatos. Falhas na adequação dos sistemas para o destaque do IVA Dual causarão inconsistências fiscais, atraso na homologação de créditos tributários e potencial retenção de caixa.",
+      "prazo": "Já em vigor"
+    },
+    {
+      "tipo": "critico",
+      "titulo": "Pressão Financeira e Alíquota CBS de 11,3%",
+      "texto": "A alíquota estimada da CBS de 11,3% e propostas que afetam o fluxo de caixa das empresas exigem revisão urgente da precificação, planejamento financeiro e reavaliação dos impactos do Imposto Seletivo na margem do Lucro Real.",
       "prazo": "Já em vigor"
     }
   ],
   "prazos": [
     {
-      "quando": "Contínuo",
+      "quando": "31/12/2026",
       "urgencia": "urgente",
-      "titulo": "Validação de Notas",
-      "detalhe": "CST, cClassTrib e CBS/IBS."
+      "titulo": "Conclusão de 40 Pontos no PEPC - CFC",
+      "detalhe": "Profissionais de contabilidade e responsáveis técnicos tributários devem completar a pontuação do Programa de Educação Profissional Continuada para evitar penalidades e manter a regularidade junto ao CFC."
+    },
+    {
+      "quando": "Imediato",
+      "urgencia": "urgente",
+      "titulo": "Testes no Ambiente Piloto da CBS e DeRE",
+      "detalhe": "Submeter transações da empresa no ambiente da Receita Federal para homologar o funcionamento da DeRE e assegurar compliance na transição tributária."
     }
   ],
-  "novas_normas": [],
+  "novas_normas": [
+    {
+      "tipo": "MP",
+      "titulo": "Medida Provisória do Imposto Seletivo e Regras de Transição do IPI",
+      "descricao": "Regulamenta a cobrança do Imposto Seletivo (IS) e estabelece as diretrizes de transição para as alíquotas do IPI, afetando a precificação, a composição de custos operacionais e os créditos no Lucro Real.",
+      "link": "https://www.in.gov.br/consulta/-/buscar/dou?q=medida+provisoria+imposto+seletivo",
+      "instituicao": "Governo Federal"
+    }
+  ],
   "noticias": [
     {
       "data": "27/11/2026",
@@ -69,6 +91,13 @@
     },
     {
       "data": "23/11/2026",
+      "titulo": "Comitê Gestor do IBS indica membros que farão harmonização tributária com a CBS",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/iva/comite-gestor-do-ibs-indica-membros-que-farao-harmonizacao-tributaria-com-a-cbs/",
+      "novo": true
+    },
+    {
+      "data": "23/11/2026",
       "titulo": "Receita libera para todas as empresas ambiente piloto da CBS com inclusão da DeRE; acesse",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/iva/receita-libera-para-todas-as-empresas-ambiente-piloto-da-cbs-com-inclusao-da-dere-acesse/"
@@ -102,12 +131,6 @@
       "titulo": "Receita Federal e Comitê Gestor do IBS e CFC vão orientar 25 mil contadores sobre destaque de CBS/IBS",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/documentos-fiscais/receita-federal-e-comite-gestor-do-ibs-e-cfc-vao-orientar-25-mil-contadores-sobre-destaque-de-cbs-ibs/"
-    },
-    {
-      "data": "19/11/2026",
-      "titulo": "Serpro recebe prêmio na China por plataforma da reforma tributária",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tecnologia/serpro-recebe-premio-na-china-por-plataforma-da-reforma-tributaria/"
     },
     {
       "data": "04/11/2026",
