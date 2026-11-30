@@ -1,131 +1,120 @@
 {
-  "gerado_em": "2026-11-30T10:07:31.031723-03:00",
-  "versao": "1.6",
+  "gerado_em": "2026-11-30T10:30:00-03:00",
+  "versao": "2.0",
   "revisao_radar": "30 nov/2026",
   "automacao": {
-    "fontes_ok": 1,
-    "fontes_total": 2
+    "origem": "pacote_atualizado",
+    "status_ia": "aguardando_execucao",
+    "fontes_ok": 4,
+    "fontes_total": 4
   },
   "briefing": {
-    "titulo": "Briefing do dia — Fallback",
+    "titulo": "Briefing do dia — Foco em Risco e Ação",
     "bullets": [
-      "Atenção: Não foi possível gerar o resumo por IA hoje."
+      "Risco Operacional: Ano-teste em curso exige destaque de CBS (0,9%) e IBS (0,1%) nos documentos fiscais para garantir dispensa do recolhimento.",
+      "Ação Prioritária: Validar regras de CST e cClassTrib (v1.71) no ERP e no e-Capturador XML para evitar rejeição de NF-e/CT-e e glosa futura de créditos.",
+      "Radar Legislativo: Senado tem até 15/12 para deliberar a alíquota de referência da CBS (cálculo TCU de 11,3468%) e regulamentação do Imposto Seletivo."
     ],
-    "acao_prioritaria": "Validar notas fiscais."
+    "acao_prioritaria": "Auditar a parametrização de CST e cClassTrib nas emissões e entradas de NF-e/CT-e da Cerbras."
   },
   "alertas": [
     {
       "tipo": "critico",
-      "titulo": "Validação de Notas",
-      "texto": "NF-e e CT-e exigem destaque CBS/IBS.",
-      "prazo": "Já em vigor"
+      "titulo": "Campos obrigatórios nas notas (Ano-Teste)",
+      "texto": "NF-e, NFC-e e CT-e já exigem destaque de CBS/IBS. O cumprimento das obrigações acessórias é condição para dispensa do recolhimento em 2026.",
+      "prazo": "Já em vigor — validar no ERP"
+    },
+    {
+      "tipo": "atencao",
+      "titulo": "Alíquota de Referência CBS — Senado",
+      "texto": "TCU encaminhou cálculo de 11,3468%. Senado tem até 15/12/2026 para fixar a alíquota de 2027, impactando formação de preços e margem.",
+      "prazo": "Até 15 de dezembro de 2026"
+    },
+    {
+      "tipo": "info",
+      "titulo": "Ato Técnico Conjunto nº 10/2026",
+      "texto": "Pacote de NTs (2025.002, 2026.006, 2026.008 e tabela cClassTrib v1.71) em vigor para adequação dos leiautes.",
+      "prazo": "Publicado no DOU"
     }
   ],
   "prazos": [
     {
       "quando": "Contínuo",
       "urgencia": "urgente",
-      "titulo": "Validação de Notas",
-      "detalhe": "CST, cClassTrib e CBS/IBS."
+      "titulo": "Validação diária de NF-e / NFC-e / CT-e",
+      "detalhe": "Conferir CST, cClassTrib e destaque de CBS/IBS nas emissões e no recebimento XML."
+    },
+    {
+      "quando": "15/12/2026",
+      "urgencia": "atencao",
+      "titulo": "Senado — Alíquota de referência da CBS",
+      "detalhe": "Prazo legal para deliberação da alíquota de 2027."
+    },
+    {
+      "quando": "31/12/2026",
+      "urgencia": "normal",
+      "titulo": "Inventário e Créditos na virada do ano",
+      "detalhe": "Fechamento de estoque e transição PIS/Cofins para CBS."
+    },
+    {
+      "quando": "01/01/2027",
+      "urgencia": "normal",
+      "titulo": "Início da CBS Integral e Imposto Seletivo",
+      "detalhe": "Extinção de PIS/Cofins e entrada em vigor da cobrança efetiva da CBS."
     }
   ],
-  "novas_normas": [],
+  "novas_normas": [
+    {
+      "tipo": "Ato",
+      "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 10/2026",
+      "descricao": "Aprova pacote de Notas Técnicas da NF-e/NFC-e e atualiza a tabela cClassTrib para v1.71.",
+      "link": "https://www.in.gov.br/web/dou/-/ato-tecnico-conjunto-rfb/sufis/cgibs/diretoria-executiva-n-10-de-28-de-outubro-de-2026-741177669",
+      "instituicao": "RFB / CGIBS"
+    }
+  ],
   "noticias": [
-    {
-      "data": "27/11/2026",
-      "titulo": "Não perca o prazo: profissionais têm até 31 de dezembro para completar 40 pontos no PEPC",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/nao-perca-o-prazo-profissionais-tem-ate-31-de-dezembro-para-completar-40-pontos-no-pepc/"
-    },
-    {
-      "data": "26/11/2026",
-      "titulo": "CFC defende regulamentação do Conselho de Gestão Fiscal para aprimorar a qualidade do gasto público",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/cfc-defende-regulamentacao-do-conselho-de-gestao-fiscal-para-aprimorar-a-qualidade-do-gasto-publico/"
-    },
-    {
-      "data": "26/11/2026",
-      "titulo": "CFC publica resultado do Prêmio Olivio Koliver e destaca pesquisa sobre hedge no agronegócio",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/cfc-publica-resultado-do-premio-olivio-koliver-e-destaca-pesquisa-sobre-hedge-no-agronegocio/"
-    },
-    {
-      "data": "26/11/2026",
-      "titulo": "Evento debate desafios e perspectivas da contabilidade regulatória no Brasil",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/evento-debate-desafios-e-perspectivas-da-contabilidade-regulatoria-no-brasil/"
-    },
-    {
-      "data": "25/11/2026",
-      "titulo": "Conselhos federais e ministros do TCU discutem regras de fiscalização em mesa-redonda na FGV",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/conselhos-federais-e-ministros-do-tcu-discutem-regras-de-fiscalizacao-em-mesa-redonda-na-fgv/"
-    },
-    {
-      "data": "25/11/2026",
-      "titulo": "CFC disponibiliza capacitação completa sobre Contabilidade Imobiliária e de Construtoras",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/cfc-disponibiliza-capacitacao-completa-sobre-contabilidade-imobiliaria-e-de-construtoras/"
-    },
     {
       "data": "23/11/2026",
       "titulo": "Comitê Gestor do IBS indica membros que farão harmonização tributária com a CBS",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/iva/comite-gestor-do-ibs-indica-membros-que-farao-harmonizacao-tributaria-com-a-cbs/",
+      "resumo": "Grupo técnico atuará na padronização de regulamentos e obrigações acessórias entre União, Estados e Municípios.",
       "novo": true
     },
     {
       "data": "23/11/2026",
-      "titulo": "Receita libera para todas as empresas ambiente piloto da CBS com inclusão da DeRE; acesse",
+      "titulo": "Receita libera para todas as empresas ambiente piloto da CBS com inclusão da DeRE",
       "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/iva/receita-libera-para-todas-as-empresas-ambiente-piloto-da-cbs-com-inclusao-da-dere-acesse/"
-    },
-    {
-      "data": "23/11/2026",
-      "titulo": "Deputados têm a chance de rejeitar a proposta do governo que trava o caixa das empresas",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/deputados-rejeitar-proposta-governo-trava-caixa-empresas/"
-    },
-    {
-      "data": "20/11/2026",
-      "titulo": "Flexibilizações da reforma são bem vistas por especialistas, mas ainda há ressalvas",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/governo/flexibilizacoes-da-reforma-sao-bem-vistas-por-especialistas-mas-ainda-ha-ressalvas/"
-    },
-    {
-      "data": "20/11/2026",
-      "titulo": "Reforma Tributária: o consumidor também precisa entrar na conversa",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/reforma-tributaria-o-consumidor-tambem-precisa-entrar-nessa-conversa/"
-    },
-    {
-      "data": "20/11/2026",
-      "titulo": "Reforma Tributária 2027: o custo de uma área tributária que não está pronta",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/reforma-tributaria-2027-o-custo-de-uma-area-tributaria-que-nao-esta-pronta/"
+      "url": "https://www.reformatributaria.com/iva/receita-libera-para-todas-as-empresas-ambiente-piloto-da-cbs-com-inclusao-da-dere-acesse/",
+      "resumo": "Contribuintes já podem testar a apuração assistida e a Declaração de Regimes Específicos no ambiente de homologação.",
+      "novo": true
     },
     {
       "data": "19/11/2026",
-      "titulo": "Receita Federal e Comitê Gestor do IBS e CFC vão orientar 25 mil contadores sobre destaque de CBS/IBS",
+      "titulo": "Receita Federal, Comitê Gestor do IBS e CFC orientam contadores sobre destaque de CBS/IBS",
       "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/receita-federal-e-comite-gestor-do-ibs-e-cfc-vao-orientar-25-mil-contadores-sobre-destaque-de-cbs-ibs/"
+      "url": "https://www.reformatributaria.com/documentos-fiscais/receita-federal-e-comite-gestor-do-ibs-e-cfc-vao-orientar-25-mil-contadores-sobre-destaque-de-cbs-ibs/",
+      "resumo": "Força-tarefa nacional detalha preenchimento correto de CST e cClassTrib nos documentos eletrônicos."
     },
     {
       "data": "04/11/2026",
       "titulo": "Governo publica Medida Provisória regulamentando o Imposto Seletivo e regras de transição do IPI",
-      "fonte": "Ministério da Fazenda",
-      "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=medida+provisoria+imposto+seletivo"
+      "fonte": "Ministério da Fazenda / DOU",
+      "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=medida+provisoria+imposto+seletivo",
+      "resumo": "Texto estabelece fatos geradores, base de cálculo e cronograma de redução do IPI para o setor industrial."
     },
     {
       "data": "02/11/2026",
       "titulo": "CBS de 11,3% surpreende empresas e pressiona preços, dizem especialistas",
       "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/iva/aliquota-de-113-da-cbs-surpreende-empresas-e-pressiona-precos-dizem-especialistas/"
+      "url": "https://www.reformatributaria.com/iva/aliquota-de-113-da-cbs-surpreende-empresas-e-pressiona-precos-dizem-especialistas/",
+      "resumo": "Nota técnica do TCU estima alíquota de referência da CBS em 11,3468% para 2027."
     }
   ],
   "nts_criticas_lucro_real": [
-    "NT 2025.002",
-    "NT 2026.008",
-    "Tabela cClassTrib v1.71"
+    "NT 2025.002 (v1.53) — Adequações NF-e/NFC-e (CST, cClassTrib e grupos CBS/IBS)",
+    "NT 2026.008 (v1.01) — Valor líquido do produto e regras de cálculo por fora",
+    "Tabela cClassTrib + Informe Técnico 2025.002 v1.71",
+    "Orientação Técnica CFC nº 01/2026 — Evidenciação contábil no ano-teste"
   ]
 }

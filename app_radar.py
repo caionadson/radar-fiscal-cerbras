@@ -1,229 +1,72 @@
 #!/usr/bin/env python3
 """
-Aplicativo Radar Fiscal Cerbras
---------------------------------
-Interface local para editar conteúdo, checar fontes oficiais,
-gerar atualizacoes.json e abrir o dashboard.
+Aplicativo Local — Radar Fiscal Cerbras
+---------------------------------------
+Painel administrativo local para:
+- Visualizar o dashboard (index.html)
+- Rodar o robô de coleta RSS + análise por IA localmente
+- Editar manualmente briefing, alertas, prazos, normas e notícias
+- Gerar/salvar atualizacoes.json
 
 Uso:
   python3 app_radar.py
   # Abre http://127.0.0.1:8765
-
-Só usa biblioteca padrão do Python (sem pip).
 """
 
 from __future__ import annotations
 
 import json
-import re
+import os
 import threading
-import urllib.error
-import urllib.request
 import webbrowser
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timedelta, timezone
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import urlparse
+
+import atualizar_radar as motor
 
 DIR = Path(__file__).resolve().parent
-HTML_RADAR = DIR / "radar-fiscal-cerbras.html"
+HTML_RADAR = DIR / "index.html"
 JSON_PATH = DIR / "atualizacoes.json"
 HOST = "127.0.0.1"
 PORT = 8765
 BRT = timezone(timedelta(hours=-3))
-USER_AGENT = "Mozilla/5.0 (compatible; RadarFiscalCerbrasApp/1.0)"
-
-URLS_MONITORADAS = [
-    {
-        "id": "portal_rt",
-        "url": "https://www.reformatributaria.com/",
-        "label": "Portal da Reforma Tributária",
-    },
-    {
-        "id": "rfb_curso_rtc",
-        "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/curso",
-        "label": "RFB — Curso RTC",
-    },
-    {
-        "id": "mf_portal",
-        "url": "https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria",
-        "label": "Ministério da Fazenda",
-    },
-    {
-        "id": "nfe_portal",
-        "url": "https://www.nfe.fazenda.gov.br",
-        "label": "Portal NF-e",
-    },
-    {
-        "id": "cfc",
-        "url": "https://cfc.org.br",
-        "label": "CFC",
-    },
-]
-
-DEFAULT_DATA = {
-    "gerado_em": "",
-    "versao": "1.1",
-    "revisao_radar": "",
-    "briefing": {
-        "titulo": "Briefing do dia — 2 minutos",
-        "bullets": [
-            "Ano-teste em curso: CBS 0,9% + IBS 0,1% com destaque nas notas; sem recolhimento se obrigações forem cumpridas.",
-            "Senado até 15/12: alíquota de referência da CBS (cálculo TCU 11,3%) ainda não fixada — impacto direto em preço e margem 2027.",
-            "NTs críticas ativas: NT 2025.002, 2026.008 e tabela cClassTrib definem leiaute e créditos — prioridade de validação no emissor.",
-        ],
-        "acao_prioritaria": (
-            "Validar se NF-e/NFC-e/CT-e da Cerbras estão saindo com CST e cClassTrib corretos "
-            "e se o time fiscal/contábil já leu a Orientação Técnica CFC 01/2026."
-        ),
-    },
-    "alertas": [
-        {
-            "tipo": "atencao",
-            "titulo": "Alíquota CBS — Senado",
-            "texto": "TCU enviou cálculo de 11,3%. Senado tem até 15/12 para fixar a alíquota de referência de 2027.",
-            "prazo": "15 de dezembro de 2026",
-        },
-        {
-            "tipo": "critico",
-            "titulo": "Campos obrigatórios nas notas",
-            "texto": "NF-e, NFC-e e CT-e já exigem destaque de CBS/IBS. NFS-e (maioria) desde 01/10/2026.",
-            "prazo": "Já em vigor — validar na Cerbras",
-        },
-        {
-            "tipo": "info",
-            "titulo": "Ato Técnico Conjunto nº 10/2026",
-            "texto": "Pacote de NTs (2025.002, 2026.006, 2026.008, cClassTrib v1.71) aprovado em 28/10.",
-            "prazo": "Publicado no DOU · 29/10/2026",
-        },
-    ],
-    "prazos": [
-        {
-            "quando": "Contínuo",
-            "urgencia": "urgente",
-            "titulo": "Validação diária de NF-e / NFC-e / CT-e",
-            "detalhe": "CST, cClassTrib e destaque de CBS/IBS",
-        },
-        {
-            "quando": "15/12/2026",
-            "urgencia": "normal",
-            "titulo": "Senado — alíquota de referência da CBS",
-            "detalhe": "Prazo para deliberar o cálculo do TCU (11,3468%)",
-        },
-        {
-            "quando": "31/12/2026",
-            "urgencia": "normal",
-            "titulo": "Estoque e créditos na virada do ano",
-            "detalhe": "Inventário e análise de crédito presumido de CBS",
-        },
-        {
-            "quando": "01/01/2027",
-            "urgencia": "normal",
-            "titulo": "Início da CBS integral",
-            "detalhe": "PIS/Cofins extintos; CBS com alíquota de referência",
-        },
-    ],
-    "noticias": [
-        {
-            "data": "02/11/2026",
-            "titulo": "CBS de 11,3% surpreende empresas e pressiona preços, dizem especialistas",
-            "fonte": "Portal da Reforma Tributária",
-            "url": "https://www.reformatributaria.com/iva/aliquota-de-113-da-cbs-surpreende-empresas-e-pressiona-precos-dizem-especialistas/",
-        },
-        {
-            "data": "28/10/2026",
-            "titulo": "TCU propõe CBS de 11,3% em 2027 (11,3468%)",
-            "fonte": "Portal da Reforma Tributária",
-            "url": "https://www.reformatributaria.com/iva/urgente-novo-tributo-cbs-sera-de-1123-em-2027-propoe-tcu/",
-        },
-        {
-            "data": "30/10/2026",
-            "titulo": "NT 2026.005 atualiza leiautes de DF-e para o Simples Nacional",
-            "fonte": "Portal da Reforma Tributária",
-            "url": "https://www.reformatributaria.com/documentos-fiscais/reforma-tributaria-nota-tecnica-atualiza-leiautes-de-documentos-fiscais-para-o-simples-nacional/",
-        },
-        {
-            "data": "27/10/2026",
-            "titulo": "MP do Imposto Seletivo “provavelmente” sai esta semana, diz Fazenda",
-            "fonte": "Portal da Reforma Tributária",
-            "url": "https://www.reformatributaria.com/impostoseletivo/mp-do-imposto-seletivo-provavelmente-sai-esta-semana-diz-ministro-da-fazenda/",
-        },
-    ],
-    "nts_criticas_lucro_real": [
-        "NT 2025.002 — Adequações NF-e/NFC-e (CST, cClassTrib, destaque CBS/IBS)",
-        "NT 2026.008 — Valor líquido do produto (lógica por fora a partir de 2027)",
-        "Tabela cClassTrib + Informe Técnico 2025.002 v1.71",
-        "Orientação Técnica CFC nº 01/2026 — aspectos contábeis no ano-teste",
-    ],
-}
 
 
 def agora_brt() -> datetime:
     return datetime.now(BRT)
 
 
-def revisao_label() -> str:
-    meses = {
-        1: "jan", 2: "fev", 3: "mar", 4: "abr", 5: "mai", 6: "jun",
-        7: "jul", 8: "ago", 9: "set", 10: "out", 11: "nov", 12: "dez",
-    }
-    d = agora_brt()
-    return f"{d.day:02d} {meses[d.month]}/{d.year}"
-
-
 def load_data() -> dict:
     if JSON_PATH.exists():
         try:
             return json.loads(JSON_PATH.read_text(encoding="utf-8"))
-        except Exception:
+        except Exception:  # noqa: BLE001
             pass
-    data = json.loads(json.dumps(DEFAULT_DATA))
-    data["gerado_em"] = agora_brt().isoformat(timespec="seconds")
-    data["revisao_radar"] = revisao_label()
-    return data
+    return {
+        "gerado_em": agora_brt().isoformat(timespec="seconds"),
+        "versao": "2.0",
+        "revisao_radar": motor.revisao_label(),
+        "automacao": {"origem": "app_radar", "status_ia": "manual", "fontes_ok": 0, "fontes_total": 0},
+        "briefing": motor.BRIEFING_PADRAO,
+        "alertas": motor.ALERTAS_PADRAO,
+        "prazos": motor.PRAZOS_PADRAO,
+        "novas_normas": [],
+        "noticias": motor.FONTES_FIXAS_BASELINE,
+        "nts_criticas_lucro_real": motor.NTS_CRITICAS,
+    }
 
 
 def save_data(data: dict) -> None:
     data["gerado_em"] = agora_brt().isoformat(timespec="seconds")
-    data["revisao_radar"] = data.get("revisao_radar") or revisao_label()
-    data["versao"] = data.get("versao") or "1.1"
+    data["revisao_radar"] = data.get("revisao_radar") or motor.revisao_label()
+    data["versao"] = "2.0"
     JSON_PATH.write_text(
-        json.dumps(data, ensure_ascii=False, indent=2) + "\n",
+        json.dumps(data, ensure_ascii=False, indent=2) + "
+",
         encoding="utf-8",
     )
-
-
-def fetch_title(url: str, timeout: int = 15) -> tuple[bool, str]:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            html = resp.read().decode(resp.headers.get_content_charset() or "utf-8", errors="replace")
-        m = re.search(r"<title[^>]*>(.*?)</title>", html, re.I | re.S)
-        if m:
-            title = re.sub(r"\s+", " ", m.group(1)).strip()
-            title = re.sub(r"&[#\w]+;", " ", title)
-            return True, title[:120]
-        return True, "(sem título)"
-    except Exception as exc:  # noqa: BLE001
-        return False, str(exc)[:120]
-
-
-def checar_fontes() -> list[dict]:
-    out = []
-    for item in URLS_MONITORADAS:
-        ok, info = fetch_title(item["url"])
-        out.append(
-            {
-                "id": item["id"],
-                "label": item["label"],
-                "url": item["url"],
-                "ok": ok,
-                "titulo_pagina": info if ok else None,
-                "erro": None if ok else info,
-                "verificado_em": agora_brt().isoformat(timespec="seconds"),
-            }
-        )
-    return out
 
 
 def admin_page() -> bytes:
@@ -234,17 +77,21 @@ def admin_page() -> bytes:
     noticias = data.get("noticias") or []
     alertas = data.get("alertas") or []
     prazos = data.get("prazos") or []
+    normas = data.get("novas_normas") or []
+    automacao = data.get("automacao") or {}
 
     noticias_json = json.dumps(noticias, ensure_ascii=False)
     alertas_json = json.dumps(alertas, ensure_ascii=False)
     prazos_json = json.dumps(prazos, ensure_ascii=False)
+    normas_json = json.dumps(normas, ensure_ascii=False)
+    tem_api_key = bool((os.environ.get("GEMINI_API_KEY") or "").strip())
 
     html = f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>App Radar Fiscal · Cerbras</title>
+  <title>Painel Admin · Radar Fiscal Cerbras</title>
   <style>
     :root {{
       --verde: #00A651;
@@ -270,45 +117,57 @@ def admin_page() -> bytes:
       justify-content: space-between;
       align-items: center;
       gap: 0.75rem;
+      position: sticky;
+      top: 0;
+      z-index: 20;
     }}
     header h1 {{ font-size: 1.15rem; font-weight: 600; }}
-    header p {{ font-size: 0.8rem; opacity: 0.85; }}
+    header p {{ font-size: 0.8rem; opacity: 0.88; }}
     .actions {{ display: flex; flex-wrap: wrap; gap: 0.5rem; }}
     .btn {{
       border: none;
       border-radius: 8px;
       padding: 0.55rem 0.9rem;
-      font-size: 0.85rem;
+      font-size: 0.83rem;
       font-weight: 600;
       cursor: pointer;
       font-family: inherit;
+      transition: 0.15s;
     }}
+    .btn:hover {{ transform: translateY(-1px); }}
     .btn-primary {{ background: #fff; color: var(--verde-escuro); }}
-    .btn-secondary {{ background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.35); }}
-    .btn-ok {{ background: var(--verde); color: #fff; }}
-    .btn:disabled {{ opacity: 0.6; cursor: wait; }}
-    main {{ max-width: 960px; margin: 0 auto; padding: 1.25rem 1rem 3rem; }}
+    .btn-secondary {{ background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.35); }}
+    .btn-ai {{ background: #FFD54F; color: #1A1A1A; }}
+    .btn:disabled {{ opacity: 0.6; cursor: wait; transform: none; }}
+    main {{ max-width: 1000px; margin: 0 auto; padding: 1.25rem 1rem 3rem; }}
     .status {{
       background: #fff;
       border: 1px solid var(--borda);
       border-radius: 10px;
-      padding: 0.85rem 1rem;
+      padding: 0.9rem 1rem;
       margin-bottom: 1rem;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: var(--cinza);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
     }}
     .status strong {{ color: var(--verde-escuro); }}
     .card {{
       background: #fff;
       border: 1px solid var(--borda);
       border-radius: 12px;
-      padding: 1.1rem 1.2rem;
+      padding: 1.15rem 1.25rem;
       margin-bottom: 1rem;
     }}
     .card h2 {{
-      font-size: 0.95rem;
+      font-size: 0.98rem;
       color: var(--verde-escuro);
       margin-bottom: 0.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
     }}
     label {{
       display: block;
@@ -326,85 +185,94 @@ def admin_page() -> bytes:
       font-size: 0.88rem;
       font-family: inherit;
     }}
-    textarea {{ min-height: 90px; resize: vertical; }}
+    textarea {{ min-height: 85px; resize: vertical; }}
     .row {{ display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }}
     @media (max-width: 700px) {{ .row {{ grid-template-columns: 1fr; }} }}
     .item {{
       border: 1px dashed var(--borda);
       border-radius: 8px;
-      padding: 0.75rem;
-      margin-bottom: 0.55rem;
+      padding: 0.8rem;
+      margin-bottom: 0.6rem;
       background: #FAFBFA;
     }}
-    .item-actions {{ margin-top: 0.45rem; }}
-    .item-actions button {{
-      font-size: 0.75rem;
-      padding: 0.3rem 0.55rem;
-      margin-right: 0.35rem;
-    }}
-    .btn-danger {{ background: #FFEBEE; color: #C62828; border: none; border-radius: 6px; cursor: pointer; }}
-    .btn-add {{ background: #E8F5E9; color: var(--verde-escuro); border: none; border-radius: 6px; cursor: pointer; padding: 0.4rem 0.7rem; font-size: 0.8rem; font-weight: 600; }}
+    .item-actions {{ margin-top: 0.5rem; }}
+    .btn-danger {{ background: #FFEBEE; color: #C62828; border: none; border-radius: 6px; cursor: pointer; padding: 0.3rem 0.6rem; font-size: 0.75rem; font-weight: 600; }}
+    .btn-add {{ background: #E8F5E9; color: var(--verde-escuro); border: none; border-radius: 6px; cursor: pointer; padding: 0.45rem 0.75rem; font-size: 0.8rem; font-weight: 600; }}
     .toast {{
       position: fixed; bottom: 1.25rem; right: 1.25rem;
       background: var(--verde-escuro); color: #fff;
-      padding: 0.75rem 1rem; border-radius: 10px;
+      padding: 0.75rem 1.1rem; border-radius: 10px;
       font-size: 0.85rem; display: none; z-index: 50;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.18);
     }}
     .toast.show {{ display: block; }}
-    .fontes {{ font-size: 0.8rem; }}
+    .fontes {{ font-size: 0.82rem; padding-left: 1.1rem; }}
     .fontes li {{ margin: 0.35rem 0; }}
     .ok {{ color: #2E7D32; }}
     .falha {{ color: #C62828; }}
+    .pill {{ font-size: 0.72rem; padding: 0.15rem 0.5rem; border-radius: 99px; background: #E8F5E9; color: var(--verde-escuro); font-weight: 600; }}
+    .pill.warn {{ background: #FFF8E1; color: #E65100; }}
     footer {{ text-align: center; font-size: 0.75rem; color: var(--cinza); padding: 1rem; }}
   </style>
 </head>
 <body>
   <header>
     <div>
-      <h1>App Radar Fiscal · Cerbras</h1>
-      <p>Edite o conteúdo, atualize fontes e abra o dashboard</p>
+      <h1>Radar Fiscal · Cerbras (Painel de Controle)</h1>
+      <p>Gerencie o JSON, rode a coleta RSS + IA e visualize o dashboard</p>
     </div>
     <div class="actions">
-      <button class="btn btn-secondary" onclick="window.open('/radar','_blank')">Abrir dashboard</button>
-      <button class="btn btn-secondary" id="btnFontes" onclick="checarFontes()">Checar fontes</button>
-      <button class="btn btn-primary" id="btnSalvar" onclick="salvar()">Salvar JSON</button>
+      <button class="btn btn-secondary" onclick="window.open('/radar','_blank')">Abrir Dashboard ↗</button>
+      <button class="btn btn-ai" id="btnRobo" onclick="rodarRobo()">🤖 Rodar Coleta + IA</button>
+      <button class="btn btn-secondary" id="btnFontes" onclick="checarFontes()">Checar Portais</button>
+      <button class="btn btn-primary" id="btnSalvar" onclick="salvar()">💾 Salvar JSON</button>
     </div>
   </header>
 
   <main>
-    <div class="status" id="statusBox">
-      Última geração: <strong id="stGerado">{data.get("gerado_em") or "—"}</strong>
-      · Revisão: <strong id="stRevisao">{data.get("revisao_radar") or "—"}</strong>
-      · Arquivo: <code>atualizacoes.json</code>
+    <div class="status">
+      <div>
+        Última geração: <strong id="stGerado">{data.get("gerado_em") or "—"}</strong>
+        · Revisão: <strong id="stRevisao">{data.get("revisao_radar") or "—"}</strong>
+      </div>
+      <div>
+        Status IA: <span class="pill {'warn' if automacao.get('status_ia','').startswith('fallback') else ''}" id="stIa">{automacao.get("status_ia") or "manual"}</span>
+        · Chave Gemini local: <strong>{"Configurada" if tem_api_key else "Não definida (use GEMINI_API_KEY)"}</strong>
+      </div>
     </div>
 
     <div class="card">
       <h2>⚡ Briefing do dia</h2>
-      <label>Bullets (um por linha)</label>
+      <label>Bullets (um por linha — use "Título: descrição" para destaque em negrito)</label>
       <textarea id="bullets">{bullets}</textarea>
       <label>Ação prioritária</label>
       <textarea id="acao" style="min-height:60px">{briefing.get("acao_prioritaria") or ""}</textarea>
-      <label>Rótulo de revisão (ex.: 03 nov/2026)</label>
+      <label>Rótulo de revisão (ex.: 30 nov/2026)</label>
       <input id="revisao" value="{data.get("revisao_radar") or ""}" />
     </div>
 
     <div class="card">
-      <h2>🚨 Alertas</h2>
+      <h2>🚨 Alertas de Risco</h2>
       <div id="listaAlertas"></div>
-      <button type="button" class="btn-add" onclick="addAlerta()">+ Alerta</button>
+      <button type="button" class="btn-add" onclick="addAlerta()">+ Adicionar Alerta</button>
     </div>
 
     <div class="card">
-      <h2>📅 Prazos</h2>
+      <h2>📅 Agenda de Prazos</h2>
       <div id="listaPrazos"></div>
-      <button type="button" class="btn-add" onclick="addPrazo()">+ Prazo</button>
+      <button type="button" class="btn-add" onclick="addPrazo()">+ Adicionar Prazo</button>
     </div>
 
     <div class="card">
-      <h2>📰 Notícias</h2>
+      <h2>📜 Novas Normas Captadas (MP, Lei, Decreto, NT, Ato)</h2>
+      <div id="listaNormas"></div>
+      <button type="button" class="btn-add" onclick="addNorma()">+ Adicionar Norma</button>
+    </div>
+
+    <div class="card">
+      <h2>📰 Notícias e Atualizações</h2>
       <div id="listaNoticias"></div>
-      <button type="button" class="btn-add" onclick="addNoticia()">+ Notícia</button>
+      <button type="button" class="btn-add" onclick="addNoticia()">+ Adicionar Notícia</button>
     </div>
 
     <div class="card">
@@ -414,25 +282,25 @@ def admin_page() -> bytes:
     </div>
 
     <div class="card">
-      <h2>🔗 Monitoramento de fontes</h2>
-      <p style="font-size:0.8rem;color:var(--cinza);margin-bottom:0.5rem;">Clique em “Checar fontes” para testar os portais oficiais.</p>
-      <ul class="fontes" id="listaFontes"><li>Ainda não verificado nesta sessão.</li></ul>
+      <h2>🔗 Status dos Portais Monitorados</h2>
+      <ul class="fontes" id="listaFontes"><li>Clique em “Checar Portais” para testar disponibilidade.</li></ul>
     </div>
   </main>
 
-  <footer>Feito por Caio Nadson · Radar Fiscal Cerbras · App local (só Python padrão)</footer>
+  <footer>Radar Fiscal Cerbras · Painel Local · Caio Nadson</footer>
   <div class="toast" id="toast"></div>
 
   <script>
     let alertas = {alertas_json};
     let prazos = {prazos_json};
+    let normas = {normas_json};
     let noticias = {noticias_json};
 
     function toast(msg) {{
       const t = document.getElementById('toast');
       t.textContent = msg;
       t.classList.add('show');
-      setTimeout(() => t.classList.remove('show'), 2800);
+      setTimeout(() => t.classList.remove('show'), 3200);
     }}
 
     function esc(s) {{
@@ -491,13 +359,37 @@ def admin_page() -> bytes:
         </div>`).join('') || '<p style="font-size:0.85rem;color:#667085">Nenhum prazo.</p>';
     }}
 
+    function renderNormas() {{
+      const box = document.getElementById('listaNormas');
+      box.innerHTML = normas.map((n, i) => `
+        <div class="item">
+          <div class="row">
+            <div>
+              <label>Tipo (MP, Lei, Decreto, NT, IN, Ato)</label>
+              <input value="${{esc(n.tipo)}}" onchange="normas[${{i}}].tipo=this.value" />
+            </div>
+            <div>
+              <label>Instituição</label>
+              <input value="${{esc(n.instituicao)}}" onchange="normas[${{i}}].instituicao=this.value" />
+            </div>
+          </div>
+          <label>Título</label>
+          <input value="${{esc(n.titulo)}}" onchange="normas[${{i}}].titulo=this.value" />
+          <label>Descrição / Impacto no Lucro Real</label>
+          <textarea style="min-height:50px" onchange="normas[${{i}}].descricao=this.value">${{esc(n.descricao)}}</textarea>
+          <label>Link Oficial</label>
+          <input value="${{esc(n.link)}}" onchange="normas[${{i}}].link=this.value" />
+          <div class="item-actions"><button class="btn-danger" onclick="normas.splice(${{i}},1);renderNormas()">Remover</button></div>
+        </div>`).join('') || '<p style="font-size:0.85rem;color:#667085">Nenhuma norma dinâmica cadastrada.</p>';
+    }}
+
     function renderNoticias() {{
       const box = document.getElementById('listaNoticias');
       box.innerHTML = noticias.map((n, i) => `
         <div class="item">
           <div class="row">
             <div>
-              <label>Data</label>
+              <label>Data (DD/MM/AAAA)</label>
               <input value="${{esc(n.data)}}" onchange="noticias[${{i}}].data=this.value" />
             </div>
             <div>
@@ -513,32 +405,25 @@ def admin_page() -> bytes:
         </div>`).join('') || '<p style="font-size:0.85rem;color:#667085">Nenhuma notícia.</p>';
     }}
 
-    function addAlerta() {{
-      alertas.push({{ tipo: 'info', titulo: '', texto: '', prazo: '' }});
-      renderAlertas();
-    }}
-    function addPrazo() {{
-      prazos.push({{ quando: '', urgencia: 'normal', titulo: '', detalhe: '' }});
-      renderPrazos();
-    }}
-    function addNoticia() {{
-      noticias.push({{ data: '', titulo: '', fonte: '', url: '' }});
-      renderNoticias();
-    }}
+    function addAlerta() {{ alertas.unshift({{ tipo: 'info', titulo: '', texto: '', prazo: '' }}); renderAlertas(); }}
+    function addPrazo() {{ prazos.unshift({{ quando: '', urgencia: 'normal', titulo: '', detalhe: '' }}); renderPrazos(); }}
+    function addNorma() {{ normas.unshift({{ tipo: 'NT', titulo: '', descricao: '', link: '', instituicao: 'RFB' }}); renderNormas(); }}
+    function addNoticia() {{ noticias.unshift({{ data: '', titulo: '', fonte: '', url: '', novo: true }}); renderNoticias(); }}
 
     function montarPayload() {{
-      const bullets = document.getElementById('bullets').value.split('\\n').map(s => s.trim()).filter(Boolean);
-      const nts = document.getElementById('nts').value.split('\\n').map(s => s.trim()).filter(Boolean);
+      const bullets = document.getElementById('bullets').value.split('\n').map(s => s.trim()).filter(Boolean);
+      const nts = document.getElementById('nts').value.split('\n').map(s => s.trim()).filter(Boolean);
       return {{
-        versao: '1.1',
+        versao: '2.0',
         revisao_radar: document.getElementById('revisao').value.trim(),
         briefing: {{
-          titulo: 'Briefing do dia — 2 minutos',
+          titulo: 'Briefing do dia — Foco em Risco e Ação',
           bullets,
           acao_prioritaria: document.getElementById('acao').value.trim()
         }},
         alertas,
         prazos,
+        novas_normas: normas,
         noticias,
         nts_criticas_lucro_real: nts
       }};
@@ -557,11 +442,28 @@ def admin_page() -> bytes:
         if (!resp.ok) throw new Error(data.erro || 'Falha ao salvar');
         document.getElementById('stGerado').textContent = data.gerado_em;
         document.getElementById('stRevisao').textContent = data.revisao_radar;
-        toast('atualizacoes.json salvo com sucesso');
+        toast('atualizacoes.json salvo com sucesso!');
       }} catch (e) {{
         toast('Erro: ' + e.message);
       }} finally {{
         btn.disabled = false;
+      }}
+    }}
+
+    async function rodarRobo() {{
+      const btn = document.getElementById('btnRobo');
+      btn.disabled = true;
+      btn.textContent = '⏳ Coletando RSS e IA...';
+      try {{
+        const resp = await fetch('/api/rodar_robo', {{ method: 'POST' }});
+        const data = await resp.json();
+        if (!resp.ok) throw new Error(data.erro || 'Falha na coleta');
+        toast('Coleta concluída! Recarregando painel...');
+        setTimeout(() => location.reload(), 900);
+      }} catch (e) {{
+        toast('Erro: ' + e.message);
+        btn.disabled = false;
+        btn.textContent = '🤖 Rodar Coleta + IA';
       }}
     }}
 
@@ -578,21 +480,18 @@ def admin_page() -> bytes:
             <strong>${{esc(m.label)}}</strong> — ${{m.ok ? 'OK · ' + esc(m.titulo_pagina) : 'FALHA · ' + esc(m.erro)}}
           </li>`
         ).join('');
-        if (data.gerado_em) {{
-          document.getElementById('stGerado').textContent = data.gerado_em;
-          document.getElementById('stRevisao').textContent = data.revisao_radar;
-        }}
-        toast('Fontes verificadas · JSON atualizado');
+        toast('Portais verificados!');
       }} catch (e) {{
         toast('Erro: ' + e.message);
       }} finally {{
         btn.disabled = false;
-        btn.textContent = 'Checar fontes';
+        btn.textContent = 'Checar Portais';
       }}
     }}
 
     renderAlertas();
     renderPrazos();
+    renderNormas();
     renderNoticias();
   </script>
 </body>
@@ -628,12 +527,11 @@ class Handler(SimpleHTTPRequestHandler):
             self._send(200, admin_page(), "text/html; charset=utf-8")
             return
 
-        if path == "/radar":
+        if path in ("/radar", "/index.html"):
             if not HTML_RADAR.exists():
-                self._json(404, {"erro": "radar-fiscal-cerbras.html não encontrado"})
+                self._json(404, {"erro": "index.html não encontrado na pasta"})
                 return
-            body = HTML_RADAR.read_bytes()
-            self._send(200, body, "text/html; charset=utf-8")
+            self._send(200, HTML_RADAR.read_bytes(), "text/html; charset=utf-8")
             return
 
         if path == "/atualizacoes.json":
@@ -642,7 +540,6 @@ class Handler(SimpleHTTPRequestHandler):
             self._send(200, raw, "application/json; charset=utf-8")
             return
 
-        # arquivos estáticos da pasta (css embutido no html, etc.)
         file_path = (DIR / path.lstrip("/")).resolve()
         if str(file_path).startswith(str(DIR)) and file_path.is_file():
             data = file_path.read_bytes()
@@ -669,42 +566,48 @@ class Handler(SimpleHTTPRequestHandler):
                 current = load_data()
                 current.update(payload)
                 current["automacao"] = current.get("automacao") or {}
-                current["automacao"]["origem"] = "app_radar"
+                current["automacao"]["origem"] = "app_radar_manual"
                 save_data(current)
-                self._json(
-                    200,
-                    {
-                        "ok": True,
-                        "gerado_em": current["gerado_em"],
-                        "revisao_radar": current["revisao_radar"],
-                    },
-                )
+                self._json(200, {
+                    "ok": True,
+                    "gerado_em": current["gerado_em"],
+                    "revisao_radar": current["revisao_radar"],
+                })
             except Exception as exc:  # noqa: BLE001
                 self._json(400, {"erro": str(exc)})
             return
 
+        if path == "/api/rodar_robo":
+            try:
+                resultado = motor.executar_atualizacao(
+                    json_path=JSON_PATH,
+                    usar_rss=True,
+                    origem="app_radar_robo",
+                )
+                self._json(200, {
+                    "ok": True,
+                    "gerado_em": resultado["gerado_em"],
+                    "status_ia": resultado["automacao"]["status_ia"],
+                })
+            except Exception as exc:  # noqa: BLE001
+                self._json(500, {"erro": str(exc)})
+            return
+
         if path == "/api/fontes":
             try:
-                monitoramento = checar_fontes()
+                monitoramento = motor.checar_fontes()
                 current = load_data()
-                current["automacao"] = {
-                    "origem": "app_radar",
-                    "fontes_ok": sum(1 for m in monitoramento if m["ok"]),
-                    "fontes_total": len(monitoramento),
-                    "monitoramento": monitoramento,
-                }
-                if not current.get("revisao_radar"):
-                    current["revisao_radar"] = revisao_label()
+                current["automacao"] = current.get("automacao") or {}
+                current["automacao"]["fontes_ok"] = sum(1 for m in monitoramento if m["ok"])
+                current["automacao"]["fontes_total"] = len(monitoramento)
+                current["automacao"]["monitoramento"] = monitoramento
                 save_data(current)
-                self._json(
-                    200,
-                    {
-                        "ok": True,
-                        "gerado_em": current["gerado_em"],
-                        "revisao_radar": current["revisao_radar"],
-                        "monitoramento": monitoramento,
-                    },
-                )
+                self._json(200, {
+                    "ok": True,
+                    "gerado_em": current["gerado_em"],
+                    "revisao_radar": current["revisao_radar"],
+                    "monitoramento": monitoramento,
+                })
             except Exception as exc:  # noqa: BLE001
                 self._json(500, {"erro": str(exc)})
             return
@@ -715,15 +618,14 @@ class Handler(SimpleHTTPRequestHandler):
 def main() -> None:
     if not JSON_PATH.exists():
         save_data(load_data())
-        print(f"Criado {JSON_PATH.name}")
 
     server = ThreadingHTTPServer((HOST, PORT), Handler)
     url = f"http://{HOST}:{PORT}/"
     print("=" * 56)
     print("  App Radar Fiscal · Cerbras")
-    print(f"  Painel:     {url}")
-    print(f"  Dashboard:  {url}radar")
-    print(f"  JSON:       {url}atualizacoes.json")
+    print(f"  Painel Admin: {url}")
+    print(f"  Dashboard:    {url}radar")
+    print(f"  JSON:         {url}atualizacoes.json")
     print("  Ctrl+C para encerrar")
     print("=" * 56)
 

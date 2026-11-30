@@ -38,7 +38,6 @@
     body.dark-mode .agenda-texto strong { color: #FFFFFF; }
     body.dark-mode .comentario-texto { color: #D0D0D0; }
     body.dark-mode .news-content h4 { color: #FFFFFF; }
-    body.dark-mode .material-card h4 { color: #FFFFFF; }
     body.dark-mode .curso-item h4 { color: #FFFFFF; }
     body.dark-mode .norma-item strong { color: #FFFFFF; }
     body.dark-mode .norma-item span { color: #D0D0D0; }
@@ -46,10 +45,9 @@
     body.dark-mode .glossario-item { background: #252525; border-left-color: #00A651; }
     body.dark-mode .glossario-item h4 { color: #FFF; }
     body.dark-mode .glossario-item p { color: #D0D0D0; }
-    
-    /* Calculadora Dark Mode */
     body.dark-mode .calc-input { background: #252525; color: #FFF; border-color: #444; }
     body.dark-mode .calc-resultado { background: #252525; border-color: #444; }
+    body.dark-mode .check-item { background: #252525; border-color: #333; }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--cinza-claro); color: var(--preto); line-height: 1.6; min-height: 100vh; transition: background 0.3s, color 0.3s; }
@@ -57,9 +55,8 @@
     a:hover { text-decoration: underline; }
 
     @keyframes fadeInUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes slideDown { from { opacity: 0; transform: translateY(-12px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes pulseSoft { 0%, 100% { box-shadow: 0 0 0 0 rgba(198, 40, 40, 0.35); } 50% { box-shadow: 0 0 0 8px rgba(198, 40, 40, 0); } }
-    @keyframes pulseNovo { 0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(0, 200, 83, 0.4); } 50% { transform: scale(1.05); box-shadow: 0 0 0 4px rgba(0, 200, 83, 0); } }
+    @keyframes pulseNovo { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 
     .animate-in { opacity: 0; animation: fadeInUp 0.55s ease forwards; }
@@ -69,27 +66,26 @@
     .animate-in.delay-4 { animation-delay: 0.32s; }
 
     header { background: linear-gradient(135deg, var(--preto) 0%, var(--cinza-escuro) 100%); color: #fff; padding: 1.25rem 2rem; position: sticky; top: 0; z-index: 100; border-bottom: 3px solid var(--verde-cerbras); }
-    body.dark-mode header { background: #000; }
     .header-inner { max-width: 1280px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
     .logo-text { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.5px; }
     .logo-text span { color: var(--verde-vibrante); }
     .header-title { text-align: center; flex: 1; }
     .header-title h1 { font-size: 1.15rem; font-weight: 600; }
     .header-title p { font-size: 0.8rem; opacity: 0.75; }
-    .header-actions { display: flex; align-items: center; gap: 0.75rem; }
+    .header-actions { display: flex; align-items: center; gap: 0.65rem; flex-wrap: wrap; }
     .status-badge { background: var(--verde-cerbras); color: white; font-size: 0.7rem; font-weight: 600; padding: 0.35rem 0.75rem; border-radius: 20px; text-transform: uppercase; }
-    
-    .btn-atualizar, .btn-tema { background: transparent; border: 1px solid rgba(255,255,255,0.4); color: white; font-size: 0.8rem; font-weight: 500; padding: 0.4rem 0.9rem; border-radius: 8px; cursor: pointer; display: flex; align-items: center; gap: 0.4rem; transition: 0.2s; }
+
+    .btn-atualizar, .btn-tema { background: transparent; border: 1px solid rgba(255,255,255,0.4); color: white; font-size: 0.8rem; font-weight: 500; padding: 0.4rem 0.85rem; border-radius: 8px; cursor: pointer; display: flex; align-items: center; gap: 0.4rem; transition: 0.2s; }
     .btn-atualizar:hover, .btn-tema:hover { background: rgba(255,255,255,0.12); border-color: var(--verde-vibrante); transform: translateY(-1px); }
 
     main { max-width: 1280px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
-    
-    .busca-container { margin-bottom: 1.5rem; position: relative; }
-    .busca-input { width: 100%; padding: 1rem 1rem 1rem 2.8rem; border-radius: var(--raio); border: 1px solid var(--borda); background: var(--branco); color: var(--preto); font-size: 0.95rem; box-shadow: var(--sombra); transition: 0.2s; }
-    .busca-input:focus { outline: none; border-color: var(--verde-cerbras); }
-    .busca-icon { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); font-size: 1.2rem; color: var(--cinza); }
 
-    .auto-refresh-info { background: var(--branco); border: 1px dashed var(--borda); border-radius: 8px; padding: 0.75rem 1rem; font-size: 0.8rem; color: var(--cinza); margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .busca-container { margin-bottom: 1.25rem; position: relative; }
+    .busca-input { width: 100%; padding: 0.95rem 1rem 0.95rem 2.8rem; border-radius: var(--raio); border: 1px solid var(--borda); background: var(--branco); color: var(--preto); font-size: 0.95rem; box-shadow: var(--sombra); transition: 0.2s; }
+    .busca-input:focus { outline: none; border-color: var(--verde-cerbras); }
+    .busca-icon { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); font-size: 1.15rem; color: var(--cinza); }
+
+    .auto-refresh-info { background: var(--branco); border: 1px dashed var(--borda); border-radius: 8px; padding: 0.7rem 1rem; font-size: 0.8rem; color: var(--cinza); margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 
     .alertas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 1.75rem; }
     .alerta { border-radius: var(--raio); padding: 1.15rem 1.25rem; display: flex; gap: 1rem; align-items: flex-start; box-shadow: var(--sombra); border: 1px solid transparent; }
@@ -101,32 +97,35 @@
     .alerta.critico h4 { color: var(--vermelho); }
     .alerta.atencao h4 { color: #E65100; }
     .alerta.info h4 { color: var(--azul); }
-    .alerta-conteudo p { font-size: 0.8rem; color: #444; margin-bottom: 0.35rem; }
+    .alerta-conteudo p { font-size: 0.82rem; color: #444; margin-bottom: 0.35rem; }
     .alerta-prazo { font-size: 0.75rem; font-weight: 600; }
     .alerta.critico .alerta-prazo { color: var(--vermelho); }
     .alerta.atencao .alerta-prazo { color: #E65100; }
     .alerta.info .alerta-prazo { color: var(--azul); }
 
-    .briefing { background: linear-gradient(135deg, #0B3D2E 0%, #00A651 100%); color: #fff; border-radius: var(--raio); padding: 1.25rem 1.4rem; margin-bottom: 1.25rem; box-shadow: 0 4px 20px rgba(0,166,81,0.25); }
-    .briefing-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.5rem; }
-    .briefing-header h2 { font-size: 1rem; font-weight: 600; }
-    .briefing-badge { background: rgba(255,255,255,0.2); font-size: 0.7rem; padding: 0.25rem 0.65rem; border-radius: 20px; font-weight: 500; }
-    .briefing ul { margin: 0; padding-left: 1.1rem; font-size: 0.88rem; line-height: 1.55; opacity: 0.95; }
-    .briefing li { margin-bottom: 0.35rem; }
-    .briefing-acao { margin-top: 0.85rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.25); font-size: 0.85rem; display: flex; align-items: flex-start; gap: 0.5rem; }
+    .briefing { background: linear-gradient(135deg, #0B3D2E 0%, #00A651 100%); color: #fff; border-radius: var(--raio); padding: 1.35rem 1.5rem; margin-bottom: 1.35rem; box-shadow: 0 4px 20px rgba(0,166,81,0.25); }
+    .briefing-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; flex-wrap: wrap; gap: 0.6rem; }
+    .briefing-header h2 { font-size: 1.05rem; font-weight: 600; }
+    .briefing-tools { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+    .briefing-badge { background: rgba(255,255,255,0.2); font-size: 0.72rem; padding: 0.25rem 0.7rem; border-radius: 20px; font-weight: 500; }
+    .btn-copiar { background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.4); color: #fff; font-size: 0.74rem; font-weight: 600; padding: 0.28rem 0.75rem; border-radius: 20px; cursor: pointer; transition: 0.2s; }
+    .btn-copiar:hover { background: rgba(255,255,255,0.3); }
+    .briefing ul { margin: 0; padding-left: 1.15rem; font-size: 0.9rem; line-height: 1.55; opacity: 0.96; }
+    .briefing li { margin-bottom: 0.4rem; }
+    .briefing-acao { margin-top: 0.9rem; padding-top: 0.8rem; border-top: 1px solid rgba(255,255,255,0.25); font-size: 0.86rem; display: flex; align-items: flex-start; gap: 0.5rem; }
 
-    .agenda { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--raio); padding: 1.15rem 1.25rem; margin-bottom: 1.25rem; }
+    .agenda { background: var(--branco); border: 1px solid var(--borda); border-radius: var(--raio); padding: 1.2rem 1.35rem; margin-bottom: 1.5rem; box-shadow: var(--sombra); }
     .agenda-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; }
-    .agenda-header h3 { font-size: 0.95rem; font-weight: 600; display: flex; align-items: center; gap: 0.4rem; }
+    .agenda-header h3 { font-size: 0.98rem; font-weight: 600; display: flex; align-items: center; gap: 0.4rem; }
     .agenda-list { list-style: none; }
     .agenda-item { display: flex; align-items: flex-start; gap: 0.85rem; padding: 0.65rem 0; border-bottom: 1px solid var(--borda); font-size: 0.85rem; }
     .agenda-item:last-child { border-bottom: none; }
-    .agenda-data { min-width: 72px; font-weight: 600; font-size: 0.75rem; color: var(--verde-escuro); background: rgba(0,166,81,0.08); padding: 0.3rem 0.5rem; border-radius: 6px; text-align: center; }
+    .agenda-data { min-width: 82px; font-weight: 600; font-size: 0.75rem; color: var(--verde-escuro); background: rgba(0,166,81,0.1); padding: 0.32rem 0.5rem; border-radius: 6px; text-align: center; }
     .agenda-data.urgente { background: #FFEBEE; color: #C62828; }
     .agenda-data.atencao { background: #FFF8E1; color: #E65100; }
     .agenda-texto { flex: 1; color: var(--preto); }
     .agenda-texto strong { display: block; font-size: 0.88rem; margin-bottom: 0.15rem; }
-    .agenda-texto span { font-size: 0.75rem; color: var(--cinza); }
+    .agenda-texto span { font-size: 0.78rem; color: var(--cinza); }
 
     .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 1.5rem; margin-bottom: 2rem; }
     .card { background: var(--branco); border-radius: var(--raio); padding: 1.5rem; box-shadow: var(--sombra); border: 1px solid var(--borda); }
@@ -138,11 +137,16 @@
     .span-8 { grid-column: span 8; }
     .span-12 { grid-column: span 12; }
 
+    @media (max-width: 960px) {
+      .span-4, .span-6, .span-8 { grid-column: span 12; }
+      .kpi-grid { grid-template-columns: repeat(2, 1fr) !important; }
+    }
+
     .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.75rem; }
     .kpi { background: var(--branco); border-radius: var(--raio); padding: 1.25rem; text-align: center; border: 1px solid var(--borda); box-shadow: var(--sombra); }
     .kpi-value { font-size: 1.75rem; font-weight: 700; color: var(--verde-cerbras); line-height: 1.2; }
-    .kpi-label { font-size: 0.8rem; color: var(--cinza); margin-top: 0.35rem; font-weight: 500; }
-    .kpi-sub { font-size: 0.7rem; color: var(--cinza); margin-top: 0.25rem; }
+    .kpi-label { font-size: 0.82rem; color: var(--cinza); margin-top: 0.35rem; font-weight: 500; }
+    .kpi-sub { font-size: 0.72rem; color: var(--cinza); margin-top: 0.25rem; }
 
     .chart-container { position: relative; width: 100%; height: 280px; }
     .chart-container.tall { height: 320px; }
@@ -156,34 +160,38 @@
     .timeline-year { font-weight: 700; color: var(--verde-escuro); font-size: 0.95rem; }
     .timeline-desc { font-size: 0.875rem; color: var(--cinza); margin-top: 0.2rem; }
 
-    /* Calculadora de Impacto */
-    .calc-input { width: 100%; border: 1px solid var(--borda); border-radius: 8px; padding: 0.65rem 0.85rem; font-size: 0.9rem; background: var(--branco); color: var(--preto); }
+    /* Calculadora Lucro Real */
+    .calc-grid-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+    @media (max-width: 550px) { .calc-grid-inputs { grid-template-columns: 1fr; } }
+    .calc-input { width: 100%; border: 1px solid var(--borda); border-radius: 8px; padding: 0.6rem 0.8rem; font-size: 0.9rem; background: var(--branco); color: var(--preto); }
     .calc-resultado { margin-top: 1rem; padding: 1rem; background: var(--cinza-claro); border-radius: 8px; border: 1px dashed var(--borda); }
-    .calc-linha { display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.85rem; }
-    .calc-linha:last-child { margin-bottom: 0; font-weight: 600; border-top: 1px solid var(--borda); padding-top: 0.5rem; }
+    .calc-linha { display: flex; justify-content: space-between; margin-bottom: 0.45rem; font-size: 0.84rem; }
+    .calc-linha:last-child { margin-bottom: 0; font-weight: 700; border-top: 1px solid var(--borda); padding-top: 0.55rem; font-size: 0.96rem; }
 
-    .news-list { display: flex; flex-direction: column; gap: 1rem; }
-    .news-item { display: flex; gap: 1rem; padding: 1rem; background: var(--cinza-claro); border-radius: 10px; }
+    .news-list { display: flex; flex-direction: column; gap: 0.85rem; }
+    .news-item { display: flex; gap: 1rem; padding: 0.95rem; background: var(--cinza-claro); border-radius: 10px; border: 1px solid transparent; transition: 0.2s; }
+    .news-item:hover { border-color: var(--verde-cerbras); }
     .news-item a { display: flex; gap: 1rem; width: 100%; text-decoration: none; color: inherit; }
     .news-date { flex-shrink: 0; width: 56px; text-align: center; font-size: 0.75rem; font-weight: 600; color: var(--verde-escuro); line-height: 1.3; }
     .news-date span { display: block; font-size: 1.25rem; font-weight: 700; }
-    .news-content h4 { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.25rem; line-height: 1.35; }
-    .news-source { font-size: 0.7rem; color: var(--verde-cerbras); font-weight: 500; margin-top: 0.35rem; }
-    .badge-novo { display: inline-flex; align-items: center; background: var(--verde-vibrante); color: #fff; font-size: 0.6rem; font-weight: 700; padding: 0.1rem 0.4rem; border-radius: 12px; text-transform: uppercase; letter-spacing: 0.5px; margin-right: 0.4rem; animation: pulseNovo 2s infinite; }
+    .news-content h4 { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.2rem; line-height: 1.35; }
+    .news-resumo { font-size: 0.78rem; color: var(--cinza); margin-top: 0.2rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .news-source { font-size: 0.72rem; color: var(--verde-cerbras); font-weight: 600; margin-top: 0.35rem; }
+    .badge-novo { display: inline-flex; align-items: center; background: var(--verde-vibrante); color: #fff; font-size: 0.6rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 12px; text-transform: uppercase; letter-spacing: 0.5px; margin-right: 0.4rem; animation: pulseNovo 2s infinite; }
 
     .fontes { display: flex; flex-wrap: wrap; gap: 0.6rem; }
-    .fonte { background: var(--cinza-claro); padding: 0.4rem 0.85rem; border-radius: 20px; font-size: 0.8rem; font-weight: 500; color: var(--cinza-escuro); border: 1px solid var(--borda); }
+    .fonte { background: var(--cinza-claro); padding: 0.45rem 0.85rem; border-radius: 20px; font-size: 0.8rem; font-weight: 500; color: var(--cinza-escuro); border: 1px solid var(--borda); }
     .fonte:hover { border-color: var(--verde-cerbras); color: var(--verde-escuro); text-decoration: none; }
 
     .tabs-section { background: var(--branco); border-radius: var(--raio); box-shadow: var(--sombra); border: 1px solid var(--borda); margin-bottom: 1.75rem; overflow: hidden; }
     .tabs-nav { display: flex; border-bottom: 1px solid var(--borda); background: var(--cinza-claro); flex-wrap: wrap; }
-    .tab-btn { flex: 1; min-width: 140px; padding: 0.95rem 1.25rem; border: none; background: transparent; font-size: 0.9rem; font-weight: 600; color: var(--cinza); cursor: pointer; border-bottom: 3px solid transparent; display: flex; align-items: center; justify-content: center; gap: 0.45rem; }
+    .tab-btn { flex: 1; min-width: 135px; padding: 0.95rem 1rem; border: none; background: transparent; font-size: 0.88rem; font-weight: 600; color: var(--cinza); cursor: pointer; border-bottom: 3px solid transparent; display: flex; align-items: center; justify-content: center; gap: 0.4rem; }
     .tab-btn:hover { color: var(--verde-escuro); background: rgba(0,166,81,0.06); }
     .tab-btn.active { color: var(--verde-escuro); background: var(--branco); border-bottom-color: var(--verde-cerbras); }
     .tab-panel { display: none; padding: 1.5rem; }
     .tab-panel.active { display: block; }
 
-    .artigo-item, .curso-item { display: flex; gap: 1rem; padding: 1.1rem 0; border-bottom: 1px solid var(--borda); align-items: flex-start; }
+    .artigo-item, .curso-item { display: flex; gap: 1rem; padding: 1.05rem 0; border-bottom: 1px solid var(--borda); align-items: flex-start; }
     .artigo-item:last-child, .curso-item:last-child { border-bottom: none; }
     .artigo-item a, .curso-item a { flex: 1; text-decoration: none; color: inherit; }
     .artigo-item h4, .curso-item h4 { font-size: 0.95rem; color: var(--preto); }
@@ -195,8 +203,15 @@
     .nt-criticas h4 { font-size: 0.95rem; font-weight: 600; color: #E65100; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.4rem; }
     .nt-criticas ul { margin: 0; padding-left: 1.15rem; font-size: 0.85rem; color: #444; }
     .nt-criticas li { margin-bottom: 0.45rem; }
-    .nt-criticas li strong { color: var(--preto); }
     .nt-criticas a { color: var(--verde-escuro); font-weight: 500; text-decoration: underline; }
+
+    /* Checklist Prontidão */
+    .progress-bar-wrap { background: var(--cinza-claro); border-radius: 99px; height: 12px; overflow: hidden; margin: 0.6rem 0 1.2rem; border: 1px solid var(--borda); }
+    .progress-bar-fill { background: linear-gradient(90deg, var(--verde-escuro), var(--verde-vibrante)); height: 100%; width: 0%; transition: width 0.35s ease; }
+    .check-item { display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.85rem 1rem; border: 1px solid var(--borda); border-radius: 10px; margin-bottom: 0.65rem; background: var(--cinza-claro); cursor: pointer; }
+    .check-item input[type="checkbox"] { width: 18px; height: 18px; margin-top: 0.2rem; accent-color: var(--verde-cerbras); cursor: pointer; }
+    .check-item.concluido { opacity: 0.68; }
+    .check-item.concluido strong { text-decoration: line-through; }
 
     .comentarios-lista { max-height: 320px; overflow-y: auto; margin-bottom: 1.25rem; display: flex; flex-direction: column; gap: 0.85rem; }
     .comentario { background: var(--cinza-claro); border-radius: 10px; padding: 0.9rem 1rem; border-left: 3px solid var(--verde-cerbras); }
@@ -204,26 +219,27 @@
     .comentario-autor { font-weight: 600; color: var(--verde-escuro); }
     .comentario-data { color: var(--cinza); font-size: 0.75rem; }
     .comentario-texto { font-size: 0.9rem; color: var(--preto); }
-    .comentario-form { display: flex; flex-direction: column; gap: 0.75rem; border-top: 1px solid var(--borda); padding-top: 0.5rem; }
-    .comentario-form input, .comentario-form textarea { font-size: 0.9rem; padding: 0.65rem 0.85rem; border: 1px solid var(--borda); border-radius: 8px; font-family: inherit; }
+    .comentario-form { display: flex; flex-direction: column; gap: 0.75rem; border-top: 1px solid var(--borda); padding-top: 0.75rem; }
+    .comentario-form input, .comentario-form textarea { font-size: 0.9rem; padding: 0.65rem 0.85rem; border: 1px solid var(--borda); border-radius: 8px; font-family: inherit; background: var(--branco); color: var(--preto); }
     .btn-comentar { align-self: flex-start; background: var(--verde-cerbras); color: white; border: none; padding: 0.55rem 1.2rem; border-radius: 8px; font-weight: 600; cursor: pointer; }
 
     .video-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-bottom: 1.25rem; }
+    @media (max-width: 768px) { .video-grid { grid-template-columns: 1fr; } }
     .video-card { background: var(--cinza-claro); border-radius: 10px; padding: 0.85rem; border: 1px solid var(--borda); }
     .video-embed { position: relative; width: 100%; padding-bottom: 56.25%; height: 0; border-radius: 10px; overflow: hidden; background: #000; }
     .video-embed iframe { position: absolute; width: 100%; height: 100%; border: 0; }
 
-    .glossario-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .glossario-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem; }
     .glossario-item { background: var(--cinza-claro); border-left: 4px solid var(--verde-cerbras); border-radius: 8px; padding: 1rem; }
-    .glossario-item h4 { font-size: 0.95rem; color: var(--verde-escuro); margin-bottom: 0.35rem; display: flex; align-items: center; gap: 0.4rem; }
-    .glossario-item p { font-size: 0.85rem; color: var(--preto); line-height: 1.4; }
+    .glossario-item h4 { font-size: 0.95rem; color: var(--verde-escuro); margin-bottom: 0.35rem; }
+    .glossario-item p { font-size: 0.85rem; color: var(--preto); line-height: 1.45; }
 
     @media print {
-      header, .auto-refresh-info, .btn-atualizar, .btn-tema, .btn-imprimir, footer, .tabs-section, .chart-container, canvas, .comentario-form, .status-badge { display: none !important; }
+      header, .auto-refresh-info, .busca-container, .btn-copiar, footer, .tabs-section, .chart-container, canvas, .status-badge { display: none !important; }
       body { background: white !important; font-size: 11pt; color: #000; }
       main { padding: 0 !important; max-width: 100% !important; }
       .briefing { background: #f5f5f5 !important; color: #000 !important; border: 1px solid #ccc; }
-      .card, .resumo, .agenda, .alerta, .kpi { box-shadow: none !important; border: 1px solid #ccc !important; break-inside: avoid; }
+      .card, .agenda, .alerta, .kpi { box-shadow: none !important; border: 1px solid #ccc !important; break-inside: avoid; }
     }
   </style>
 </head>
@@ -233,13 +249,13 @@
       <div class="logo-text">cer<span>bras</span></div>
       <div class="header-title">
         <h1>RADAR FISCAL</h1>
-        <p>Acompanhamento da Reforma Tributária · Lucro Real</p>
+        <p>Inteligência Tributária · Lucro Real & Reforma Tributária</p>
       </div>
       <div class="header-actions">
         <span class="status-badge" id="statusBadge">Atualizado</span>
-        <button class="btn-tema" onclick="toggleDarkMode()" title="Modo Escuro/Claro">🌓 Tema</button>
-        <button class="btn-atualizar" onclick="window.print()" title="Imprimir">🖨 Imprimir</button>
-        <button class="btn-atualizar" id="btnAtualizar" onclick="atualizarDashboard()" title="Recarregar">
+        <button class="btn-tema" onclick="toggleDarkMode()" title="Alternar Tema">🌓 Tema</button>
+        <button class="btn-atualizar" onclick="window.print()" title="Gerar PDF / Imprimir">🖨 Imprimir</button>
+        <button class="btn-atualizar" id="btnAtualizar" onclick="atualizarDashboard()" title="Recarregar Feed">
           <span id="btnIcon">↻</span> Atualizar
         </button>
       </div>
@@ -249,21 +265,24 @@
   <main>
     <div class="busca-container">
       <span class="busca-icon">🔍</span>
-      <input type="text" id="inputBusca" class="busca-input" placeholder="Buscar por palavra-chave (ex: MP do Imposto Seletivo, cClassTrib, NT 2026)..." onkeyup="filtrarConteudo()">
+      <input type="text" id="inputBusca" class="busca-input" placeholder="Filtrar notícias, normas e glossário (ex: cClassTrib, NT 2026, Imposto Seletivo, crédito)..." onkeyup="filtrarConteudo()">
     </div>
 
     <div class="auto-refresh-info">
-      <span><strong>Atualização automática:</strong> Feed: <span class="feed-status" id="feedStatus">carregando…</span></span>
-      <span style="font-size:0.75rem;">Última atualização: <span id="ultimaAtualizacao">—</span></span>
+      <span><strong>Status do Pipeline:</strong> Feed: <span id="feedStatus">carregando…</span> · Motor IA: <span id="iaStatus">—</span></span>
+      <span style="font-size:0.75rem;">Última leitura: <span id="ultimaAtualizacao">—</span></span>
     </div>
 
     <section class="briefing animate-in delay-1">
       <div class="briefing-header">
         <h2>⚡ Briefing do dia</h2>
-        <span class="briefing-badge">Carregando...</span>
+        <div class="briefing-tools">
+          <span class="briefing-badge">Carregando...</span>
+          <button class="btn-copiar" id="btnCopiarBriefing" onclick="copiarBriefingWhatsApp()">📋 Copiar Resumo Executivo</button>
+        </div>
       </div>
       <ul id="briefingLista">
-        <li>Buscando resumos inteligentes...</li>
+        <li>Carregando análise tributária...</li>
       </ul>
       <div class="briefing-acao" id="briefingAcao">
         <span>🎯</span>
@@ -274,7 +293,7 @@
     <div class="alertas-grid" id="containerAlertas"></div>
 
     <section class="agenda animate-in delay-2">
-      <div class="agenda-header"><h3>📅 Agenda de prazos</h3></div>
+      <div class="agenda-header"><h3>📅 Agenda de Prazos & Obrigações</h3></div>
       <ul class="agenda-list" id="containerPrazos"></ul>
     </section>
 
@@ -291,112 +310,120 @@
         <div class="chart-container tall"><canvas id="chartTransicao"></canvas></div>
       </div>
       <div class="card span-4 animate-in delay-4">
-        <div class="card-header"><h3><span class="icon">🔄</span> Comparativo</h3></div>
+        <div class="card-header"><h3><span class="icon">🔄</span> Comparativo Federal</h3></div>
         <div class="chart-container"><canvas id="chartComparativo"></canvas></div>
       </div>
-      <div class="card span-6 animate-in delay-5">
-        <div class="card-header"><h3><span class="icon">📊</span> Composição (2033)</h3></div>
+      <div class="card span-6">
+        <div class="card-header"><h3><span class="icon">📊</span> Composição IVA Dual (2033)</h3></div>
         <div class="chart-container"><canvas id="chartComposicao"></canvas></div>
       </div>
-      <div class="card span-6 animate-in delay-6">
+      <div class="card span-6">
         <div class="card-header"><h3><span class="icon">⏱️</span> Progresso da transição</h3></div>
         <div class="chart-container"><canvas id="chartProgresso"></canvas></div>
       </div>
     </div>
 
     <div class="grid">
-      <!-- NOVA CALCULADORA DE IMPACTO -->
-      <div class="card span-6 animate-in delay-4">
-        <div class="card-header"><h3><span class="icon">🧮</span> Simulador de Impacto (CBS vs PIS/Cofins)</h3></div>
-        <p style="font-size:0.8rem;color:var(--cinza);margin-bottom:1rem;">Simule o impacto na margem da Cerbras com a mudança de alíquota.</p>
-        
-        <div style="display:grid; gap:0.75rem;">
+      <!-- SIMULADOR DE IMPACTO LUCRO REAL -->
+      <div class="card span-6">
+        <div class="card-header"><h3><span class="icon">🧮</span> Simulador de Impacto (Lucro Real)</h3></div>
+        <p style="font-size:0.8rem;color:var(--cinza);margin-bottom:0.85rem;">Compare PIS/Cofins (9,25%) com a CBS (alíquota editável) considerando o crédito financeiro ampliado.</p>
+
+        <div class="calc-grid-inputs">
           <div>
-            <label style="font-size:0.75rem;font-weight:600;color:var(--cinza);margin-bottom:0.25rem;display:block;">Valor da Venda (R$)</label>
-            <input type="number" id="calcVenda" class="calc-input" placeholder="Ex: 100000" oninput="calcularImpacto()">
+            <label style="font-size:0.74rem;font-weight:600;color:var(--cinza);margin-bottom:0.2rem;display:block;">Receita de Vendas (R$)</label>
+            <input type="number" id="calcVenda" class="calc-input" placeholder="Ex: 500000" oninput="calcularImpacto()">
           </div>
           <div>
-            <label style="font-size:0.75rem;font-weight:600;color:var(--cinza);margin-bottom:0.25rem;display:block;">Custos/Insumos com Crédito (R$)</label>
-            <input type="number" id="calcCusto" class="calc-input" placeholder="Ex: 40000" oninput="calcularImpacto()">
+            <label style="font-size:0.74rem;font-weight:600;color:var(--cinza);margin-bottom:0.2rem;display:block;">Alíquota CBS Estimada (%)</label>
+            <input type="number" id="calcAliqCbs" class="calc-input" value="11.3" step="0.1" oninput="calcularImpacto()">
+          </div>
+          <div>
+            <label style="font-size:0.74rem;font-weight:600;color:var(--cinza);margin-bottom:0.2rem;display:block;">Insumos/Custos c/ Crédito Atual (R$)</label>
+            <input type="number" id="calcCusto" class="calc-input" placeholder="Ex: 220000" oninput="calcularImpacto()">
+          </div>
+          <div>
+            <label style="font-size:0.74rem;font-weight:600;color:var(--cinza);margin-bottom:0.2rem;display:block;">Despesas c/ Novo Crédito CBS (R$)</label>
+            <input type="number" id="calcDespesas" class="calc-input" placeholder="Ex: 60000 (energia, frete, TI)" oninput="calcularImpacto()">
           </div>
         </div>
 
         <div class="calc-resultado" id="calcResultado" style="display:none;">
           <div class="calc-linha">
-            <span>Imposto Hoje (PIS/Cofins 9,25%):</span>
-            <span id="calcHoje" style="color:var(--cinza);">R$ 0,00</span>
+            <span>Líquido Hoje (PIS/Cofins 9,25%):</span>
+            <span id="calcHoje">R$ 0,00</span>
           </div>
           <div class="calc-linha">
-            <span>Imposto Futuro (CBS 11,3%):</span>
-            <span id="calcFuturo" style="color:var(--vermelho);">R$ 0,00</span>
+            <span>Líquido Futuro (CBS <span id="lblAliqCbs">11,3</span>% c/ Crédito Amplo):</span>
+            <span id="calcFuturo">R$ 0,00</span>
           </div>
-          <div class="calc-linha" style="color:var(--verde-escuro); font-size:1rem;">
-            <span>Aumento na Carga:</span>
+          <div class="calc-linha" id="linhaResultadoFinal">
+            <span id="lblVariacao">Variação na Carga:</span>
             <span id="calcDiferenca">R$ 0,00</span>
           </div>
         </div>
       </div>
 
-      <div class="card span-6 animate-in delay-5">
+      <div class="card span-6">
         <div class="card-header"><h3><span class="icon">📅</span> Cronograma da Transição</h3></div>
         <div class="timeline">
-          <div class="timeline-item"><div class="timeline-year">2026 (atual)</div><div class="timeline-desc">Ano de teste: CBS 0,9% + IBS 0,1%. Destaque nas notas.</div></div>
-          <div class="timeline-item futuro"><div class="timeline-year">2027–2028</div><div class="timeline-desc">CBS integral. PIS e Cofins extintos. Início do Imposto Seletivo.</div></div>
-          <div class="timeline-item futuro"><div class="timeline-year">2029–2032</div><div class="timeline-desc">ICMS e ISS reduzidos progressivamente. IBS sobe proporcionalmente.</div></div>
-          <div class="timeline-item futuro"><div class="timeline-year">2033</div><div class="timeline-desc">Extinção completa de ICMS e ISS. IBS e CBS em plena vigência.</div></div>
+          <div class="timeline-item"><div class="timeline-year">2026 (atual)</div><div class="timeline-desc">Ano de teste: CBS 0,9% + IBS 0,1%. Destaque obrigatório nas notas (dispensa de recolhimento se cumprir acessórias).</div></div>
+          <div class="timeline-item futuro"><div class="timeline-year">2027–2028</div><div class="timeline-desc">CBS integral e extinção de PIS/Cofins. Redução a zero da maioria das alíquotas de IPI e início do Imposto Seletivo.</div></div>
+          <div class="timeline-item futuro"><div class="timeline-year">2029–2032</div><div class="timeline-desc">ICMS e ISS reduzidos em 10% ao ano enquanto o IBS sobe proporcionalmente.</div></div>
+          <div class="timeline-item futuro"><div class="timeline-year">2033</div><div class="timeline-desc">Extinção completa de ICMS e ISS. Novo modelo IVA Dual em plena vigência.</div></div>
         </div>
       </div>
 
-      <div class="card span-8 animate-in delay-4">
+      <div class="card span-8">
         <div class="card-header"><h3><span class="icon">📰</span> Notícias e Atualizações</h3></div>
         <div class="news-list" id="listaNoticias"></div>
       </div>
 
       <div class="card span-4">
-        <div class="card-header"><h3><span class="icon">🔗</span> Fontes Confiáveis</h3></div>
+        <div class="card-header"><h3><span class="icon">🔗</span> Fontes Oficiais & Portais</h3></div>
         <div class="fontes">
           <a class="fonte" href="https://www.reformatributaria.com/" target="_blank">Portal da Reforma Tributária</a>
-          <a class="fonte" href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo" target="_blank">Receita Federal – Reforma</a>
-          <a class="fonte" href="https://www.cgibs.gov.br" target="_blank">CGIBS / Portal do IBS</a>
+          <a class="fonte" href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo" target="_blank">Receita Federal – RTC</a>
+          <a class="fonte" href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=33x7T5bG6sQ%3D" target="_blank">Portal NF-e (Notas Técnicas)</a>
+          <a class="fonte" href="https://www.cgibs.gov.br" target="_blank">CGIBS / Comitê Gestor IBS</a>
           <a class="fonte" href="https://portal.tcu.gov.br" target="_blank">TCU</a>
           <a class="fonte" href="https://fenacon.org.br/reforma-tributaria/" target="_blank">FENACON</a>
           <a class="fonte" href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" target="_blank">LC 214/2025</a>
-          <a class="fonte" href="https://valor.globo.com" target="_blank">Valor Econômico</a>
           <a class="fonte" href="https://www.contabeis.com.br" target="_blank">Contábeis.com.br</a>
         </div>
       </div>
     </div>
 
-    <div class="tabs-section animate-in delay-5">
+    <div class="tabs-section">
       <div class="tabs-nav">
         <button class="tab-btn active" data-tab="normas" onclick="trocarAba(this)">📜 Normas oficiais</button>
+        <button class="tab-btn" data-tab="checklist" onclick="trocarAba(this)">✅ Prontidão Cerbras</button>
         <button class="tab-btn" data-tab="cursos" onclick="trocarAba(this)">🎓 Cursos e materiais</button>
         <button class="tab-btn" data-tab="glossario" onclick="trocarAba(this)">📖 Glossário</button>
-        <button class="tab-btn" data-tab="artigos" onclick="trocarAba(this)">📰 Mídia e análise</button>
-        <button class="tab-btn" data-tab="comentarios" onclick="trocarAba(this)">💬 Comentários</button>
+        <button class="tab-btn" data-tab="artigos" onclick="trocarAba(this)">🎥 Mídia e análise</button>
+        <button class="tab-btn" data-tab="comentarios" onclick="trocarAba(this)">💬 Notas do Time</button>
       </div>
 
       <div class="tab-panel active" id="tab-normas">
-        <p style="font-size:0.8rem;color:var(--cinza);margin-bottom:1rem;">Fontes oficiais: leis, atos conjuntos, notas técnicas, orientações do CFC e deliberações. Priorize sempre o texto publicado no DOU ou nos portais oficiais.</p>
-        
+        <p style="font-size:0.8rem;color:var(--cinza);margin-bottom:1rem;">Fontes oficiais: leis, atos conjuntos, notas técnicas e orientações do CFC. Priorize sempre o texto publicado no DOU ou nos portais oficiais.</p>
+
         <div id="containerNormasDinamicas" style="margin-bottom: 1.25rem;"></div>
 
         <div class="nt-criticas">
-          <h4>⚠️ NTs e atos mais críticos para Lucro Real</h4>
-          <ul>
+          <h4>⚠️ NTs e atos críticos para Lucro Real</h4>
+          <ul id="listaNtsCriticas">
             <li><strong>NT 2025.002 (v1.53)</strong> — Adequações NF-e / NFC-e à RTC. <a href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=33x7T5bG6sQ%3D" target="_blank">Acessar Portal NF-e ↗</a></li>
             <li><strong>NT 2026.008 (v1.01)</strong> — Valor líquido do produto. <a href="https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=33x7T5bG6sQ%3D" target="_blank">Acessar Portal NF-e ↗</a></li>
             <li><strong>Orientação Técnica CFC nº 01/2026</strong> — Tratamento contábil. <a href="https://www.crcsc.org.br/uploads/evento/15862/YUdr66G97MLStjRe42zXV-DjrEB5rcA_.pdf" target="_blank">Baixar PDF ↗</a></li>
           </ul>
         </div>
 
-        <h4 style="font-size:0.95rem;font-weight:600;color:var(--verde-escuro);margin:0.5rem 0 0.5rem;">⚖️ Legislação e atos (Fixo)</h4>
-        
+        <h4 style="font-size:0.95rem;font-weight:600;color:var(--verde-escuro);margin:0.5rem 0 0.5rem;">⚖️ Legislação e atos base</h4>
         <div class="curso-item">
           <a href="https://www.in.gov.br/consulta/-/buscar/dou?q=medida+provisoria+imposto+seletivo" target="_blank">
             <h4>Medida Provisória — Imposto Seletivo</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Regulamenta o Imposto Seletivo e define regras de transição do IPI. Clique para acessar a busca oficial no DOU.</p>
-            <div class="curso-meta"><span class="badge-inst">Congresso Nacional</span><span class="badge-critico" style="background:#FFEBEE;color:#C62828;padding:0.15rem 0.5rem;border-radius:4px;font-size:0.65rem;">Crítico</span></div>
+            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Regulamenta o Imposto Seletivo e define regras de transição do IPI.</p>
+            <div class="curso-meta"><span class="badge-inst">Congresso / DOU</span></div>
           </a>
         </div>
         <div class="curso-item">
@@ -406,329 +433,148 @@
             <div class="curso-meta"><span class="badge-inst">Planalto</span><span>Legislação-base</span></div>
           </a>
         </div>
-
-        <h4 style="font-size:0.95rem;font-weight:600;color:var(--verde-escuro);margin:1.25rem 0 0.5rem;">📋 Notas técnicas e atos conjuntos (Fixo)</h4>
         <div class="curso-item">
           <a href="https://www.in.gov.br/web/dou/-/ato-tecnico-conjunto-rfb/sufis/cgibs/diretoria-executiva-n-10-de-28-de-outubro-de-2026-741177669" target="_blank">
-            <h4>Ato Técnico Conjunto nº 10/2026 (28/10/2026)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Aprova pacote de NTs da NF-e/NFC-e: 2025.002, 2026.005 (Simples), 2026.006, 2026.007, 2026.008, Informe Técnico e tabela cClassTrib v1.71.</p>
-            <div class="curso-meta"><span class="badge-inst">RFB + CGIBS</span><span class="badge-critico" style="background:#FFEBEE;color:#C62828;padding:0.15rem 0.5rem;border-radius:4px;font-size:0.65rem;">Crítico · Lucro Real</span><span class="badge-gratis">DOU</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-confira-oas-rientacoes-sobre-leiaute-em-producao-regras-de-preenchimento-de-ibs-cbs-e-status-da-nota-tecnica-009" target="_blank">
-            <h4>NFS-e Nacional — NT 009 e regras de IBS/CBS</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Orientações de leiaute em produção, preenchimento e status da Nota Técnica 009 (CGNFS-e).</p>
-            <div class="curso-meta"><span class="badge-inst">CGNFS-e / gov.br</span><span class="badge-gratis">Oficial</span></div>
-          </a>
-        </div>
-
-        <h4 style="font-size:0.95rem;font-weight:600;color:var(--verde-escuro);margin:1.25rem 0 0.5rem;">📑 Pronunciamentos e orientações técnicas (Fixo)</h4>
-        <div class="curso-item">
-          <a href="https://www.crcsc.org.br/uploads/evento/15862/YUdr66G97MLStjRe42zXV-DjrEB5rcA_.pdf" target="_blank">
-            <h4>Orientação Técnica CFC nº 01/2026</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Aspectos contábeis do IBS, da CBS e do período de teste operacional de 2026 — julgamento profissional e evidenciação.</p>
-            <div class="curso-meta"><span class="badge-inst">CFC</span><span class="badge-critico" style="background:#FFEBEE;color:#C62828;padding:0.15rem 0.5rem;border-radius:4px;font-size:0.65rem;">Crítico · Contábil</span><span class="badge-gratis">PDF · Oficial</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://portal.tcu.gov.br/imprensa/noticias/tcu-calcula-aliquota-de-referencia-de-113-para-novo-tributo-sobre-consumo" target="_blank">
-            <h4>Deliberação TCU — alíquota de referência da CBS (11,3%)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Cálculo de 11,3468% encaminhado ao Senado (prazo até 15/12/2026).</p>
-            <div class="curso-meta"><span class="badge-inst">TCU</span><span class="badge-gratis">28/10/2026</span></div>
+            <h4>Ato Técnico Conjunto nº 10/2026</h4>
+            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Aprova pacote de NTs da NF-e/NFC-e: 2025.002, 2026.005, 2026.006, 2026.007, 2026.008 e tabela cClassTrib v1.71.</p>
+            <div class="curso-meta"><span class="badge-inst">RFB + CGIBS</span><span class="badge-gratis">DOU</span></div>
           </a>
         </div>
       </div>
 
+      <!-- NOVA ABA CHECKLIST DE PRONTIDÃO -->
+      <div class="tab-panel" id="tab-checklist">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+          <div>
+            <h4 style="font-size:0.98rem;color:var(--verde-escuro);">Roadmap de Adaptação Fiscal & Contábil (2026 → 2027)</h4>
+            <p style="font-size:0.8rem;color:var(--cinza);">Acompanhe o avanço das entregas internas entre Contabilidade, Fiscal, Compras e TI.</p>
+          </div>
+          <strong id="checkProgressoTexto" style="font-size:0.9rem;color:var(--verde-cerbras);">0% concluído</strong>
+        </div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" id="checkProgressoBarra"></div></div>
+        <div id="listaChecklist"></div>
+      </div>
+
       <div class="tab-panel" id="tab-cursos">
-        <p style="font-size:0.8rem;color:var(--cinza);margin-bottom:0.75rem;">Materiais organizados em <strong>Destaques</strong> (prioridade atual) e <strong>Acervo</strong> (histórico preservado).</p>
-        
-        <h4 style="font-size:0.95rem;font-weight:600;color:var(--verde-escuro);margin:1rem 0 0.5rem;display:flex;align-items:center;gap:0.4rem;">⭐ Destaques · atualizado out/2026</h4>
-        
+        <p style="font-size:0.8rem;color:var(--cinza);margin-bottom:0.75rem;">Capacitações oficiais e materiais de referência selecionados.</p>
         <div class="curso-item">
           <a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/curso" target="_blank">
-            <h4>Curso Reforma Tributária do Consumo (18 módulos)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Capacitação oficial RFB + CFC. Normas gerais, comércio exterior, obrigações, apuração assistida, Simples, Imposto Seletivo e aplicação prática.</p>
+            <h4>Curso Reforma Tributária do Consumo (18 módulos — RFB + CFC)</h4>
+            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Normas gerais, documentos fiscais, apuração assistida, Imposto Seletivo e aplicação prática.</p>
             <div class="curso-meta"><span class="badge-inst">Receita Federal + CFC</span><span class="badge-gratis">Gratuito · Certificado</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/curso/material-de-apoio/modulos-do-curso" target="_blank">
-            <h4>Material de apoio do curso RFB/CFC (PDFs por módulo)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Slides e apostilas oficiais: PGDAS-A, Simples, economia digital, regimes diferenciados, saúde, serviços financeiros etc.</p>
-            <div class="curso-meta"><span class="badge-inst">Receita Federal</span><span class="badge-gratis">Gratuito · PDF</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://www.youtube.com/playlist?list=PLw2ZKoI7RG_csmR4mhKQ840wwG_QEL4gn" target="_blank">
-            <h4>Playlist oficial – Curso RFB/CFC no YouTube</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Todas as 18 aulas gravadas, disponíveis para consulta a qualquer momento.</p>
-            <div class="curso-meta"><span class="badge-inst">CFC / RFB</span><span class="badge-gratis">Gratuito</span></div>
           </a>
         </div>
         <div class="curso-item">
           <a href="https://mbauspesalq.com/minicursos/reforma-tributaria-na-pratica-ibs-cbs-e-impactos-em-preco-caixa-e-operacao" target="_blank">
             <h4>Reforma Tributária na Prática (USP/ESALQ)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Minicurso com foco em preço, margem, caixa e operação. Aulas ao vivo previstas para março/2027.</p>
-            <div class="curso-meta"><span class="badge-inst">USP / ESALQ</span><span class="badge-gratis">Gratuito · Certificado</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://agenciasebrae.com.br/economia-e-politica/capacitacao-do-sebrae-simplifica-a-reforma-tributaria-para-pequenos-negocios/" target="_blank">
-            <h4>Descomplique: Reforma Tributária (Sebrae)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Capacitação gratuita para ME/EPP: diagnóstico tributário, formação de preços e cronograma de transição.</p>
-            <div class="curso-meta"><span class="badge-inst">Sebrae</span><span class="badge-gratis">Gratuito</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://cloud.divulga.sebraesc.com.br/reforma-tributaria-360" target="_blank">
-            <h4>Reforma Tributária 360° — e-books e FAQ (Sebrae)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">E-book explicativo, FAQ com 67 perguntas e curso online para pequenos negócios.</p>
-            <div class="curso-meta"><span class="badge-inst">Sebrae</span><span class="badge-gratis">Gratuito</span></div>
+            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Minicurso com foco em formação de preço, margem, fluxo de caixa e contratos.</p>
+            <div class="curso-meta"><span class="badge-inst">USP / ESALQ</span><span class="badge-gratis">Gratuito</span></div>
           </a>
         </div>
         <div class="curso-item">
           <a href="https://reformatributaria.fiesp.com.br" target="_blank">
             <h4>Observatório da Reforma Tributária – FIESP</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Vídeos e análises setoriais (indústria, combustíveis, têxtil) e acompanhamento da regulamentação.</p>
+            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Análises setoriais voltadas à indústria e acompanhamento regulatório.</p>
             <div class="curso-meta"><span class="badge-inst">FIESP</span><span class="badge-gratis">Gratuito</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://iob.com.br/materiais-gratuitos/" target="_blank">
-            <h4>Materiais IOB — e-books e simulador</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Mapa estratégico da reforma, e-book fiscal e simulador de cálculo para planejamento.</p>
-            <div class="curso-meta"><span class="badge-inst">IOB</span><span class="badge-gratis">Gratuito (cadastro)</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria" target="_blank">
-            <h4>Portal Reforma Tributária – Ministério da Fazenda</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">LC 214/2025, projetos de regulamentação e simulador de alíquota (Banco Mundial).</p>
-            <div class="curso-meta"><span class="badge-inst">Ministério da Fazenda</span><span class="badge-gratis">Oficial</span></div>
-          </a>
-        </div>
-
-        <h4 style="font-size:0.95rem;font-weight:600;color:var(--verde-escuro);margin:1.35rem 0 0.5rem;">⚖️ Direito tributário</h4>
-        <div class="curso-item">
-          <a href="https://direitosp.fgv.br/sites/default/files/cursos/arq-prog/2025-10/programa-2026-reforma-tributaria-fgv-law.pdf" target="_blank">
-            <h4>Curta duração em Reforma Tributária — FGV Direito SP</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Capacitação jurídica: fundamentos constitucionais (EC 132), organização dos tributos sobre o consumo, princípios e regras de transição. 32h (turmas 2026).</p>
-            <div class="curso-meta"><span class="badge-inst">FGV Direito SP</span><span>Pós-graduação lato sensu · pago</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://www.migalhas.com.br/agenda/460874/fgv-direito-rio-abre-inscricoes-para-curso-sobre-reforma-tributaria" target="_blank">
-            <h4>Reforma Tributária Estratégica — FGV Direito Rio</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">48h: princípios, governança interfederativa, split payment, CBS/IBS e aspectos polêmicos da reforma.</p>
-            <div class="curso-meta"><span class="badge-inst">FGV Direito Rio</span><span>Curta duração · pago</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://portalservicos.usp.br/apolo/apoObterCurso?cod_curso=890300041&cod_edicao=25001&numseqofeedi=1" target="_blank">
-            <h4>Reforma Tributária para Julgadores — USP Direito RP</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Curso de atualização (EAD): esteios constitucionais, IBS/CBS, imunidades e competências tributárias. Voltado a julgadores e servidores.</p>
-            <div class="curso-meta"><span class="badge-inst">USP Faculdade de Direito RP</span><span class="badge-gratis">Gratuito</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://mbauspesalq.com/minicursos/reforma-tributaria-na-pratica-ibs-cbs-e-impactos-em-preco-caixa-e-operacao" target="_blank">
-            <h4>Reforma Tributária na Prática — USP/ESALQ (visão jurídica e gerencial)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Minicurso gratuito com professor da USP e ex-conselheiro do CARF. Fundamentos legais + impactos em preço, caixa e contratos.</p>
-            <div class="curso-meta"><span class="badge-inst">USP / ESALQ</span><span class="badge-gratis">Gratuito · Certificado</span></div>
-          </a>
-        </div>
-
-        <h4 style="font-size:0.95rem;font-weight:600;color:var(--verde-escuro);margin:1.35rem 0 0.5rem;">📒 Contabilidade</h4>
-        <div class="curso-item">
-          <a href="https://cfc.org.br/noticias/sistema-cfc-crcs-disponibiliza-plataforma-com-cursos-gratuitos-para-a-classe-contabil/" target="_blank">
-            <h4>Plataforma EduCont — CFC/CRCs</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Mais de 30 cursos on-line gratuitos para a classe contábil, incluindo módulos da Reforma Tributária do Consumo. Pontua no PEPC e emite certificado.</p>
-            <div class="curso-meta"><span class="badge-inst">CFC / CRCs</span><span class="badge-gratis">Gratuito · PEPC</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/curso" target="_blank">
-            <h4>Curso RTC (RFB + CFC) — foco contábil e obrigações</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">18 módulos oficiais: documentos fiscais, apuração assistida, compensação, Simples, regimes setoriais e aplicação prática. Essencial para a rotina contábil.</p>
-            <div class="curso-meta"><span class="badge-inst">Receita Federal + CFC</span><span class="badge-gratis">Gratuito · Certificado</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://cfc.org.br/noticias/xxiii-seminario-internacional-facpcs-especialistas-discutem-os-impactos-do-ibs-e-da-cbs-nas-demonstracoes-financeiras/" target="_blank">
-            <h4>Impactos do IBS/CBS nas demonstrações financeiras (FACPCS)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Painel técnico sobre reconhecimento, mensuração e evidenciação dos novos tributos na contabilidade societária.</p>
-            <div class="curso-meta"><span class="badge-inst">FACPCS / CFC</span><span class="badge-gratis">Gratuito</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://www.contabeis.com.br/noticias/80456/cfc-libera-nova-aula-de-curso-sobre-contabilidade-imobiliaria/" target="_blank">
-            <h4>Qualificação Avançada em Contabilidade Imobiliária — CFC</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Sete módulos na EduCont (RET, patrimônio de afetação, Minha Casa Minha Vida etc.). Útil no cruzamento com regimes da reforma.</p>
-            <div class="curso-meta"><span class="badge-inst">CFC · EduCont</span><span class="badge-gratis">Gratuito · PEPC</span></div>
-          </a>
-        </div>
-
-        <h4 style="font-size:0.95rem;font-weight:600;color:var(--cinza);margin:1.5rem 0 0.5rem;display:flex;align-items:center;gap:0.4rem;padding-top:0.75rem;border-top:1px solid var(--borda);">📚 Acervo · materiais anteriores preservados</h4>
-        <p style="font-size:0.75rem;color:var(--cinza);margin-bottom:0.75rem;">Itens que permanecem úteis e não são removidos nas atualizações periódicas.</p>
-        <div class="curso-item">
-          <a href="https://www.youtube.com/playlist?list=PLHGhyJo8a3XmiSeiq-z2jR4zkqnNMUjdm" target="_blank">
-            <h4>Curso gratuito Reforma Tributária (playlist didática)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Série com dezenas de aulas sobre LC 214/2025, IBS, CBS e impactos práticos.</p>
-            <div class="curso-meta"><span class="badge-inst">Contabilidade Facilitada</span><span class="badge-gratis">Gratuito</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/curso/programacao" target="_blank">
-            <h4>Programação completa dos 18 módulos (RFB/CFC)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Cronograma oficial com temas, datas e instrutores de cada módulo.</p>
-            <div class="curso-meta"><span class="badge-inst">Receita Federal</span><span class="badge-gratis">Oficial</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://fenacon.org.br/reforma-tributaria/" target="_blank">
-            <h4>Painel FENACON – Reforma Tributária</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Notícias, orientações técnicas e cobertura diária para o setor contábil.</p>
-            <div class="curso-meta"><span class="badge-inst">FENACON</span><span class="badge-gratis">Gratuito</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/reforma-tributaria-do-consumo/orientacoes-2026" target="_blank">
-            <h4>Orientações da Reforma Tributária para 2026</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Documento oficial sobre obrigações acessórias e dispensa de recolhimento no ano-teste.</p>
-            <div class="curso-meta"><span class="badge-inst">Receita Federal</span><span class="badge-gratis">Oficial</span></div>
-          </a>
-        </div>
-        <div class="curso-item">
-          <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" target="_blank">
-            <h4>Lei Complementar 214/2025 (texto integral)</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Base legal da CBS, IBS, Imposto Seletivo e regras de transição.</p>
-            <div class="curso-meta"><span class="badge-inst">Planalto</span><span class="badge-gratis">Legislação</span></div>
           </a>
         </div>
       </div>
 
       <div class="tab-panel" id="tab-glossario">
-        <p style="font-size:0.85rem;color:var(--cinza);margin-bottom:1.5rem;">Dicionário rápido com os termos mais importantes da Reforma Tributária. Ideal para alinhar o vocabulário do time e da gestão.</p>
-        
+        <p style="font-size:0.85rem;color:var(--cinza);margin-bottom:1.25rem;">Dicionário rápido com os termos essenciais da Reforma Tributária para alinhamento entre Contabilidade, Compras, Comercial e TI.</p>
         <div class="glossario-grid">
-          <div class="glossario-item">
-            <h4>🏛️ IVA Dual</h4>
-            <p>Modelo brasileiro de dois tributos sobre o consumo: a <strong>CBS</strong> (federal) e o <strong>IBS</strong> (estadual/municipal). Juntos, eles substituem PIS, Cofins, ICMS, ISS e IPI.</p>
-          </div>
-          <div class="glossario-item">
-            <h4>💸 Split Payment</h4>
-            <p>Mecanismo onde o imposto (CBS/IBS) é retido e pago automaticamente no momento da transação bancária (Pix, cartão, boleto). A empresa não acumula o imposto para pagar depois.</p>
-          </div>
-          <div class="glossario-item">
-            <h4>🏷️ cClassTrib</h4>
-            <p>Código de Classificação Tributária. É uma "etiqueta" que vai na nota fiscal. Ele diz ao sistema qual é o produto, se ele tem benefício fiscal e, principalmente, <strong>se gera direito a crédito</strong>.</p>
-          </div>
-          <div class="glossario-item">
-            <h4>💰 Crédito Financeiro</h4>
-            <p>A grande mudança para o Lucro Real. Na regra nova, a empresa se credita sobre quase tudo o que compra (desde que seja para a atividade), sem precisar provar o conceito restrito de "insumo" atual.</p>
-          </div>
-          <div class="glossario-item">
-            <h4>📤 Destaque "Por Fora"</h4>
-            <p>O imposto (CBS/IBS) não faz parte da sua própria base de cálculo. Se o produto custa R$ 100 e a alíquota é 10%, o total da nota é R$ 110 (e não R$ 100 com R$ 10 "dentro").</p>
-          </div>
-          <div class="glossario-item">
-            <h4>🚬 Imposto Seletivo (IS)</h4>
-            <p>O popular "imposto do pecado". Incide sobre produtos considerados prejudiciais à saúde ou ao meio ambiente (cigarros, bebidas alcoólicas, veículos poluentes). Não gera crédito.</p>
-          </div>
-          <div class="glossario-item">
-            <h4>🔄 Não-Cumulatividade</h4>
-            <p>O princípio de não cobrar imposto "em cascata". A empresa paga o imposto na venda, mas desconta o que já pagou na compra dos insumos (o crédito). A Reforma expande isso.</p>
-          </div>
-          <div class="glossario-item">
-            <h4>⏳ Ano-Teste (2026)</h4>
-            <p>Período de adaptação onde as notas já devem destacar CBS (0,9%) e IBS (0,1%), mas a empresa não precisa efetivamente pagar esses valores se cumprir as obrigações acessórias.</p>
-          </div>
+          <div class="glossario-item"><h4>🏛️ IVA Dual (CBS + IBS)</h4><p>Modelo brasileiro de dois tributos sobre o consumo: <strong>CBS</strong> (federal, substitui PIS/Cofins) e <strong>IBS</strong> (estadual/municipal, substitui ICMS/ISS).</p></div>
+          <div class="glossario-item"><h4>🏷️ cClassTrib</h4><p>Código de Classificação Tributária exigido nos XMLs de DF-e. Define enquadramento legal, reduções de alíquota e direito a crédito.</p></div>
+          <div class="glossario-item"><h4>💰 Crédito Financeiro</h4><p>No Lucro Real, o crédito deixa de depender do conceito restrito de insumo físico e passa a abarcar aquisições vinculadas à atividade econômica (exceto uso/consumo pessoal).</p></div>
+          <div class="glossario-item"><h4>💸 Split Payment</h4><p>Mecanismo de liquidação financeira onde o valor de CBS/IBS é segregado e recolhido automaticamente no pagamento bancário (Pix, boleto, cartão).</p></div>
+          <div class="glossario-item"><h4>📤 Cálculo "Por Fora"</h4><p>CBS e IBS não integram sua própria base de cálculo nem a base um do outro, trazendo transparência à carga efetiva na nota fiscal.</p></div>
+          <div class="glossario-item"><h4>⏳ Ano-Teste (2026)</h4><p>Alíquotas teste de 0,9% (CBS) e 0,1% (IBS) destacadas nos documentos fiscais, dispensadas de recolhimento mediante cumprimento das obrigações acessórias.</p></div>
         </div>
       </div>
 
       <div class="tab-panel" id="tab-artigos">
-        <p style="font-size:0.8rem;color:var(--cinza);margin-bottom:1rem;">Análises, vídeos e podcasts de instituições e especialistas. Players embutidos abaixo.</p>
         <div class="video-grid">
           <div class="video-card">
-            <h4>🎧 Fenacon Conecta — Reforma Tributária e protagonismo contábil</h4>
+            <h4>🎧 Fenacon Conecta — Protagonismo contábil na Reforma</h4>
             <div class="video-embed"><iframe src="https://www.youtube.com/embed/KElPK2L5z14" allowfullscreen loading="lazy"></iframe></div>
-            <div class="artigo-meta" style="margin-top:0.5rem;"><span class="badge-inst">Podcast · FENACON</span><span>Reynaldo Lima Jr. + Joaquim Bezerra (CFC)</span></div>
           </div>
           <div class="video-card">
             <h4>▶️ Módulo 1 — Normas Gerais da Tributação do Consumo</h4>
             <div class="video-embed"><iframe src="https://www.youtube.com/embed/94Y7E74L96g" allowfullscreen loading="lazy"></iframe></div>
-            <div class="artigo-meta" style="margin-top:0.5rem;"><span class="badge-inst">Vídeo · RFB / CFC</span><span>Aula de abertura · ≈4h30</span></div>
           </div>
-        </div>
-        <div class="video-card" style="margin-bottom:1.25rem;">
-          <h4>▶️ Curso RFB + CFC — Playlist completa (18 módulos)</h4>
-          <div class="video-embed"><iframe src="https://www.youtube.com/embed/videoseries?list=PLw2ZKoI7RG_csmR4mhKQ840wwG_QEL4gn" allowfullscreen loading="lazy"></iframe></div>
-          <div class="artigo-meta" style="margin-top:0.5rem;"><span class="badge-inst">Playlist · RFB / CFC</span><span class="badge-gratis">Gratuito</span></div>
-        </div>
-        <div class="artigo-item">
-          <a href="https://fenacon.org.br/noticias/artigo-fenacon-reforma-tributaria-a-mudanca-comeca-na-lei-mas-acontece-nas-empresas/" target="_blank">
-            <h4>📄 A mudança começa na lei, mas acontece nas empresas</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Reflexão sobre como a reforma altera contratação, precificação, margens e processos — além da troca de siglas.</p>
-            <div class="artigo-meta"><span class="badge-inst">Artigo · FENACON</span><span>Maria Salete · Out/2026</span></div>
-          </a>
-        </div>
-        <div class="artigo-item">
-          <a href="https://cfc.org.br/noticias/durigan-diz-que-contador-sera-o-agente-de-conformidade-da-reforma-tributaria/" target="_blank">
-            <h4>📄 Contador será o agente de conformidade da reforma</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Ministro da Fazenda e Receita Federal destacam o papel do contador na implementação e no PNCT 2027.</p>
-            <div class="artigo-meta"><span class="badge-inst">Artigo · CFC</span><span>Out/2026</span></div>
-          </a>
-        </div>
-        <div class="artigo-item">
-          <a href="https://cfc.org.br/noticias/xxiii-seminario-internacional-facpcs-especialistas-discutem-os-impactos-do-ibs-e-da-cbs-nas-demonstracoes-financeiras/" target="_blank">
-            <h4>📄 Impactos do IBS e da CBS nas demonstrações financeiras</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Painel com CFC, IGET e Deloitte sobre reconhecimento, mensuração e evidenciação dos novos tributos.</p>
-            <div class="artigo-meta"><span class="badge-inst">Artigo · FACPCS / CFC</span><span>Out/2026</span></div>
-          </a>
-        </div>
-        <div class="artigo-item">
-          <a href="https://conjur.com.br/2026-out-26/a-reforma-tributaria-e-o-impacto-nas-concessoes/" target="_blank">
-            <h4>📄 A reforma tributária e o impacto nas concessões públicas</h4>
-            <p style="font-size:0.85rem;color:var(--cinza);margin-top:0.25rem;">Análise dos efeitos sobre contratos de infraestrutura, créditos e reequilíbrio econômico-financeiro.</p>
-            <div class="artigo-meta"><span class="badge-inst">Artigo · ConJur</span><span>José Andrés Lopes da Costa (FGV/IBDT) · Out/2026</span></div>
-          </a>
         </div>
       </div>
 
       <div class="tab-panel" id="tab-comentarios">
-        <p style="font-size:0.85rem;color:var(--cinza);margin-bottom:1rem;">Espaço interno para anotações e troca rápida do time. Os comentários ficam salvos neste navegador (localStorage).</p>
+        <p style="font-size:0.85rem;color:var(--cinza);margin-bottom:1rem;">Anotações rápidas e lembretes internos salvos neste navegador.</p>
         <div class="comentarios-lista" id="listaComentarios">
-          <div class="comentarios-vazio" id="comentariosVazio" style="text-align:center; color:var(--cinza); font-size:0.9rem; padding:1.5rem;">Nenhum comentário ainda.</div>
+          <div id="comentariosVazio" style="text-align:center; color:var(--cinza); font-size:0.9rem; padding:1.25rem;">Nenhuma nota registrada ainda.</div>
         </div>
         <form class="comentario-form" onsubmit="adicionarComentario(event)">
           <input type="text" id="comentarioAutor" placeholder="Seu nome" required maxlength="40" />
-          <textarea id="comentarioTexto" placeholder="Escreva sua observação, dúvida ou alerta para o time..." required maxlength="500"></textarea>
-          <button type="submit" class="btn-comentar">Publicar comentário</button>
+          <textarea id="comentarioTexto" placeholder="Registre uma observação ou pendência fiscal..." required maxlength="500"></textarea>
+          <button type="submit" class="btn-comentar">Salvar nota</button>
         </form>
       </div>
     </div>
   </main>
 
-  <footer style="text-align:center; padding:2rem; font-size:0.8rem; border-top:1px solid var(--borda); background:var(--branco);">
-    <div>Radar Fiscal · Cerbras</div>
-    <div style="margin-top: 0.75rem; font-size: 0.75rem;">Feito por <strong>Caio Nadson</strong></div>
+  <footer style="text-align:center; padding:1.75rem; font-size:0.8rem; border-top:1px solid var(--borda); background:var(--branco);">
+    <div><strong>Radar Fiscal · Cerbras</strong> — Monitoramento Contábil & Tributário</div>
+    <div style="margin-top: 0.4rem; font-size: 0.75rem; color: var(--cinza);">Desenvolvido por Caio Nadson</div>
   </footer>
 
   <script>
     const FEED_URL = 'atualizacoes.json';
-    const FEED_FALLBACK = { revisao_radar: 'Offline', briefing: { titulo: "Fallback", bullets: ["Erro de conexão."], acao_prioritaria: "Verifique." }, alertas: [], prazos: [], noticias: [], novas_normas: [] };
+    let feedAtual = null;
+    let charts = {};
 
-    function escapeHtml(str) { return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+    const CHECKLIST_ITENS = [
+      { id: 'chk1', titulo: 'Parametrização XML NF-e / NFC-e / CT-e (NT 2025.002)', desc: 'Validar grupos de CBS (0,9%) e IBS (0,1%) no ambiente de homologação e produção com TI.' },
+      { id: 'chk2', titulo: 'Saneamento de Cadastro e Tabela cClassTrib (v1.71)', desc: 'Revisar NCMs e vincular códigos cClassTrib corretos nos produtos acabados e insumos.' },
+      { id: 'chk3', titulo: 'Regras de Entrada e e-Capturador XML', desc: 'Garantir que a validação de recebimento de notas capture e critique tags de CBS/IBS dos fornecedores.' },
+      { id: 'chk4', titulo: 'Mapeamento de Créditos Financeiros (Lucro Real)', desc: 'Levantar despesas operacionais (energia, frete, TI, manutenção) que passarão a gerar crédito pleno em 2027.' },
+      { id: 'chk5', titulo: 'Revisão de Contratos e Precificação (CBS 2027)', desc: 'Simular impacto da extinção de PIS/Cofins (9,25%) vs CBS de referência (~11,3%) nas tabelas comerciais.' },
+      { id: 'chk6', titulo: 'Evidenciação Contábil (Orientação Técnica CFC 01/2026)', desc: 'Adequação do plano de contas para controle segregado dos valores de teste em 2026.' }
+    ];
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
 
     function atualizarDashboard() {
       document.getElementById('btnIcon').style.animation = 'spin 0.8s linear infinite';
-      setTimeout(() => location.reload(), 400);
+      setTimeout(() => location.reload(), 350);
+    }
+
+    function atualizarTemaGraficos() {
+      const dark = document.body.classList.contains('dark-mode');
+      const corTexto = dark ? '#B0B0B0' : '#6B6B6B';
+      const corGrade = dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)';
+      const corBordaDoughnut = dark ? '#1E1E1E' : '#FFFFFF';
+
+      Object.values(charts).forEach(ch => {
+        if (ch.options.scales) {
+          if (ch.options.scales.x) ch.options.scales.x.ticks.color = corTexto;
+          if (ch.options.scales.y) {
+            ch.options.scales.y.ticks.color = corTexto;
+            ch.options.scales.y.grid.color = corGrade;
+          }
+        }
+        if (ch.options.plugins?.legend?.labels) {
+          ch.options.plugins.legend.labels.color = corTexto;
+        }
+        if (ch.config.type === 'doughnut') {
+          ch.data.datasets.forEach(ds => ds.borderColor = corBordaDoughnut);
+        }
+        ch.update();
+      });
     }
 
     function toggleDarkMode() {
       document.body.classList.toggle('dark-mode');
       localStorage.setItem('radarDarkMode', document.body.classList.contains('dark-mode') ? 'true' : 'false');
+      atualizarTemaGraficos();
     }
 
     function carregarTema() {
@@ -757,44 +603,75 @@
       document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
     }
 
+    function copiarBriefingWhatsApp() {
+      if (!feedAtual || !feedAtual.briefing) return;
+      const b = feedAtual.briefing;
+      const linhas = [
+        `*RADAR FISCAL CERBRAS* (${feedAtual.revisao_radar || 'Hoje'})`,
+        ``,
+        `⚡ *${b.titulo || 'Briefing do Dia'}*`,
+        ...(b.bullets || []).map(item => `• ${item}`),
+        ``,
+        `🎯 *Prioridade:* ${b.acao_prioritaria || ''}`,
+      ];
+      if (feedAtual.alertas && feedAtual.alertas.length) {
+        linhas.push(``, `🚨 *Alertas:*`);
+        feedAtual.alertas.slice(0, 2).forEach(a => linhas.push(`- ${a.titulo} (${a.prazo})`));
+      }
+      navigator.clipboard.writeText(linhas.join('\n')).then(() => {
+        const btn = document.getElementById('btnCopiarBriefing');
+        const orig = btn.textContent;
+        btn.textContent = '✅ Copiado!';
+        setTimeout(() => btn.textContent = orig, 2200);
+      });
+    }
+
     function aplicarBriefing(data) {
       if (!data || !data.briefing) return;
       const tituloH2 = document.querySelector('.briefing-header h2');
-      if (tituloH2 && data.briefing.titulo) tituloH2.innerHTML = '⚡ ' + data.briefing.titulo;
+      if (tituloH2 && data.briefing.titulo) tituloH2.innerHTML = '⚡ ' + escapeHtml(data.briefing.titulo);
       const badge = document.querySelector('.briefing-badge');
       if (badge && data.revisao_radar) badge.textContent = data.revisao_radar + ' · Lucro Real';
-      
+
       const ul = document.getElementById('briefingLista');
       if (ul && data.briefing.bullets) {
         ul.innerHTML = data.briefing.bullets.map(b => {
           const parts = b.split(':');
-          return parts.length > 1 ? '<li><strong>' + escapeHtml(parts[0]) + ':</strong>' + escapeHtml(parts.slice(1).join(':')) + '</li>' : '<li>' + escapeHtml(b) + '</li>';
+          return parts.length > 1
+            ? '<li><strong>' + escapeHtml(parts[0]) + ':</strong>' + escapeHtml(parts.slice(1).join(':')) + '</li>'
+            : '<li>' + escapeHtml(b) + '</li>';
         }).join('');
       }
-      
+
       const acao = document.getElementById('briefingAcao');
-      if (acao && data.briefing.acao_prioritaria) acao.innerHTML = '🎯 <strong>Ação prioritária hoje:</strong> ' + escapeHtml(data.briefing.acao_prioritaria);
-      if (data.revisao_radar) document.getElementById('statusBadge').textContent = 'Atualizado ' + data.revisao_radar;
+      if (acao && data.briefing.acao_prioritaria) {
+        acao.innerHTML = '<span>🎯</span><span><strong>Ação prioritária hoje:</strong> ' + escapeHtml(data.briefing.acao_prioritaria) + '</span>';
+      }
+      if (data.revisao_radar) {
+        document.getElementById('statusBadge').textContent = 'Atualizado ' + data.revisao_radar;
+      }
     }
 
     function renderizarNoticias(noticias) {
       const container = document.getElementById('listaNoticias');
       if (!container || !noticias) return;
+      const meses = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
       container.innerHTML = noticias.map(n => {
         let dia = "", mes = "";
         if (n.data && n.data.includes('/')) {
           const partes = n.data.split('/');
           dia = partes[0];
-          const meses = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
           mes = meses[parseInt(partes[1], 10) - 1] || "";
         }
         const seloNovo = n.novo ? '<span class="badge-novo">NOVO</span>' : '';
+        const resumoHtml = n.resumo ? `<div class="news-resumo">${escapeHtml(n.resumo)}</div>` : '';
         return `
           <div class="news-item">
-            <a href="${n.url}" target="_blank" rel="noopener">
-              <div class="news-date"><span>${dia}</span>${mes}</div>
+            <a href="${escapeHtml(n.url)}" target="_blank" rel="noopener">
+              <div class="news-date"><span>${escapeHtml(dia)}</span>${escapeHtml(mes)}</div>
               <div class="news-content">
-                <h4>${seloNovo} ${escapeHtml(n.titulo)}</h4>
+                <h4>${seloNovo}${escapeHtml(n.titulo)}</h4>
+                ${resumoHtml}
                 <div class="news-source">${escapeHtml(n.fonte || 'Radar Fiscal')}</div>
               </div>
             </a>
@@ -807,11 +684,11 @@
       const container = document.getElementById('containerAlertas');
       if (!container || !alertas) return;
       container.innerHTML = alertas.map(a => {
-        let icone = '📑';
-        if (a.tipo === 'critico') icone = '📋';
-        if (a.tipo === 'atencao') icone = '⏰';
+        let icone = 'ℹ️';
+        if (a.tipo === 'critico') icone = '🚨';
+        if (a.tipo === 'atencao') icone = '⚠️';
         return `
-          <div class="alerta ${a.tipo} animate-in">
+          <div class="alerta ${escapeHtml(a.tipo)} animate-in">
             <div class="alerta-icone">${icone}</div>
             <div class="alerta-conteudo">
               <h4>${escapeHtml(a.titulo)}</h4>
@@ -844,11 +721,12 @@
       const container = document.getElementById('containerNormasDinamicas');
       if (!container) return;
       if (!normas || normas.length === 0) {
-        container.innerHTML = ''; return;
+        container.innerHTML = '';
+        return;
       }
-      
+
       function getTipoBadge(tipo) {
-        let bg = '#E3F2FD'; let color = '#1565C0';
+        let bg = '#E3F2FD', color = '#1565C0';
         if (tipo === 'MP') { bg = '#FFF3E0'; color = '#E65100'; }
         if (tipo === 'Lei') { bg = '#E8F5E9'; color = '#2E7D32'; }
         if (tipo === 'NT') { bg = '#FFEBEE'; color = '#C62828'; }
@@ -858,7 +736,7 @@
       container.innerHTML = `
         <div style="background:var(--branco); border:1px solid var(--borda); border-left:5px solid var(--verde-vibrante); border-radius:var(--raio); padding:1.15rem; box-shadow:var(--sombra);">
           <h4 style="font-size:0.95rem; font-weight:600; color:var(--verde-escuro); margin-bottom:0.65rem; display:flex; align-items:center; gap:0.4rem;">
-            <span class="badge-novo">NOVO</span> Atualizações Legislativas (Captadas por IA)
+            <span class="badge-novo">NOVO</span> Atos e Normas Identificados Recentemente
           </h4>
           <ul style="list-style:none; padding-left:0; font-size:0.85rem; color:var(--preto);">
             ${normas.map(n => `
@@ -866,7 +744,7 @@
                 ${getTipoBadge(n.tipo)}
                 <strong>${escapeHtml(n.titulo)}</strong> <span style="font-size:0.7rem; background:var(--cinza-claro); padding:0.15rem 0.4rem; border-radius:4px; margin-left:0.3rem;">${escapeHtml(n.instituicao || 'Oficial')}</span><br>
                 <span style="font-size:0.8rem; color:var(--cinza);">${escapeHtml(n.descricao)}</span><br>
-                <a href="${n.link}" target="_blank" style="color:var(--verde-escuro); font-weight:500; font-size:0.75rem; text-decoration:underline;">Acessar material ↗</a>
+                <a href="${escapeHtml(n.link)}" target="_blank" style="color:var(--verde-escuro); font-weight:500; font-size:0.75rem; text-decoration:underline;">Acessar publicação ↗</a>
               </li>
             `).join('')}
           </ul>
@@ -874,15 +752,49 @@
       `;
     }
 
+    function renderizarChecklist() {
+      const salvos = JSON.parse(localStorage.getItem('radarChecklistCerbras') || '{}');
+      const container = document.getElementById('listaChecklist');
+      let concluidos = 0;
+
+      container.innerHTML = CHECKLIST_ITENS.map(item => {
+        const checked = Boolean(salvos[item.id]);
+        if (checked) concluidos++;
+        return `
+          <label class="check-item ${checked ? 'concluido' : ''}">
+            <input type="checkbox" ${checked ? 'checked' : ''} onchange="alternarChecklist('${item.id}', this.checked)">
+            <div>
+              <strong style="display:block;font-size:0.88rem;">${escapeHtml(item.titulo)}</strong>
+              <span style="font-size:0.78rem;color:var(--cinza);">${escapeHtml(item.desc)}</span>
+            </div>
+          </label>
+        `;
+      }).join('');
+
+      const pct = Math.round((concluidos / CHECKLIST_ITENS.length) * 100);
+      document.getElementById('checkProgressoTexto').textContent = `${concluidos}/${CHECKLIST_ITENS.length} (${pct}% concluído)`;
+      document.getElementById('checkProgressoBarra').style.width = `${pct}%`;
+    }
+
+    function alternarChecklist(id, estado) {
+      const salvos = JSON.parse(localStorage.getItem('radarChecklistCerbras') || '{}');
+      salvos[id] = estado;
+      localStorage.setItem('radarChecklistCerbras', JSON.stringify(salvos));
+      renderizarChecklist();
+    }
+
     function carregarComentarios() {
       const lista = document.getElementById('listaComentarios');
       const vazio = document.getElementById('comentariosVazio');
       const salvos = JSON.parse(localStorage.getItem('radarFiscalComentarios') || '[]');
-      if (!salvos.length) { if(vazio) vazio.style.display = 'block'; return; }
-      if(vazio) vazio.style.display = 'none';
+      if (!salvos.length) {
+        if (vazio) vazio.style.display = 'block';
+        return;
+      }
+      if (vazio) vazio.style.display = 'none';
       lista.querySelectorAll('.comentario').forEach(c => c.remove());
       salvos.forEach(c => {
-        lista.innerHTML += `<div class="comentario"><div class="comentario-header"><span class="comentario-autor">${escapeHtml(c.autor)}</span><span class="comentario-data">${c.data}</span></div><div class="comentario-texto">${escapeHtml(c.texto)}</div></div>`;
+        lista.innerHTML += `<div class="comentario"><div class="comentario-header"><span class="comentario-autor">${escapeHtml(c.autor)}</span><span class="comentario-data">${escapeHtml(c.data)}</span></div><div class="comentario-texto">${escapeHtml(c.texto)}</div></div>`;
       });
     }
 
@@ -893,36 +805,55 @@
       const salvos = JSON.parse(localStorage.getItem('radarFiscalComentarios') || '[]');
       salvos.unshift({ autor, texto, data: new Date().toLocaleString('pt-BR') });
       localStorage.setItem('radarFiscalComentarios', JSON.stringify(salvos));
-      carregarComentarios(); e.target.reset();
+      carregarComentarios();
+      e.target.reset();
     }
 
-    // ===== FUNÇÃO DA CALCULADORA =====
     function calcularImpacto() {
       const venda = parseFloat(document.getElementById('calcVenda').value) || 0;
       const custo = parseFloat(document.getElementById('calcCusto').value) || 0;
-      
+      const despesas = parseFloat(document.getElementById('calcDespesas').value) || 0;
+      const aliqCbsPct = parseFloat(document.getElementById('calcAliqCbs').value) || 11.3;
+
       const resultadoDiv = document.getElementById('calcResultado');
-      
       if (venda <= 0) {
         resultadoDiv.style.display = 'none';
         return;
       }
 
       resultadoDiv.style.display = 'block';
+      document.getElementById('lblAliqCbs').textContent = aliqCbsPct.toLocaleString('pt-BR');
 
-      // Alíquotas atuais (PIS/COFINS não cumulativo = 9,25%)
-      const impostoHoje = (venda * 0.0925) - (custo * 0.0925);
-      
-      // Alíquota CBS Futura (11,3%)
-      const impostoFuturo = (venda * 0.113) - (custo * 0.113);
+      // Hoje: PIS/Cofins (9,25%) apenas sobre insumos diretos
+      const impostoHoje = Math.max(0, (venda - custo) * 0.0925);
+
+      // Futuro: CBS com crédito financeiro ampliado (insumos + despesas operacionais)
+      const aliqCbs = aliqCbsPct / 100;
+      const impostoFuturo = Math.max(0, (venda - custo - despesas) * aliqCbs);
 
       const diferenca = impostoFuturo - impostoHoje;
-
-      const formatar = (val) => val.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+      const formatar = (val) => Math.abs(val).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 
       document.getElementById('calcHoje').textContent = formatar(impostoHoje);
       document.getElementById('calcFuturo').textContent = formatar(impostoFuturo);
-      document.getElementById('calcDiferenca').textContent = "+ " + formatar(diferenca);
+
+      const linhaFinal = document.getElementById('linhaResultadoFinal');
+      const lblVariacao = document.getElementById('lblVariacao');
+      const elDif = document.getElementById('calcDiferenca');
+
+      if (diferenca > 0.01) {
+        linhaFinal.style.color = 'var(--vermelho)';
+        lblVariacao.textContent = 'Aumento Líquido na Carga:';
+        elDif.textContent = '+ ' + formatar(diferenca);
+      } else if (diferenca < -0.01) {
+        linhaFinal.style.color = 'var(--verde-cerbras)';
+        lblVariacao.textContent = 'Economia Tributária Estimada:';
+        elDif.textContent = '- ' + formatar(diferenca);
+      } else {
+        linhaFinal.style.color = 'var(--cinza)';
+        lblVariacao.textContent = 'Impacto Neutro:';
+        elDif.textContent = 'R$ 0,00';
+      }
     }
 
     async function carregarFeed() {
@@ -930,19 +861,25 @@
         const resp = await fetch(FEED_URL + '?t=' + Date.now(), { cache: 'no-store' });
         if (!resp.ok) throw new Error('HTTP ' + resp.status);
         const data = await resp.json();
-        
-        aplicarBriefing(data); 
-        renderizarNoticias(data.noticias); 
-        renderizarAlertas(data.alertas); 
+        feedAtual = data;
+
+        aplicarBriefing(data);
+        renderizarNoticias(data.noticias);
+        renderizarAlertas(data.alertas);
         renderizarPrazos(data.prazos);
         renderizarNormasDinamicas(data.novas_normas);
-        
+
         document.getElementById('feedStatus').textContent = 'JSON · OK';
         document.getElementById('feedStatus').style.color = 'var(--verde-escuro)';
-        filtrarConteudo(); // Reaplica o filtro caso já tenha busca ativa
+
+        const statusIa = data.automacao?.status_ia || 'manual';
+        const elIa = document.getElementById('iaStatus');
+        elIa.textContent = statusIa === 'ia_ok' ? 'Gemini Ativo' : statusIa;
+        elIa.style.color = statusIa === 'ia_ok' ? 'var(--verde-escuro)' : '#E65100';
+
+        filtrarConteudo();
       } catch (err) {
-        aplicarBriefing(FEED_FALLBACK);
-        document.getElementById('feedStatus').textContent = 'Erro de conexão';
+        document.getElementById('feedStatus').textContent = 'Erro ao ler JSON';
         document.getElementById('feedStatus').style.color = '#C62828';
       }
     }
@@ -951,92 +888,80 @@
       document.getElementById('ultimaAtualizacao').textContent = new Date().toLocaleString('pt-BR');
       carregarTema();
       carregarFeed();
+      renderizarChecklist();
       carregarComentarios();
 
-      // ===== GRÁFICOS OTIMIZADOS =====
-      try {
-        if (typeof Chart !== 'undefined') {
-          Chart.defaults.font.family = "'Inter', sans-serif";
-          Chart.defaults.font.size = 11;
+      if (typeof Chart !== 'undefined') {
+        Chart.defaults.font.family = "'Inter', sans-serif";
+        Chart.defaults.font.size = 11;
 
-          const corVerde = '#00A651';
-          const corAzul = '#1565C0';
-          const corCinza = '#9E9E9E';
-          const corTexto = '#6B6B6B';
-          const corGrade = 'rgba(0,0,0,0.04)';
+        const corVerde = '#00A651';
+        const corAzul = '#1565C0';
+        const corCinza = '#9E9E9E';
+        const corTexto = '#6B6B6B';
+        const corGrade = 'rgba(0,0,0,0.05)';
 
-          new Chart(document.getElementById('chartTransicao'), {
-            type: 'line',
-            data: {
-              labels: ['2026', '2027', '2028', '2029', '2030', '2031', '2032', '2033'],
-              datasets: [
-                { label: 'CBS (%)', data: [0.9, 11.2, 11.2, 11.3, 11.3, 11.3, 11.3, 11.3], borderColor: corVerde, backgroundColor: 'rgba(0, 166, 81, 0.08)', fill: true, tension: 0.3, borderWidth: 2, pointRadius: 4, pointHoverRadius: 6 },
-                { label: 'IBS (%)', data: [0.1, 0.1, 0.1, 4.7, 9.4, 14.0, 18.7, 18.7], borderColor: corAzul, backgroundColor: 'rgba(21, 101, 192, 0.08)', fill: true, tension: 0.3, borderWidth: 2, pointRadius: 4, pointHoverRadius: 6 }
-              ]
-            },
-            options: {
-              responsive: true, maintainAspectRatio: false,
-              plugins: {
-                legend: { labels: { usePointStyle: true, boxWidth: 8, font: { size: 11 } } },
-                tooltip: { backgroundColor: '#1A1A1A', titleColor: '#FFF', bodyColor: '#FFF', cornerRadius: 6, padding: 10, displayColors: true }
-              },
-              scales: {
-                x: { grid: { display: false }, ticks: { color: corTexto } },
-                y: { grid: { color: corGrade }, ticks: { color: corTexto, callback: v => v + '%' }, border: { display: false } }
-              }
+        charts.transicao = new Chart(document.getElementById('chartTransicao'), {
+          type: 'line',
+          data: {
+            labels: ['2026', '2027', '2028', '2029', '2030', '2031', '2032', '2033'],
+            datasets: [
+              { label: 'CBS (%)', data: [0.9, 11.3, 11.3, 11.3, 11.3, 11.3, 11.3, 11.3], borderColor: corVerde, backgroundColor: 'rgba(0, 166, 81, 0.1)', fill: true, tension: 0.3, borderWidth: 2, pointRadius: 4 },
+              { label: 'IBS (%)', data: [0.1, 0.1, 0.1, 4.7, 9.4, 14.0, 18.7, 18.7], borderColor: corAzul, backgroundColor: 'rgba(21, 101, 192, 0.1)', fill: true, tension: 0.3, borderWidth: 2, pointRadius: 4 }
+            ]
+          },
+          options: {
+            responsive: true, maintainAspectRatio: false,
+            plugins: { legend: { labels: { usePointStyle: true, boxWidth: 8 } } },
+            scales: {
+              x: { grid: { display: false }, ticks: { color: corTexto } },
+              y: { grid: { color: corGrade }, ticks: { color: corTexto, callback: v => v + '%' }, border: { display: false } }
             }
-          });
+          }
+        });
 
-          new Chart(document.getElementById('chartComparativo'), {
-            type: 'bar',
-            data: {
-              labels: ['PIS/Cofins', 'CBS'],
-              datasets: [{ label: 'Alíquota Nominal', data: [9.25, 11.3], backgroundColor: [corCinza, corVerde], borderRadius: 6, borderSkipped: false, barThickness: 40 }]
-            },
-            options: {
-              responsive: true, maintainAspectRatio: false,
-              plugins: {
-                legend: { display: false },
-                tooltip: { backgroundColor: '#1A1A1A', titleColor: '#FFF', bodyColor: '#FFF', cornerRadius: 6, padding: 10, callbacks: { label: ctx => ctx.raw + '%' } }
-              },
-              scales: {
-                x: { grid: { display: false }, ticks: { color: corTexto } },
-                y: { grid: { color: corGrade }, ticks: { color: corTexto, callback: v => v + '%' }, border: { display: false } }
-              }
+        charts.comparativo = new Chart(document.getElementById('chartComparativo'), {
+          type: 'bar',
+          data: {
+            labels: ['PIS/Cofins', 'CBS (Ref.)'],
+            datasets: [{ label: 'Alíquota Nominal', data: [9.25, 11.3], backgroundColor: [corCinza, corVerde], borderRadius: 6, barThickness: 42 }]
+          },
+          options: {
+            responsive: true, maintainAspectRatio: false,
+            plugins: { legend: { display: false } },
+            scales: {
+              x: { grid: { display: false }, ticks: { color: corTexto } },
+              y: { grid: { color: corGrade }, ticks: { color: corTexto, callback: v => v + '%' }, border: { display: false } }
             }
-          });
+          }
+        });
 
-          new Chart(document.getElementById('chartComposicao'), {
-            type: 'doughnut',
-            data: {
-              labels: ['CBS (Federal)', 'IBS (Estados/Municípios)'],
-              datasets: [{ data: [11.3, 18.7], backgroundColor: [corVerde, corAzul], borderWidth: 2, borderColor: '#FFFFFF', hoverOffset: 6 }]
-            },
-            options: {
-              responsive: true, maintainAspectRatio: false, cutout: '65%',
-              plugins: {
-                legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 8, padding: 16, font: { size: 11 } } },
-                tooltip: { backgroundColor: '#1A1A1A', titleColor: '#FFF', bodyColor: '#FFF', cornerRadius: 6, padding: 10, callbacks: { label: ctx => `${ctx.label}: ${ctx.raw}%` } }
-              }
-            }
-          });
+        charts.composicao = new Chart(document.getElementById('chartComposicao'), {
+          type: 'doughnut',
+          data: {
+            labels: ['CBS (Federal)', 'IBS (Estados/Municípios)'],
+            datasets: [{ data: [11.3, 18.7], backgroundColor: [corVerde, corAzul], borderWidth: 2, borderColor: '#FFFFFF' }]
+          },
+          options: {
+            responsive: true, maintainAspectRatio: false, cutout: '65%',
+            plugins: { legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 8, padding: 16 } } }
+          }
+        });
 
-          new Chart(document.getElementById('chartProgresso'), {
-            type: 'doughnut',
-            data: {
-              labels: ['Decorrido (2026)', 'Restante (2027-2033)'],
-              datasets: [{ data: [1, 7], backgroundColor: [corVerde, '#E0E0E0'], borderWidth: 2, borderColor: '#FFFFFF', hoverOffset: 6 }]
-            },
-            options: {
-              responsive: true, maintainAspectRatio: false, cutout: '65%',
-              plugins: {
-                legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 8, padding: 16, font: { size: 11 } } },
-                tooltip: { backgroundColor: '#1A1A1A', titleColor: '#FFF', bodyColor: '#FFF', cornerRadius: 6, padding: 10 }
-              }
-            }
-          });
-        }
-      } catch (e) { console.warn("Chart.js error:", e); }
+        charts.progresso = new Chart(document.getElementById('chartProgresso'), {
+          type: 'doughnut',
+          data: {
+            labels: ['Ano-Teste (2026)', 'Transição Restante (2027-2033)'],
+            datasets: [{ data: [1, 7], backgroundColor: [corVerde, '#BDBDBD'], borderWidth: 2, borderColor: '#FFFFFF' }]
+          },
+          options: {
+            responsive: true, maintainAspectRatio: false, cutout: '65%',
+            plugins: { legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 8, padding: 16 } } }
+          }
+        });
+
+        atualizarTemaGraficos();
+      }
     });
   </script>
 </body>
