@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-11-27T19:52:43.507240-03:00",
+  "gerado_em": "2026-11-29T22:02:30.863095-03:00",
   "versao": "1.6",
-  "revisao_radar": "27 nov/2026",
+  "revisao_radar": "29 nov/2026",
   "automacao": {
     "fontes_ok": 1,
     "fontes_total": 2
@@ -9,41 +9,47 @@
   "briefing": {
     "titulo": "Briefing do dia — Foco em Risco e Ação",
     "bullets": [
-      "RISCO: A alíquota de 11,3% da CBS e a regulamentação do Imposto Seletivo pressionam as margens do Lucro Real, exigindo revisão imediata da precificação para evitar perda de caixa e descompasso no aproveitamento de créditos.",
-      "AÇÃO: Adequar a infraestrutura de ERP e a conciliação bancária ao Split Payment no Pix, garantindo o crédito tempestivo de IBS/CBS e revisando a parametrização fiscal dos produtos afetados pela MP do Imposto Seletivo.",
-      "PRAZO: Atentar para o encerramento do prazo do PEPC (40 pontos) em 31/12/2026 para os responsáveis técnicos e à vigência imediata das regras de transição do IPI/IS trazidas pela nova Medida Provisória."
+      "RISCO: A alíquota projetada da CBS em 11,3% somada às exigências da nova Declaração de Regimes Especiais (DeRE) pressiona fortemente o fluxo de caixa de empresas no Lucro Real que não adequarem a apuração de créditos tributários.",
+      "AÇÃO: Acessar imediatamente o ambiente piloto da CBS/DeRE liberado pela RFB para testar a integração dos sistemas fiscais (ERP) e validar o correto destaque e aproveitamento de créditos de CBS/IBS.",
+      "PRAZO: Adesão ao ambiente piloto liberada em novembro/2026; prazo final para cumprimento de pontos do PEPC pelos contadores até 31/12/2026; vigência efetiva da transição em 2027."
     ],
-    "acao_prioritaria": "Revisar a formação de preços frente à CBS de 11,3% e adequar os sistemas de TI ao processamento instantâneo do split payment."
+    "acao_prioritaria": "Inscrever a empresa no ambiente piloto da CBS com DeRE para simular impactos no Lucro Real e homologar a emissão com destaque correto de IBS/CBS."
   },
   "alertas": [
     {
       "tipo": "critico",
-      "titulo": "CBS de 11,3% e Compressão de Margem no Lucro Real",
-      "texto": "A confirmação da alíquota da CBS em 11,3% surpreendeu o mercado e impõe forte pressão sobre o fluxo de caixa. Empresas que não recalcularem seus custos e repactuarem contratos sofrerão degradação direta da margem líquida e risco de acúmulo indesejado de saldos credores.",
+      "titulo": "Impacto Financeiro e Operacional: CBS de 11,3% e Obrigação de Destaque",
+      "texto": "A alíquota estimada da CBS de 11,3% e as exigências do ambiente piloto exigem adequação técnica imediata nos ERPs. Falhas no destaque do IBS/CBS ou no preenchimento da DeRE acarretarão perda do direito ao crédito acumulado, glosas fiscais e imediata asfixia no fluxo de caixa no regime do Lucro Real.",
       "prazo": "Já em vigor"
     },
     {
       "tipo": "critico",
-      "titulo": "Risco Operacional e de Crédito no Split Payment via Pix",
-      "texto": "Atrasos na homologação e retenção do split payment via Pix podem impedir o creditamento tempestivo do IBS e da CBS, gerando gargalos de liquidez e divergências na escrituração fiscal digital.",
-      "prazo": "Em adequação"
+      "titulo": "Adequação dos Sistemas para a Reforma Tributária 2027",
+      "texto": "Empresas que atrasarem a adaptação da área tributária enfrentarão custos elevados de adequação de última hora e risco iminente de autuações por inconsistências no destaque de IBS e CBS.",
+      "prazo": "Imediato (Preparação para 2027)"
     }
   ],
   "prazos": [
     {
       "quando": "31/12/2026",
       "urgencia": "urgente",
-      "titulo": "Pontuação Mínima no PEPC/CFC",
-      "detalhe": "Contadores e auditores responsáveis pelo Lucro Real devem completar os 40 pontos do Programa de Educação Continuada para evitar infrações e impedimento do exercício da função técnica."
+      "titulo": "Prazo Final do Programa de Educação Profissional Continuada (PEPC/CFC)",
+      "detalhe": "Profissionais de contabilidade e auditores responsáveis pelas demonstrações de empresas em Lucro Real devem comprovar 40 pontos no PEPC até 31 de dezembro para evitar a suspensão do registro e sanções cadastrais."
+    },
+    {
+      "quando": "Imediato",
+      "urgencia": "urgente",
+      "titulo": "Testes no Ambiente Piloto da CBS e DeRE (RFB)",
+      "detalhe": "Realizar o cadastramento no ambiente piloto liberado pela Receita Federal para simular operações com emissão de documentos com CBS/DeRE e evitar glosa de créditos fiscais na implantação oficial."
     }
   ],
   "novas_normas": [
     {
       "tipo": "MP",
-      "titulo": "Medida Provisória do Imposto Seletivo e Regras de Transição do IPI",
-      "descricao": "Regulamenta a incidência do Imposto Seletivo e disciplina a transição do IPI no âmbito da Reforma Tributária. Impacta diretamente o custo industrial, a parametrização de cadastros e o planejamento de créditos no Lucro Real.",
+      "titulo": "Medida Provisória sobre Regulamentação do Imposto Seletivo e Regras de Transição do IPI",
+      "descricao": "Regulamenta a incidência e cobrança do Imposto Seletivo (IS), bem como fixa as regras de transição e redução progressiva das alíquotas do IPI, impactando diretamente o planejamento fiscal e os custos industriais no Lucro Real.",
       "link": "https://www.in.gov.br/consulta/-/buscar/dou?q=medida+provisoria+imposto+seletivo",
-      "instituicao": "Governo Federal"
+      "instituicao": "Presidência da República / RFB"
     }
   ],
   "noticias": [
@@ -73,13 +79,6 @@
     },
     {
       "data": "25/11/2026",
-      "titulo": "CLP propõe mudanças no Imposto Seletivo para ampliar impacto na saúde pública",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/impostoseletivo/clp-mudancas-imposto-seletivo-saude-publica/",
-      "novo": true
-    },
-    {
-      "data": "25/11/2026",
       "titulo": "Conselhos federais e ministros do TCU discutem regras de fiscalização em mesa-redonda na FGV",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/conselhos-federais-e-ministros-do-tcu-discutem-regras-de-fiscalizacao-em-mesa-redonda-na-fgv/"
@@ -91,17 +90,52 @@
       "url": "https://cfc.org.br/noticias/cfc-disponibiliza-capacitacao-completa-sobre-contabilidade-imobiliaria-e-de-construtoras/"
     },
     {
-      "data": "24/11/2026",
-      "titulo": "Desafio do split payment será processar Pix no prazo correto, diz diretor de pagamentos do Santander",
+      "data": "23/11/2026",
+      "titulo": "Receita libera para todas as empresas ambiente piloto da CBS com inclusão da DeRE; acesse",
       "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tecnologia/desafio-do-split-payment-sera-processar-pix-no-prazo-correto-diz-diretor-de-pagamentos-do-santander/",
+      "url": "https://www.reformatributaria.com/iva/receita-libera-para-todas-as-empresas-ambiente-piloto-da-cbs-com-inclusao-da-dere-acesse/",
       "novo": true
     },
     {
-      "data": "24/11/2026",
-      "titulo": "Webinar do Portal debaterá aumento da carga tributária no PLP 299 de 2026",
+      "data": "23/11/2026",
+      "titulo": "Deputados têm a chance de rejeitar a proposta do governo que trava o caixa das empresas",
       "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/webinar-do-portal-debatera-aumento-da-carga-tributaria-no-plp-299-2026/",
+      "url": "https://www.reformatributaria.com/opiniao/deputados-rejeitar-proposta-governo-trava-caixa-empresas/",
+      "novo": true
+    },
+    {
+      "data": "20/11/2026",
+      "titulo": "Flexibilizações da reforma são bem vistas por especialistas, mas ainda há ressalvas",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/governo/flexibilizacoes-da-reforma-sao-bem-vistas-por-especialistas-mas-ainda-ha-ressalvas/",
+      "novo": true
+    },
+    {
+      "data": "20/11/2026",
+      "titulo": "Reforma Tributária: o consumidor também precisa entrar na conversa",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/opiniao/reforma-tributaria-o-consumidor-tambem-precisa-entrar-nessa-conversa/",
+      "novo": true
+    },
+    {
+      "data": "20/11/2026",
+      "titulo": "Reforma Tributária 2027: o custo de uma área tributária que não está pronta",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/opiniao/reforma-tributaria-2027-o-custo-de-uma-area-tributaria-que-nao-esta-pronta/",
+      "novo": true
+    },
+    {
+      "data": "19/11/2026",
+      "titulo": "Receita Federal e Comitê Gestor do IBS e CFC vão orientar 25 mil contadores sobre destaque de CBS/IBS",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/receita-federal-e-comite-gestor-do-ibs-e-cfc-vao-orientar-25-mil-contadores-sobre-destaque-de-cbs-ibs/",
+      "novo": true
+    },
+    {
+      "data": "19/11/2026",
+      "titulo": "Serpro recebe prêmio na China por plataforma da reforma tributária",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/tecnologia/serpro-recebe-premio-na-china-por-plataforma-da-reforma-tributaria/",
       "novo": true
     },
     {
