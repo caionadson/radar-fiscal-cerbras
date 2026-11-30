@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T17:45:09-03:00",
+  "gerado_em": "2026-11-30T20:04:52-03:00",
   "versao": "2.0",
   "revisao_radar": "30 nov/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-11-30T17:44:39-03:00"
+        "verificado_em": "2026-11-30T20:04:21-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [Errno 104] Connection reset by peer>",
-        "verificado_em": "2026-11-30T17:44:50-03:00"
+        "verificado_em": "2026-11-30T20:04:32-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-11-30T17:44:53-03:00"
+        "verificado_em": "2026-11-30T20:04:36-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-11-30T17:44:55-03:00"
+        "verificado_em": "2026-11-30T20:04:38-03:00"
       }
     ]
   },
@@ -96,24 +96,21 @@
       "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
-      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "30/11/2026",
       "titulo": "Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/tecnologia/webinar-do-portal-debatera-desafios-tecnicos-e-operacionais-da-apuracao-assistida/",
-      "resumo": "Por Redação O Portal realizará um webinar na próxima 2ª feira (30.nov.2026) às 17h sobre os desafios técnicos e operacionais […] O post Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Por Redação O Portal realizará um webinar na próxima 2ª feira (30.nov.2026) às 17h sobre os desafios técnicos e operacionais […] O post Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "30/11/2026",
       "titulo": "Limite a compensações tributárias exige revisão de créditos, diz executivo",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/limite-a-compensacoes-tributarias-exige-revisao-de-creditos-diz-executivo/",
-      "resumo": "Por Enzo Bernardes, de Brasília A limitação das compensações tributárias prevista na lei de ajuste fiscal (LC 239 de 2026) […] O post Limite a compensações tributárias exige revisão de créditos, diz executivo apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Por Enzo Bernardes, de Brasília A limitação das compensações tributárias prevista na lei de ajuste fiscal (LC 239 de 2026) […] O post Limite a compensações tributárias exige revisão de créditos, diz executivo apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "30/11/2026",
@@ -148,24 +145,21 @@
       "titulo": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
-      "resumo": "Caso do McDonald’s mostra como composição, NCM e enquadramento legal podem alterar a carga tributária e por que os cadastros fiscais precisam ser revistos para CBS e IBS . Leia mais em https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
-      "novo": true
+      "resumo": "Caso do McDonald’s mostra como composição, NCM e enquadramento legal podem alterar a carga tributária e por que os cadastros fiscais precisam ser revistos para CBS e IBS . Leia mais em https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/"
     },
     {
       "data": "30/11/2026",
       "titulo": "CBS 2027: veja quais estoques podem gerar crédito presumido",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
-      "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar as regras de elegibilidade. Leia mais em https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
-      "novo": true
+      "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar as regras de elegibilidade. Leia mais em https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/"
     },
     {
       "data": "30/11/2026",
       "titulo": "PIS/Cofins: como separar créditos próprios e recebidos na sucessão",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81293/pis-cofins-como-separar-creditos-proprios-e-recebidos-na-sucessao/",
-      "resumo": "Aproveitamento de créditos na sucessão empresarial depende da origem dos valores, da operação societária e dos requisitos previstos na legislação. Leia mais em https://www.contabeis.com.br/noticias/81293/pis-cofins-como-separar-creditos-proprios-e-recebidos-na-sucessao/",
-      "novo": true
+      "resumo": "Aproveitamento de créditos na sucessão empresarial depende da origem dos valores, da operação societária e dos requisitos previstos na legislação. Leia mais em https://www.contabeis.com.br/noticias/81293/pis-cofins-como-separar-creditos-proprios-e-recebidos-na-sucessao/"
     },
     {
       "data": "30/11/2026",
