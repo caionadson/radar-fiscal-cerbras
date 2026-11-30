@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T13:58:26-03:00",
+  "gerado_em": "2026-11-30T16:00:08-03:00",
   "versao": "2.0",
   "revisao_radar": "30 nov/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-11-30T13:57:56-03:00"
+        "verificado_em": "2026-11-30T15:59:37-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [Errno 104] Connection reset by peer>",
-        "verificado_em": "2026-11-30T13:58:07-03:00"
+        "verificado_em": "2026-11-30T15:59:48-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-11-30T13:58:10-03:00"
+        "verificado_em": "2026-11-30T15:59:52-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-11-30T13:58:12-03:00"
+        "verificado_em": "2026-11-30T15:59:54-03:00"
       }
     ]
   },
@@ -118,6 +118,30 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
       "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Atualmente, a tributação pelo ISS segue, como regra, a lógica da origem, concentrando a arrecadação no município em que está localizado o estabelecimento prestador. Com a reforma tributária, o IBS – Imposto sobre Bens […]"
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Reforma Tributária: base de conhecimento evita que o escritório responda a mesma dúvida",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81287/reforma-tributaria-base-de-conhecimento-evita-que-o-escritorio-responda-a-mesma-duvida/",
+      "resumo": "Veja como escritórios contábeis podem criar uma base de conhecimento para organizar orientações aos clientes durante a transição da Reforma Tributária . Leia mais em https://www.contabeis.com.br/noticias/81287/reforma-tributaria-base-de-conhecimento-evita-que-o-escritorio-responda-a-mesma-duvida/",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "NFS-e pelo tomador: veja o que testar na importação",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81273/nfs-e-pelo-tomador-veja-o-que-testar-na-importacao/",
+      "resumo": "Veja como identificar emitente e prestador estrangeiro na NFS-e de importação, conferir os dados e preparar os testes antes da implantação prevista. Leia mais em https://www.contabeis.com.br/noticias/81273/nfs-e-pelo-tomador-veja-o-que-testar-na-importacao/",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Split payment: Serpro relata testes com 20 empresas",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/",
+      "resumo": "Diretora do Serpro relata testes do split payment com 20 empresas. Veja o que a Receita confirmou e o que depende de ato conjunto com o CGIBS. Leia mais em https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/",
+      "novo": true
     },
     {
       "data": "30/11/2026",
@@ -222,8 +246,7 @@
       "titulo": "DANFE digital: quando a impressão pode ser dispensada em SP?",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81242/danfe-digital-quando-a-impressao-pode-ser-dispensada-em-sp/",
-      "resumo": "Sefaz-SP esclarece em quais operações o DANFE eletrônico pode substituir a versão impressa durante o transporte de mercadorias. Leia mais em https://www.contabeis.com.br/noticias/81242/danfe-digital-quando-a-impressao-pode-ser-dispensada-em-sp/",
-      "novo": true
+      "resumo": "Sefaz-SP esclarece em quais operações o DANFE eletrônico pode substituir a versão impressa durante o transporte de mercadorias. Leia mais em https://www.contabeis.com.br/noticias/81242/danfe-digital-quando-a-impressao-pode-ser-dispensada-em-sp/"
     },
     {
       "data": "27/11/2026",
@@ -245,27 +268,6 @@
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/institucional-portal-reforma-tributaria/evento-do-portal-reune-100-pessoas-para-debater-efeitos-da-reforma-tributaria-na-zona-franca-de-manaus/",
       "resumo": "Por Enzo Bernardes, de Brasília A implementação da reforma tributária exigirá mudanças nos processos internos, nos sistemas de gestão e […] O post Evento do Portal reúne 100 pessoas para debater efeitos da reforma tributária na Zona Franca de Manaus apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Apuração assistida da CBS exige controle das empresas e não substitui trabalho fiscal, diz CEO",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/apuracao-assistida-da-cbs-exige-controle-das-empresas-e-nao-substitui-trabalho-fiscal-diz-ceo/",
-      "resumo": "Por Enzo Bernardes, de Brasília A apuração assistida da CBS (Contribuição sobre Bens e Serviços) não dispensará as empresas de […] O post Apuração assistida da CBS exige controle das empresas e não substitui trabalho fiscal, diz CEO apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Reforma tributária exige prioridade para higienização de dados cadastrais, diz especialista",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/reforma-tributaria-exige-prioridade-para-higienizacao-de-dados-cadastrais-diz-especialista/",
-      "resumo": "Por Enzo Bernardes, de Brasília A higienização dos dados cadastrais deve ser uma das primeiras medidas adotadas pelas empresas na […] O post Reforma tributária exige prioridade para higienização de dados cadastrais, diz especialista apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Reforma tributária é oportunidade para a Zona Franca, diz presidente do Centro da Indústria do Amazonas",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/reforma-tributaria-e-oportunidade-para-a-zona-franca-diz-presidente-do-centro-da-industria-do-amazonas/",
-      "resumo": "Por Enzo Bernardes, de Brasília O presidente do Cieam (Centro da Indústria do Estado do Amazonas), Lúcio Flavio, considera que […] O post Reforma tributária é oportunidade para a Zona Franca, diz presidente do Centro da Indústria do Amazonas apareceu primeiro em Portal Reforma Tributária ."
     }
   ],
   "nts_criticas_lucro_real": [
