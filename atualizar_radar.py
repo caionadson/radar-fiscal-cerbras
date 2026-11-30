@@ -423,8 +423,7 @@ def gerar_briefing_com_ia(noticias: list[dict]) -> tuple[dict, str]:
         print("[ia] GEMINI_API_KEY não configurada. Usando fallback.")
         return fallback, "fallback_sem_chave"
 
-    noticias_info = "
-".join(
+    noticias_info = "\n".join(
         [
             f"- DATA: {n.get('data', '')} | FONTE: {n.get('fonte', '')} | TÍTULO: {n.get('titulo', '')} | RESUMO: {n.get('resumo', 'N/D')} | LINK: {n.get('url', '')}"
             for n in noticias[:18]
@@ -525,8 +524,7 @@ def executar_atualizacao(json_path: Path = DEFAULT_JSON, usar_rss: bool = True, 
     noticias = mesclar_noticias(rss_itens, json_path=json_path)
     payload = montar_payload(monitoramento, noticias, origem=origem)
     json_path.write_text(
-        json.dumps(payload, ensure_ascii=False, indent=2) + "
-",
+        json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     return payload

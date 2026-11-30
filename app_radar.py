@@ -63,8 +63,7 @@ def save_data(data: dict) -> None:
     data["revisao_radar"] = data.get("revisao_radar") or motor.revisao_label()
     data["versao"] = "2.0"
     JSON_PATH.write_text(
-        json.dumps(data, ensure_ascii=False, indent=2) + "
-",
+        json.dumps(data, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
