@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T04:25:44.373024-03:00",
+  "gerado_em": "2026-11-30T06:27:31.634360-03:00",
   "versao": "1.6",
   "revisao_radar": "30 nov/2026",
   "automacao": {
@@ -9,23 +9,23 @@
   "briefing": {
     "titulo": "Briefing do dia — Foco em Risco e Ação",
     "bullets": [
-      "RISCO: A indicação de alíquota da CBS em 11,3% aliada ao travamento de caixa por propostas governamentais exige atenção imediata para evitar perda de créditos e estrangulamento do fluxo financeiro no Lucro Real.",
-      "AÇÃO: Acessar imediatamente o ambiente piloto da CBS disponibilizado pela Receita Federal, validar a inclusão da DeRE e parametrizar o ERP para o correto destaque do IBS/CBS nos documentos fiscais.",
-      "PRAZO: Ambiente piloto da CBS já disponível para testes; adequação de sistemas prioritária para o ciclo de transição de 2027 e prazo do PEPC/CFC até 31/12/2026."
+      "RISCO: A dependência passiva da apuração assistida do IBS/CBS aliada a cadastros fiscais desatualizados expõe as empresas do Lucro Real ao risco de glosa de créditos, autuações e distorções no fluxo de caixa na execução de teses tributárias.",
+      "AÇÃO: Auditoria interna imediata dos cadastros de produtos (NCM/NBS) e clientes/fornecedores, além de estabelecer controles rígidos para conferência paralela das apurações pré-preenchidas pelo Fisco.",
+      "PRAZO: Implementação imediata dos processos de higienização de dados antes da fase de testes da apuração assistida, com atenção ao encerramento do exercício e prazo final de compliance do PEPC/CFC em 31/12/2026."
     ],
-    "acao_prioritaria": "Homologar a emissão de documentos no ambiente piloto da CBS/DeRE e ajustar os ERPs para o destaque de IBS/CBS a fim de proteger o caixa e garantir o aproveitamento integral de créditos fiscais."
+    "acao_prioritaria": "Iniciar saneamento cadastral e implementar dupla checagem na apuração assistida do IBS/CBS para mitigar perda de créditos operacionais."
   },
   "alertas": [
     {
       "tipo": "critico",
-      "titulo": "Risco de Inconsistência no Destaque da CBS/IBS e Perda de Créditos",
-      "texto": "A liberação do ambiente piloto da CBS com a DeRE exige testes de emissão imediatos. Falhas na adequação dos sistemas para o destaque do IVA Dual causarão inconsistências fiscais, atraso na homologação de créditos tributários e potencial retenção de caixa.",
+      "titulo": "Inconsistência de Dados Cadastrais e Risco na Apuração Assistida",
+      "texto": "A apuração assistida do Fisco não substitui a responsabilidade tributária da empresa. Cadastros de mercadorias e serviços desatualizados (NCM/NBS) resultarão em cálculo incorreto do IBS/CBS, perda de créditos não cumulativos e autuações por descumprimento de obrigações acessórias.",
       "prazo": "Já em vigor"
     },
     {
       "tipo": "critico",
-      "titulo": "Pressão Financeira e Alíquota CBS de 11,3%",
-      "texto": "A alíquota estimada da CBS de 11,3% e propostas que afetam o fluxo de caixa das empresas exigem revisão urgente da precificação, planejamento financeiro e reavaliação dos impactos do Imposto Seletivo na margem do Lucro Real.",
+      "titulo": "Descompasso Financeiro na Exclusão da CBS do ICMS",
+      "texto": "Decisões favoráveis à tese tributária não se convertem imediatamente em caixa. A compensação ou restituição exige trânsito em julgado e rito administrativo rigoroso; assumir o ganho de causa de forma antecipada sem a devida homologação compromete a liquidez financeira.",
       "prazo": "Já em vigor"
     }
   ],
@@ -33,31 +33,88 @@
     {
       "quando": "31/12/2026",
       "urgencia": "urgente",
-      "titulo": "Conclusão de 40 Pontos no PEPC - CFC",
-      "detalhe": "Profissionais de contabilidade e responsáveis técnicos tributários devem completar a pontuação do Programa de Educação Profissional Continuada para evitar penalidades e manter a regularidade junto ao CFC."
-    },
-    {
-      "quando": "Imediato",
-      "urgencia": "urgente",
-      "titulo": "Testes no Ambiente Piloto da CBS e DeRE",
-      "detalhe": "Submeter transações da empresa no ambiente da Receita Federal para homologar o funcionamento da DeRE e assegurar compliance na transição tributária."
+      "titulo": "Encerramento do Prazo de Pontuação no PEPC (CFC)",
+      "detalhe": "Auditores independentes e responsáveis técnicos de empresas de grande porte devem concluir a comprovação dos 40 pontos no Programa de Educação Profissional Continuada junto ao CFC para manter a regularidade do registro e assinar demonstrações financeiras."
     }
   ],
   "novas_normas": [
     {
-      "tipo": "MP",
-      "titulo": "Medida Provisória do Imposto Seletivo e Regras de Transição do IPI",
-      "descricao": "Regulamenta a cobrança do Imposto Seletivo (IS) e estabelece as diretrizes de transição para as alíquotas do IPI, afetando a precificação, a composição de custos operacionais e os créditos no Lucro Real.",
-      "link": "https://www.in.gov.br/consulta/-/buscar/dou?q=medida+provisoria+imposto+seletivo",
-      "instituicao": "Governo Federal"
+      "tipo": "Ato",
+      "titulo": "Criação do Observatório de Disputas Judiciais da Reforma Tributária do STJ",
+      "descricao": "Instituição de estrutura no Superior Tribunal de Justiça para monitorar, prevenir e padronizar o contencioso judicial emergente do IBS e da CBS, visando a previsibilidade e uniformização da jurisprudência.",
+      "link": "https://www.reformatributaria.com/justica/stj-cria-observatorio-para-acompanhar-disputas-judiciais-da-reforma-tributaria/",
+      "instituicao": "STJ"
     }
   ],
   "noticias": [
+    {
+      "data": "28/11/2026",
+      "titulo": "CBS na base do ICMS: ganhar a ação não é ganhar o caixa",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/opiniao/cbs-na-base-do-icms-ganhar-a-acao-nao-e-ganhar-o-caixa/",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Condomínios terão modelo simplificado para emissão de notas fiscais com IBS/CBS",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/iva/condominios-terao-modelo-simplificado-para-emissao-de-notas-fiscais-com-ibs-cbs/",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Evento do Portal reúne 100 pessoas para debater efeitos da reforma tributária na Zona Franca de Manaus",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/institucional-portal-reforma-tributaria/evento-do-portal-reune-100-pessoas-para-debater-efeitos-da-reforma-tributaria-na-zona-franca-de-manaus/",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Apuração assistida da CBS exige controle das empresas e não substitui trabalho fiscal, diz CEO",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/apuracao-assistida-da-cbs-exige-controle-das-empresas-e-nao-substitui-trabalho-fiscal-diz-ceo/",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Reforma tributária exige prioridade para higienização de dados cadastrais, diz especialista",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/reforma-tributaria-exige-prioridade-para-higienizacao-de-dados-cadastrais-diz-especialista/",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Reforma tributária é oportunidade para a Zona Franca, diz presidente do Centro da Indústria do Amazonas",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/reforma-tributaria-e-oportunidade-para-a-zona-franca-diz-presidente-do-centro-da-industria-do-amazonas/",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Futuro ministro da Fazenda já elogiou reforma tributária: “Frescor e modernidade”",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/futuro-ministro-da-fazenda-ja-elogiou-reforma-tributaria-frescor-e-modernidade/",
+      "novo": true
+    },
     {
       "data": "27/11/2026",
       "titulo": "Não perca o prazo: profissionais têm até 31 de dezembro para completar 40 pontos no PEPC",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/nao-perca-o-prazo-profissionais-tem-ate-31-de-dezembro-para-completar-40-pontos-no-pepc/"
+    },
+    {
+      "data": "26/11/2026",
+      "titulo": "STJ cria observatório para acompanhar disputas judiciais da reforma tributária",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/justica/stj-cria-observatorio-para-acompanhar-disputas-judiciais-da-reforma-tributaria/",
+      "novo": true
+    },
+    {
+      "data": "26/11/2026",
+      "titulo": "CBS de 11,3%: onde está a margem do pequeno empresário",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/cbs-de-113-onde-esta-a-margem-do-pequeno-empresario/",
+      "novo": true
     },
     {
       "data": "26/11/2026",
@@ -88,61 +145,6 @@
       "titulo": "CFC disponibiliza capacitação completa sobre Contabilidade Imobiliária e de Construtoras",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/cfc-disponibiliza-capacitacao-completa-sobre-contabilidade-imobiliaria-e-de-construtoras/"
-    },
-    {
-      "data": "23/11/2026",
-      "titulo": "Comitê Gestor do IBS indica membros que farão harmonização tributária com a CBS",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/iva/comite-gestor-do-ibs-indica-membros-que-farao-harmonizacao-tributaria-com-a-cbs/",
-      "novo": true
-    },
-    {
-      "data": "23/11/2026",
-      "titulo": "Receita libera para todas as empresas ambiente piloto da CBS com inclusão da DeRE; acesse",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/iva/receita-libera-para-todas-as-empresas-ambiente-piloto-da-cbs-com-inclusao-da-dere-acesse/"
-    },
-    {
-      "data": "23/11/2026",
-      "titulo": "Deputados têm a chance de rejeitar a proposta do governo que trava o caixa das empresas",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/deputados-rejeitar-proposta-governo-trava-caixa-empresas/"
-    },
-    {
-      "data": "20/11/2026",
-      "titulo": "Flexibilizações da reforma são bem vistas por especialistas, mas ainda há ressalvas",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/governo/flexibilizacoes-da-reforma-sao-bem-vistas-por-especialistas-mas-ainda-ha-ressalvas/"
-    },
-    {
-      "data": "20/11/2026",
-      "titulo": "Reforma Tributária: o consumidor também precisa entrar na conversa",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/reforma-tributaria-o-consumidor-tambem-precisa-entrar-nessa-conversa/"
-    },
-    {
-      "data": "20/11/2026",
-      "titulo": "Reforma Tributária 2027: o custo de uma área tributária que não está pronta",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/reforma-tributaria-2027-o-custo-de-uma-area-tributaria-que-nao-esta-pronta/"
-    },
-    {
-      "data": "19/11/2026",
-      "titulo": "Receita Federal e Comitê Gestor do IBS e CFC vão orientar 25 mil contadores sobre destaque de CBS/IBS",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/receita-federal-e-comite-gestor-do-ibs-e-cfc-vao-orientar-25-mil-contadores-sobre-destaque-de-cbs-ibs/"
-    },
-    {
-      "data": "04/11/2026",
-      "titulo": "Governo publica Medida Provisória regulamentando o Imposto Seletivo e regras de transição do IPI",
-      "fonte": "Ministério da Fazenda",
-      "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=medida+provisoria+imposto+seletivo"
-    },
-    {
-      "data": "02/11/2026",
-      "titulo": "CBS de 11,3% surpreende empresas e pressiona preços, dizem especialistas",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/iva/aliquota-de-113-da-cbs-surpreende-empresas-e-pressiona-precos-dizem-especialistas/"
     }
   ],
   "nts_criticas_lucro_real": [
