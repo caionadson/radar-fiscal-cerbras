@@ -1,40 +1,72 @@
 {
-  "gerado_em": "2026-11-30T10:30:00-03:00",
+  "gerado_em": "2026-11-30T11:04:04-03:00",
   "versao": "2.0",
   "revisao_radar": "30 nov/2026",
   "automacao": {
-    "origem": "pacote_atualizado",
-    "status_ia": "aguardando_execucao",
-    "fontes_ok": 4,
-    "fontes_total": 4
+    "origem": "github_actions",
+    "status_ia": "fallback_erro_api",
+    "fontes_ok": 3,
+    "fontes_total": 4,
+    "monitoramento": [
+      {
+        "id": "portal_rt",
+        "label": "Portal da Reforma Tributária",
+        "url": "https://www.reformatributaria.com/",
+        "ok": true,
+        "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
+        "erro": null,
+        "verificado_em": "2026-11-30T11:03:33-03:00"
+      },
+      {
+        "id": "rfb",
+        "label": "Receita Federal — RTC",
+        "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
+        "ok": false,
+        "titulo_pagina": null,
+        "erro": "<urlopen error [Errno 104] Connection reset by peer>",
+        "verificado_em": "2026-11-30T11:03:44-03:00"
+      },
+      {
+        "id": "nfe",
+        "label": "Portal Nacional NF-e",
+        "url": "https://www.nfe.fazenda.gov.br",
+        "ok": true,
+        "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
+        "erro": null,
+        "verificado_em": "2026-11-30T11:03:47-03:00"
+      },
+      {
+        "id": "cfc",
+        "label": "Conselho Federal de Contabilidade",
+        "url": "https://cfc.org.br",
+        "ok": true,
+        "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
+        "erro": null,
+        "verificado_em": "2026-11-30T11:03:50-03:00"
+      }
+    ]
   },
   "briefing": {
     "titulo": "Briefing do dia — Foco em Risco e Ação",
     "bullets": [
       "Risco Operacional: Ano-teste em curso exige destaque de CBS (0,9%) e IBS (0,1%) nos documentos fiscais para garantir dispensa do recolhimento.",
-      "Ação Prioritária: Validar regras de CST e cClassTrib (v1.71) no ERP e no e-Capturador XML para evitar rejeição de NF-e/CT-e e glosa futura de créditos.",
-      "Radar Legislativo: Senado tem até 15/12 para deliberar a alíquota de referência da CBS (cálculo TCU de 11,3468%) e regulamentação do Imposto Seletivo."
+      "Ação Prioritária: Validar regras de CST e cClassTrib (v1.71) no ERP para evitar rejeição de NF-e/CT-e e perda futura de créditos financeiros.",
+      "Prazo Estratégico: Acompanhar deliberação do Senado sobre a alíquota de referência da CBS (proposta TCU de 11,3%) até 15/12/2026."
     ],
-    "acao_prioritaria": "Auditar a parametrização de CST e cClassTrib nas emissões e entradas de NF-e/CT-e da Cerbras."
+    "acao_prioritaria": "Auditar a parametrização de CST e cClassTrib nas emissões de NF-e e CT-e da Cerbras."
   },
   "alertas": [
     {
       "tipo": "critico",
       "titulo": "Campos obrigatórios nas notas (Ano-Teste)",
-      "texto": "NF-e, NFC-e e CT-e já exigem destaque de CBS/IBS. O cumprimento das obrigações acessórias é condição para dispensa do recolhimento em 2026.",
+      "texto": "NF-e, NFC-e e CT-e exigem destaque de CBS/IBS. O descumprimento das obrigações acessórias afasta a dispensa de recolhimento.",
       "prazo": "Já em vigor — validar no ERP"
     },
     {
       "tipo": "atencao",
       "titulo": "Alíquota de Referência CBS — Senado",
-      "texto": "TCU encaminhou cálculo de 11,3468%. Senado tem até 15/12/2026 para fixar a alíquota de 2027, impactando formação de preços e margem.",
-      "prazo": "Até 15 de dezembro de 2026"
-    },
-    {
-      "tipo": "info",
-      "titulo": "Ato Técnico Conjunto nº 10/2026",
-      "texto": "Pacote de NTs (2025.002, 2026.006, 2026.008 e tabela cClassTrib v1.71) em vigor para adequação dos leiautes.",
-      "prazo": "Publicado no DOU"
+      "texto": "Cálculo técnico do TCU apontou 11,3468%. Senado tem até 15/12 para fixar a alíquota de 2027, impactando precificação e margem.",
+      "prazo": "Até 15/12/2026"
     }
   ],
   "prazos": [
@@ -42,73 +74,220 @@
       "quando": "Contínuo",
       "urgencia": "urgente",
       "titulo": "Validação diária de NF-e / NFC-e / CT-e",
-      "detalhe": "Conferir CST, cClassTrib e destaque de CBS/IBS nas emissões e no recebimento XML."
+      "detalhe": "Conferir CST, cClassTrib e destaque de CBS/IBS nas operações de saída e entrada."
     },
     {
       "quando": "15/12/2026",
       "urgencia": "atencao",
-      "titulo": "Senado — Alíquota de referência da CBS",
-      "detalhe": "Prazo legal para deliberação da alíquota de 2027."
+      "titulo": "Senado — Fixação da alíquota CBS 2027",
+      "detalhe": "Revisar formação de preços e projeção de fluxo de caixa conforme alíquota aprovada."
     },
     {
       "quando": "31/12/2026",
       "urgencia": "normal",
-      "titulo": "Inventário e Créditos na virada do ano",
-      "detalhe": "Fechamento de estoque e transição PIS/Cofins para CBS."
+      "titulo": "Fechamento de Estoque e Créditos",
+      "detalhe": "Levantamento de inventário para transição PIS/Cofins -> CBS em 01/01/2027."
+    }
+  ],
+  "novas_normas": [],
+  "noticias": [
+    {
+      "data": "30/11/2026",
+      "titulo": "Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-profissionais-e-liderancas-em-roraima/",
+      "resumo": "Encontro na Assembleia Legislativa promoveu palestras, debates e homenagens, com foco nos impactos práticos do novo sistema tributário O projeto Reforma Tributária pelo Brasil chegou a Roraima e reuniu, na última sexta-feira (27), contadores, empresários e lideranças no Plenarinho da Assembleia Legislativa do estado. O encontro promoveu uma jornada de conhecimento e troca de ex",
+      "novo": true
     },
     {
-      "quando": "01/01/2027",
-      "urgencia": "normal",
-      "titulo": "Início da CBS Integral e Imposto Seletivo",
-      "detalhe": "Extinção de PIS/Cofins e entrada em vigor da cobrança efetiva da CBS."
-    }
-  ],
-  "novas_normas": [
+      "data": "30/11/2026",
+      "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios/",
+      "resumo": "A emissão de documento fiscal será exigida apenas em situações específicas previstas em lei e será realizada por meio de um processo simplificado, desenvolvido em diálogo com as entidades representativas do setor Informações divulgadas recentemente sobre a Reforma Tributária sobre o Consumo têm gerado dúvidas quanto à suposta obrigatoriedade de emissão de documentos fiscais por",
+      "novo": true
+    },
     {
-      "tipo": "Ato",
-      "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 10/2026",
-      "descricao": "Aprova pacote de Notas Técnicas da NF-e/NFC-e e atualiza a tabela cClassTrib para v1.71.",
-      "link": "https://www.in.gov.br/web/dou/-/ato-tecnico-conjunto-rfb/sufis/cgibs/diretoria-executiva-n-10-de-28-de-outubro-de-2026-741177669",
-      "instituicao": "RFB / CGIBS"
-    }
-  ],
-  "noticias": [
+      "data": "30/11/2026",
+      "titulo": "Projeto Reforma Tributária pelo Brasil promove atualização em Goiás",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/projeto-reforma-tributaria-pelo-brasil-promove-atualizacao-em-goias/",
+      "resumo": "Evento debateu regulamentação da CBS e do IBS, integração tecnológica e reflexos do novo sistema tributário nos negócios A Reforma Tributária já é uma realidade, e preparar os profissionais da contabilidade para as transformações que ela representa é fundamental. Com esse propósito, Goiânia recebeu, na sexta-feira (27), a edição Goiás do projeto Reforma Tributária pelo […]",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
+      "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Atualmente, a tributação pelo ISS segue, como regra, a lógica da origem, concentrando a arrecadação no município em que está localizado o estabelecimento prestador. Com a reforma tributária, o IBS – Imposto sobre Bens […]",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Condomínios: veja quando será exigida nota fiscal com IBS e CBS",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81274/condominios-veja-quando-sera-exigida-nota-fiscal-com-ibs-e-cbs/",
+      "resumo": "Receita Federal e CGIBS esclarecem que a emissão fiscal não será obrigatória para todos os condomínios e explicam as exceções. Leia mais em https://www.contabeis.com.br/noticias/81274/condominios-veja-quando-sera-exigida-nota-fiscal-com-ibs-e-cbs/",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Reforma Tributária 2027: sua empresa está preparada?",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81265/reforma-tributaria-2027-sua-empresa-esta-preparada/",
+      "resumo": "Portal Contábeis e Xpertax promovem live sobre a Reforma Tributária 2027, com simulações, casos práticos e uso de inteligência artificial. Leia mais em https://www.contabeis.com.br/noticias/81265/reforma-tributaria-2027-sua-empresa-esta-preparada/",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Reforma Tributária: pendências geram pedido de adiamento",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/",
+      "resumo": "CNC, CNA e CNT acionaram o STF para adiar a cobrança da CBS e do IBS ; Receita mantém previsão de início em janeiro. Leia mais em https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "NFS-e: novas atualizações incluem mudanças em APIs e calculadora",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81269/nfs-e-novas-atualizacoes-incluem-mudancas-em-apis-e-calculadora/",
+      "resumo": "Plataforma da NFS-e Nacional recebe melhorias em APIs e na Calculadora de Tributos, com novas validações e consultas para os municípios. Leia mais em https://www.contabeis.com.br/noticias/81269/nfs-e-novas-atualizacoes-incluem-mudancas-em-apis-e-calculadora/",
+      "novo": true
+    },
+    {
+      "data": "29/11/2026",
+      "titulo": "Ferramenta gratuita reúne mudanças para MEIs e pequenos negócios",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/ferramenta-gratuita-reune-mudancas-para-meis-e-pequenos-negocios/",
+      "resumo": "Plataforma apresenta 11 medidas sobre faturamento, impostos e dívidas Microempreendedores individuais (MEIs) e donos de pequenos negócios podem consultar gratuitamente as mudanças previstas nas regras de faturamento, tributação e regularização de dívidas. O Radar das Mudanças para Pequenos Negócios reúne 11 medidas relacionadas à reforma tributária e ao pacote Prospera MEI, com",
+      "novo": true
+    },
+    {
+      "data": "29/11/2026",
+      "titulo": "Reforma Tributária pelo Brasil reúne 200 participantes em Vitória",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-200-participantes-em-vitoria/",
+      "resumo": "Encontro no Espírito Santo promoveu debates sobre os impactos das novas regras tributárias e as oportunidades para empresas e profissionais da contabilidade O projeto Reforma Tributária pelo Brasil chegou ao Espírito Santo e reuniu cerca de 200 participantes no Auditório do Sebrae, em Vitória, no dia 26 de novembro. Especialistas e lideranças do setor participaram […]",
+      "novo": true
+    },
+    {
+      "data": "29/11/2026",
+      "titulo": "Cerca de 200 profissionais, entre empresários, gestores e contadores, participam do seminário Reforma Tributária pelo Brasil, edição MT",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/cerca-de-200-profissionais-entre-empresarios-gestores-e-contadores-participam-do-seminario-reforma-tributaria-pelo-brasil-edicao-mt/",
+      "resumo": "Por Lousdembergue Rondon Cerca de 200 profissionais, entre empresários, gestores e contadores, participaram do seminário Reforma Tributária pelo Brasil nesta quinta-feira (26.11), no auditório da Câmara dos Dirigentes Lojistas (CDL), em Cuiabá. O evento reuniu cinco especialistas para discutir as transformações no sistema tributário brasileiro e seus impactos para as empresas e",
+      "novo": true
+    },
+    {
+      "data": "29/11/2026",
+      "titulo": "Reforma tributária: 5 medidas para empresas se prepararem para 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/",
+      "resumo": "CBS começa a ser cobrada em 2027 e exige revisão de preços, fornecedores, contratos, imóveis e informações fiscais das empresas. Leia mais em https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/",
+      "novo": true
+    },
+    {
+      "data": "28/11/2026",
+      "titulo": "IRRF sobre aluguel: como calcular com dois proprietários",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/",
+      "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash Empresa que aluga imóvel de mais de um proprietário deve calcular o IRRF por beneficiário. Veja como conferir contrato, rateio e pagamentos. Leia mais em https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Ibracon promove Hackathon para promover desafios entre alunos e professores de Ciências Contábeis",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/ibracon-promove-hackathon-para-desafiar-estudantes-de-ciencias-contabeis/",
+      "resumo": "Instituições de Ensino Superior já podem inscrever suas equipes na competição Transformar ideias em soluções para os desafios da Auditoria Independente é a proposta da 5ª edição do Hackathon do Ibracon, que está com inscrições abertas para Instituições de Ensino Superior (IES). A iniciativa oferece a estudantes e professores a oportunidade de aplicar conhecimentos adquiridos em",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "Presidente da Fenacon debate split payment e os desafios da Reforma Tributária no 8º Congresso de Direito Tributário do Codecon/SP",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/56709/",
+      "resumo": "Os desafios da implementação da Reforma Tributária e os impactos dos novos mecanismos de arrecadação sobre o ambiente de negócios estiveram no centro da programação do 8º Congresso de Direito Tributário do Conselho Estadual de Defesa do Contribuinte (Codecon/SP), realizado na quarta-feira (25/11), na sede da FecomercioSP, em São Paulo. Com o tema “A nova […]",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "SAFs e associações: diferenças na tributação dos clubes",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81179/safs-e-associacoes-diferencas-na-tributacao-dos-clubes/",
+      "resumo": "Entenda como a reforma tributária afeta SAFs e associações esportivas e quais fatores fiscais, financeiros e de governança pesam na escolha. Leia mais em https://www.contabeis.com.br/noticias/81179/safs-e-associacoes-diferencas-na-tributacao-dos-clubes/",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "DANFE digital: quando a impressão pode ser dispensada em SP?",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81242/danfe-digital-quando-a-impressao-pode-ser-dispensada-em-sp/",
+      "resumo": "Sefaz-SP esclarece em quais operações o DANFE eletrônico pode substituir a versão impressa durante o transporte de mercadorias. Leia mais em https://www.contabeis.com.br/noticias/81242/danfe-digital-quando-a-impressao-pode-ser-dispensada-em-sp/",
+      "novo": true
+    },
+    {
+      "data": "27/11/2026",
+      "titulo": "CPRB: retenção na NFe contribuição da empresa têm cálculos diferentes",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81237/cprb-retencao-na-nfe-contribuicao-da-empresa-tem-calculos-diferentes/",
+      "resumo": "Entenda por que a retenção previdenciária de 3,5% ou 11% na nota fiscal não corresponde ao cálculo da CPRB devida pela prestadora. Leia mais em https://www.contabeis.com.br/noticias/81237/cprb-retencao-na-nfe-contribuicao-da-empresa-tem-calculos-diferentes/",
+      "novo": true
+    },
+    {
+      "data": "26/11/2026",
+      "titulo": "Evento debate desafios e perspectivas da contabilidade regulatória no Brasil",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/evento-debate-desafios-e-perspectivas-da-contabilidade-regulatoria-no-brasil/",
+      "resumo": "Os profissionais da contabilidade que atuam em empresas com atividades sujeitas à regulação tarifária terão a oportunidade de aprofundar seus conhecimentos sobre a IFRS 20 e os desafios relacionados à sua implementação. No dia 1º de dezembro de 2026, a Fundação de Apoio aos Comitês de Pronunciamentos Contábeis e de Sustentabilidade (FACPCS) promoverá o evento “IFRS 20 – A Nova ",
+      "novo": true
+    },
+    {
+      "data": "25/11/2026",
+      "titulo": "Falta uma semana para evento nacional de perícia contábil",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/falta-uma-semana-para-evento-nacional-de-pericia-contabil/",
+      "resumo": "Na próxima quarta-feira (2), acontece a Conferência Nacional de Perícia Contábil (CNPC). Realizado na modalidade híbrida, com atividades presenciais em Brasília/DF, o evento gera 13 pontos para o Programa de Educação Profissional Continuada (PEPC) para peritos. Ao todo, a programação envolve cerca de 16 horas de atividades, entre painéis, palestras e debates. A agenda do encont",
+      "novo": true
+    },
     {
       "data": "23/11/2026",
       "titulo": "Comitê Gestor do IBS indica membros que farão harmonização tributária com a CBS",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/iva/comite-gestor-do-ibs-indica-membros-que-farao-harmonizacao-tributaria-com-a-cbs/",
-      "resumo": "Grupo técnico atuará na padronização de regulamentos e obrigações acessórias entre União, Estados e Municípios.",
-      "novo": true
+      "resumo": "Por Redação O Comitê Gestor do IBS (Imposto sobre Bens e Serviços) publicou nesta 2ª feira (23.nov.2026) uma portaria (CGIBS […] O post Comitê Gestor do IBS indica membros que farão harmonização tributária com a CBS apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "23/11/2026",
-      "titulo": "Receita libera para todas as empresas ambiente piloto da CBS com inclusão da DeRE",
+      "titulo": "Receita libera para todas as empresas ambiente piloto da CBS com inclusão da DeRE; acesse",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/iva/receita-libera-para-todas-as-empresas-ambiente-piloto-da-cbs-com-inclusao-da-dere-acesse/",
-      "resumo": "Contribuintes já podem testar a apuração assistida e a Declaração de Regimes Específicos no ambiente de homologação.",
+      "resumo": "Por Redação A Receita Federal anunciou em 20 de novembro que irá ampliar o acesso ao ambiente de produção restrita […] O post Receita libera para todas as empresas ambiente piloto da CBS com inclusão da DeRE; acesse apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "23/11/2026",
+      "titulo": "Deputados têm a chance de rejeitar a proposta do governo que trava o caixa das empresas",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/opiniao/deputados-rejeitar-proposta-governo-trava-caixa-empresas/",
+      "resumo": "O Senado manteve o art. 6º-F do PLP 299/2026, que autoriza o Executivo a reduzir, por ato próprio, a compensação cruzada de créditos tributários. A decisão agora é da Câmara. O post Deputados têm a chance de rejeitar a proposta do governo que trava o caixa das empresas apareceu primeiro em Portal Reforma Tributária .",
       "novo": true
     },
     {
-      "data": "19/11/2026",
-      "titulo": "Receita Federal, Comitê Gestor do IBS e CFC orientam contadores sobre destaque de CBS/IBS",
+      "data": "22/11/2026",
+      "titulo": "Nuvem já concentra 73,5% dos projetos de ERP",
       "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/receita-federal-e-comite-gestor-do-ibs-e-cfc-vao-orientar-25-mil-contadores-sobre-destaque-de-cbs-ibs/",
-      "resumo": "Força-tarefa nacional detalha preenchimento correto de CST e cClassTrib nos documentos eletrônicos."
+      "url": "https://www.reformatributaria.com/tecnologia/nuvem-ja-concentra-735-dos-projetos-de-erp/",
+      "resumo": "Por Leonardo Alexandre Um levantamento da Panorama Consulting Group, que ouviu 170 organizações, mostra que 73,5% usam ERP em nuvem, […] O post Nuvem já concentra 73,5% dos projetos de ERP apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
     },
     {
-      "data": "04/11/2026",
-      "titulo": "Governo publica Medida Provisória regulamentando o Imposto Seletivo e regras de transição do IPI",
-      "fonte": "Ministério da Fazenda / DOU",
-      "url": "https://www.in.gov.br/consulta/-/buscar/dou?q=medida+provisoria+imposto+seletivo",
-      "resumo": "Texto estabelece fatos geradores, base de cálculo e cronograma de redução do IPI para o setor industrial."
-    },
-    {
-      "data": "02/11/2026",
-      "titulo": "CBS de 11,3% surpreende empresas e pressiona preços, dizem especialistas",
+      "data": "20/11/2026",
+      "titulo": "Flexibilizações da reforma são bem vistas por especialistas, mas ainda há ressalvas",
       "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/iva/aliquota-de-113-da-cbs-surpreende-empresas-e-pressiona-precos-dizem-especialistas/",
-      "resumo": "Nota técnica do TCU estima alíquota de referência da CBS em 11,3468% para 2027."
+      "url": "https://www.reformatributaria.com/governo/flexibilizacoes-da-reforma-sao-bem-vistas-por-especialistas-mas-ainda-ha-ressalvas/",
+      "resumo": "Por Gabriel Benevides, de Brasília As flexibilizações da reforma tributária anunciadas em 11 de novembro pela Receita Federal foram bem-recebidas por […] O post Flexibilizações da reforma são bem vistas por especialistas, mas ainda há ressalvas apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
     }
   ],
   "nts_criticas_lucro_real": [
