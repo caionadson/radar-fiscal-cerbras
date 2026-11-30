@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T16:00:08-03:00",
+  "gerado_em": "2026-11-30T17:45:09-03:00",
   "versao": "2.0",
   "revisao_radar": "30 nov/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-11-30T15:59:37-03:00"
+        "verificado_em": "2026-11-30T17:44:39-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [Errno 104] Connection reset by peer>",
-        "verificado_em": "2026-11-30T15:59:48-03:00"
+        "verificado_em": "2026-11-30T17:44:50-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-11-30T15:59:52-03:00"
+        "verificado_em": "2026-11-30T17:44:53-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-11-30T15:59:54-03:00"
+        "verificado_em": "2026-11-30T17:44:55-03:00"
       }
     ]
   },
@@ -93,6 +93,30 @@
   "noticias": [
     {
       "data": "30/11/2026",
+      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
+      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/tecnologia/webinar-do-portal-debatera-desafios-tecnicos-e-operacionais-da-apuracao-assistida/",
+      "resumo": "Por Redação O Portal realizará um webinar na próxima 2ª feira (30.nov.2026) às 17h sobre os desafios técnicos e operacionais […] O post Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Limite a compensações tributárias exige revisão de créditos, diz executivo",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/limite-a-compensacoes-tributarias-exige-revisao-de-creditos-diz-executivo/",
+      "resumo": "Por Enzo Bernardes, de Brasília A limitação das compensações tributárias prevista na lei de ajuste fiscal (LC 239 de 2026) […] O post Limite a compensações tributárias exige revisão de créditos, diz executivo apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
       "titulo": "Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-profissionais-e-liderancas-em-roraima/",
@@ -121,27 +145,48 @@
     },
     {
       "data": "30/11/2026",
+      "titulo": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
+      "resumo": "Caso do McDonald’s mostra como composição, NCM e enquadramento legal podem alterar a carga tributária e por que os cadastros fiscais precisam ser revistos para CBS e IBS . Leia mais em https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "CBS 2027: veja quais estoques podem gerar crédito presumido",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
+      "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar as regras de elegibilidade. Leia mais em https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "PIS/Cofins: como separar créditos próprios e recebidos na sucessão",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81293/pis-cofins-como-separar-creditos-proprios-e-recebidos-na-sucessao/",
+      "resumo": "Aproveitamento de créditos na sucessão empresarial depende da origem dos valores, da operação societária e dos requisitos previstos na legislação. Leia mais em https://www.contabeis.com.br/noticias/81293/pis-cofins-como-separar-creditos-proprios-e-recebidos-na-sucessao/",
+      "novo": true
+    },
+    {
+      "data": "30/11/2026",
       "titulo": "Reforma Tributária: base de conhecimento evita que o escritório responda a mesma dúvida",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81287/reforma-tributaria-base-de-conhecimento-evita-que-o-escritorio-responda-a-mesma-duvida/",
-      "resumo": "Veja como escritórios contábeis podem criar uma base de conhecimento para organizar orientações aos clientes durante a transição da Reforma Tributária . Leia mais em https://www.contabeis.com.br/noticias/81287/reforma-tributaria-base-de-conhecimento-evita-que-o-escritorio-responda-a-mesma-duvida/",
-      "novo": true
+      "resumo": "Veja como escritórios contábeis podem criar uma base de conhecimento para organizar orientações aos clientes durante a transição da Reforma Tributária . Leia mais em https://www.contabeis.com.br/noticias/81287/reforma-tributaria-base-de-conhecimento-evita-que-o-escritorio-responda-a-mesma-duvida/"
     },
     {
       "data": "30/11/2026",
       "titulo": "NFS-e pelo tomador: veja o que testar na importação",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81273/nfs-e-pelo-tomador-veja-o-que-testar-na-importacao/",
-      "resumo": "Veja como identificar emitente e prestador estrangeiro na NFS-e de importação, conferir os dados e preparar os testes antes da implantação prevista. Leia mais em https://www.contabeis.com.br/noticias/81273/nfs-e-pelo-tomador-veja-o-que-testar-na-importacao/",
-      "novo": true
+      "resumo": "Veja como identificar emitente e prestador estrangeiro na NFS-e de importação, conferir os dados e preparar os testes antes da implantação prevista. Leia mais em https://www.contabeis.com.br/noticias/81273/nfs-e-pelo-tomador-veja-o-que-testar-na-importacao/"
     },
     {
       "data": "30/11/2026",
       "titulo": "Split payment: Serpro relata testes com 20 empresas",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/",
-      "resumo": "Diretora do Serpro relata testes do split payment com 20 empresas. Veja o que a Receita confirmou e o que depende de ato conjunto com o CGIBS. Leia mais em https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/",
-      "novo": true
+      "resumo": "Diretora do Serpro relata testes do split payment com 20 empresas. Veja o que a Receita confirmou e o que depende de ato conjunto com o CGIBS. Leia mais em https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/"
     },
     {
       "data": "30/11/2026",
@@ -208,45 +253,17 @@
     },
     {
       "data": "28/11/2026",
-      "titulo": "IRRF sobre aluguel: como calcular com dois proprietários",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/",
-      "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash Empresa que aluga imóvel de mais de um proprietário deve calcular o IRRF por beneficiário. Veja como conferir contrato, rateio e pagamentos. Leia mais em https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/"
-    },
-    {
-      "data": "28/11/2026",
       "titulo": "CBS na base do ICMS: ganhar a ação não é ganhar o caixa",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/opiniao/cbs-na-base-do-icms-ganhar-a-acao-nao-e-ganhar-o-caixa/",
       "resumo": "Por Matheus Bueno Direto ao ponto: A partir de 2027, quando a CBS passa a ser efetivamente cobrada, os Estados […] O post CBS na base do ICMS: ganhar a ação não é ganhar o caixa apareceu primeiro em Portal Reforma Tributária ."
     },
     {
-      "data": "27/11/2026",
-      "titulo": "Ibracon promove Hackathon para promover desafios entre alunos e professores de Ciências Contábeis",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/ibracon-promove-hackathon-para-desafiar-estudantes-de-ciencias-contabeis/",
-      "resumo": "Instituições de Ensino Superior já podem inscrever suas equipes na competição Transformar ideias em soluções para os desafios da Auditoria Independente é a proposta da 5ª edição do Hackathon do Ibracon, que está com inscrições abertas para Instituições de Ensino Superior (IES). A iniciativa oferece a estudantes e professores a oportunidade de aplicar conhecimentos adquiridos em"
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Presidente da Fenacon debate split payment e os desafios da Reforma Tributária no 8º Congresso de Direito Tributário do Codecon/SP",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/56709/",
-      "resumo": "Os desafios da implementação da Reforma Tributária e os impactos dos novos mecanismos de arrecadação sobre o ambiente de negócios estiveram no centro da programação do 8º Congresso de Direito Tributário do Conselho Estadual de Defesa do Contribuinte (Codecon/SP), realizado na quarta-feira (25/11), na sede da FecomercioSP, em São Paulo. Com o tema “A nova […]"
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "SAFs e associações: diferenças na tributação dos clubes",
+      "data": "28/11/2026",
+      "titulo": "IRRF sobre aluguel: como calcular com dois proprietários",
       "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81179/safs-e-associacoes-diferencas-na-tributacao-dos-clubes/",
-      "resumo": "Entenda como a reforma tributária afeta SAFs e associações esportivas e quais fatores fiscais, financeiros e de governança pesam na escolha. Leia mais em https://www.contabeis.com.br/noticias/81179/safs-e-associacoes-diferencas-na-tributacao-dos-clubes/"
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "DANFE digital: quando a impressão pode ser dispensada em SP?",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81242/danfe-digital-quando-a-impressao-pode-ser-dispensada-em-sp/",
-      "resumo": "Sefaz-SP esclarece em quais operações o DANFE eletrônico pode substituir a versão impressa durante o transporte de mercadorias. Leia mais em https://www.contabeis.com.br/noticias/81242/danfe-digital-quando-a-impressao-pode-ser-dispensada-em-sp/"
+      "url": "https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/",
+      "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash Empresa que aluga imóvel de mais de um proprietário deve calcular o IRRF por beneficiário. Veja como conferir contrato, rateio e pagamentos. Leia mais em https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/"
     },
     {
       "data": "27/11/2026",
@@ -254,20 +271,6 @@
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/iva/condominios-terao-modelo-simplificado-para-emissao-de-notas-fiscais-com-ibs-cbs/",
       "resumo": "Por Redação A Receita Federal e o Comitê Gestor do IBS (Imposto sobre Bens e Serviços) disseram nesta 6ª feira […] O post Condomínios terão modelo simplificado para emissão de notas fiscais com IBS/CBS apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Denise Santos Bachiega assume cargo de gerente de tributos diretos na General Motors",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/como-anda-o-mercado/denise-santos-bachiega-assume-cargo-de-gerente-de-tributos-diretos-na-general-motors/",
-      "resumo": "Por Leonardo Alexandre, de São Paulo Denise Santos Bachiega assumiu o cargo de direct tax manager (gerente de tributos diretos) […] O post Denise Santos Bachiega assume cargo de gerente de tributos diretos na General Motors apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Evento do Portal reúne 100 pessoas para debater efeitos da reforma tributária na Zona Franca de Manaus",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/institucional-portal-reforma-tributaria/evento-do-portal-reune-100-pessoas-para-debater-efeitos-da-reforma-tributaria-na-zona-franca-de-manaus/",
-      "resumo": "Por Enzo Bernardes, de Brasília A implementação da reforma tributária exigirá mudanças nos processos internos, nos sistemas de gestão e […] O post Evento do Portal reúne 100 pessoas para debater efeitos da reforma tributária na Zona Franca de Manaus apareceu primeiro em Portal Reforma Tributária ."
     }
   ],
   "nts_criticas_lucro_real": [
