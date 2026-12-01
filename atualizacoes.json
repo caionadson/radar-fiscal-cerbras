@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T03:09:20-03:00",
+  "gerado_em": "2026-12-01T07:34:44-03:00",
   "versao": "2.0",
   "revisao_radar": "01 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-01T03:08:50-03:00"
+        "verificado_em": "2026-12-01T07:34:14-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [Errno 104] Connection reset by peer>",
-        "verificado_em": "2026-12-01T03:09:01-03:00"
+        "verificado_em": "2026-12-01T07:34:25-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-12-01T03:09:05-03:00"
+        "verificado_em": "2026-12-01T07:34:28-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-01T03:09:07-03:00"
+        "verificado_em": "2026-12-01T07:34:30-03:00"
       }
     ]
   },
@@ -96,16 +96,14 @@
       "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/",
-      "resumo": "Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir de 30/11/2026, o ambiente de Produção Restrita da Declaração de Regimes Específicos (DeRE) […]",
-      "novo": true
+      "resumo": "Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir de 30/11/2026, o ambiente de Produção Restrita da Declaração de Regimes Específicos (DeRE) […]"
     },
     {
       "data": "01/12/2026",
       "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria/",
-      "resumo": "Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida A Receita Federal prepara um programa de conformidade para afastar punições a empresas que cometerem erros de boa-fé no início da Reforma Tributária. A informação é do secretário especial da Receita, Robinson Barreirinhas, em entrevista à GloboN",
-      "novo": true
+      "resumo": "Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida A Receita Federal prepara um programa de conformidade para afastar punições a empresas que cometerem erros de boa-fé no início da Reforma Tributária. A informação é do secretário especial da Receita, Robinson Barreirinhas, em entrevista à GloboN"
     },
     {
       "data": "01/12/2026",
@@ -127,6 +125,13 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria-2/",
       "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na quarta-feira (2), audiência pública para discutir a regulamentação da reforma tributária. Foi convidado o secretário especial da Receita Federal, Robinson Barreirinhas. O debate será realizado às 10 horas, no p"
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
+      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "30/11/2026",
@@ -239,13 +244,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81269/nfs-e-novas-atualizacoes-incluem-mudancas-em-apis-e-calculadora/",
       "resumo": "Plataforma da NFS-e Nacional recebe melhorias em APIs e na Calculadora de Tributos, com novas validações e consultas para os municípios. Leia mais em https://www.contabeis.com.br/noticias/81269/nfs-e-novas-atualizacoes-incluem-mudancas-em-apis-e-calculadora/"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
-      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "30/11/2026",
