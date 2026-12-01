@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-01T10:59:38-03:00",
+  "gerado_em": "2026-12-01T13:09:24-03:00",
   "versao": "2.0",
   "revisao_radar": "01 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
-    "fontes_ok": 3,
+    "fontes_ok": 4,
     "fontes_total": 4,
     "monitoramento": [
       {
@@ -15,16 +15,16 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-01T10:59:19-03:00"
+        "verificado_em": "2026-12-01T13:09:13-03:00"
       },
       {
         "id": "rfb",
         "label": "Receita Federal — RTC",
         "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
-        "ok": false,
-        "titulo_pagina": null,
-        "erro": "<urlopen error [Errno 104] Connection reset by peer>",
-        "verificado_em": "2026-12-01T10:59:30-03:00"
+        "ok": true,
+        "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
+        "erro": null,
+        "verificado_em": "2026-12-01T13:09:15-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-12-01T10:59:33-03:00"
+        "verificado_em": "2026-12-01T13:09:18-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-01T10:59:35-03:00"
+        "verificado_em": "2026-12-01T13:09:20-03:00"
       }
     ]
   },
@@ -131,48 +131,42 @@
       "titulo": "CGIBS cria Comissão de Ética e define prazos para novas normas",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/",
-      "resumo": "Resolução do CGIBS cria Comissão de Ética, define composição e estabelece prazos de 45 e 90 dias para propostas de regulamento e código. Leia mais em https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/",
-      "novo": true
+      "resumo": "Resolução do CGIBS cria Comissão de Ética, define composição e estabelece prazos de 45 e 90 dias para propostas de regulamento e código. Leia mais em https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/"
     },
     {
       "data": "01/12/2026",
       "titulo": "CGIBS define regras para créditos suplementares no orçamento",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/",
-      "resumo": "Resolução 22/2026 do CGIBS define competências, controles e publicidade para alterações orçamentárias e abertura de créditos suplementares. Leia mais em https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/",
-      "novo": true
+      "resumo": "Resolução 22/2026 do CGIBS define competências, controles e publicidade para alterações orçamentárias e abertura de créditos suplementares. Leia mais em https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/"
     },
     {
       "data": "01/12/2026",
       "titulo": "IBS e CBS: STF e STJ avaliam novas regras para disputas tributárias na Justiça",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
-      "resumo": "STF e STJ discutem como serão julgadas ações sobre IBS e CBS . Propostas buscam evitar processos duplicados e decisões contraditórias. Leia mais em https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
-      "novo": true
+      "resumo": "STF e STJ discutem como serão julgadas ações sobre IBS e CBS . Propostas buscam evitar processos duplicados e decisões contraditórias. Leia mais em https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/"
     },
     {
       "data": "01/12/2026",
       "titulo": "Banco Central cria contas para CBS e IBS no Cosif em 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/",
-      "resumo": "IN BCB nº 790/2026 inclui rubricas para créditos, tributos diferidos, receitas e despesas das novas contribuições no padrão contábil. Leia mais em https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/",
-      "novo": true
+      "resumo": "IN BCB nº 790/2026 inclui rubricas para créditos, tributos diferidos, receitas e despesas das novas contribuições no padrão contábil. Leia mais em https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/"
     },
     {
       "data": "01/12/2026",
       "titulo": "CBS e Imposto Seletivo: Câmara ouve Receita nesta quarta",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
-      "resumo": "Audiência de 2 de dezembro terá Barreirinhas e discutirá alíquota da CBS , Imposto Seletivo, créditos tributários e adaptação dos sistemas. Leia mais em https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
-      "novo": true
+      "resumo": "Audiência de 2 de dezembro terá Barreirinhas e discutirá alíquota da CBS , Imposto Seletivo, créditos tributários e adaptação dos sistemas. Leia mais em https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/"
     },
     {
       "data": "01/12/2026",
       "titulo": "Empresas já podem testar novos eventos transacionais da DeRE",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/",
-      "resumo": "Produção Restrita da DeRE recebe eventos transacionais desde 30 de novembro. Veja as operações contempladas e os critérios para transmissão. Leia mais em https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/",
-      "novo": true
+      "resumo": "Produção Restrita da DeRE recebe eventos transacionais desde 30 de novembro. Veja as operações contempladas e os critérios para transmissão. Leia mais em https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/"
     },
     {
       "data": "30/11/2026",
