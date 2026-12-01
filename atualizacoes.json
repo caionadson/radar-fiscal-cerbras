@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T07:34:44-03:00",
+  "gerado_em": "2026-12-01T10:59:38-03:00",
   "versao": "2.0",
   "revisao_radar": "01 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-01T07:34:14-03:00"
+        "verificado_em": "2026-12-01T10:59:19-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [Errno 104] Connection reset by peer>",
-        "verificado_em": "2026-12-01T07:34:25-03:00"
+        "verificado_em": "2026-12-01T10:59:30-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-12-01T07:34:28-03:00"
+        "verificado_em": "2026-12-01T10:59:33-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-01T07:34:30-03:00"
+        "verificado_em": "2026-12-01T10:59:35-03:00"
       }
     ]
   },
@@ -125,6 +125,54 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria-2/",
       "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na quarta-feira (2), audiência pública para discutir a regulamentação da reforma tributária. Foi convidado o secretário especial da Receita Federal, Robinson Barreirinhas. O debate será realizado às 10 horas, no p"
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "CGIBS cria Comissão de Ética e define prazos para novas normas",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/",
+      "resumo": "Resolução do CGIBS cria Comissão de Ética, define composição e estabelece prazos de 45 e 90 dias para propostas de regulamento e código. Leia mais em https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/",
+      "novo": true
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "CGIBS define regras para créditos suplementares no orçamento",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/",
+      "resumo": "Resolução 22/2026 do CGIBS define competências, controles e publicidade para alterações orçamentárias e abertura de créditos suplementares. Leia mais em https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/",
+      "novo": true
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "IBS e CBS: STF e STJ avaliam novas regras para disputas tributárias na Justiça",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
+      "resumo": "STF e STJ discutem como serão julgadas ações sobre IBS e CBS . Propostas buscam evitar processos duplicados e decisões contraditórias. Leia mais em https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
+      "novo": true
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "Banco Central cria contas para CBS e IBS no Cosif em 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/",
+      "resumo": "IN BCB nº 790/2026 inclui rubricas para créditos, tributos diferidos, receitas e despesas das novas contribuições no padrão contábil. Leia mais em https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/",
+      "novo": true
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "CBS e Imposto Seletivo: Câmara ouve Receita nesta quarta",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
+      "resumo": "Audiência de 2 de dezembro terá Barreirinhas e discutirá alíquota da CBS , Imposto Seletivo, créditos tributários e adaptação dos sistemas. Leia mais em https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
+      "novo": true
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "Empresas já podem testar novos eventos transacionais da DeRE",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/",
+      "resumo": "Produção Restrita da DeRE recebe eventos transacionais desde 30 de novembro. Veja as operações contempladas e os critérios para transmissão. Leia mais em https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/",
+      "novo": true
     },
     {
       "data": "30/11/2026",
@@ -212,13 +260,6 @@
     },
     {
       "data": "30/11/2026",
-      "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81300/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
-      "resumo": "O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81300/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/"
-    },
-    {
-      "data": "30/11/2026",
       "titulo": "Condomínios: veja quando será exigida nota fiscal com IBS e CBS",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81274/condominios-veja-quando-sera-exigida-nota-fiscal-com-ibs-e-cbs/",
@@ -226,45 +267,10 @@
     },
     {
       "data": "30/11/2026",
-      "titulo": "Reforma Tributária 2027: sua empresa está preparada?",
+      "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
       "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81265/reforma-tributaria-2027-sua-empresa-esta-preparada/",
-      "resumo": "Portal Contábeis e Xpertax promovem live sobre a Reforma Tributária 2027, com simulações, casos práticos e uso de inteligência artificial. Leia mais em https://www.contabeis.com.br/noticias/81265/reforma-tributaria-2027-sua-empresa-esta-preparada/"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Reforma Tributária: pendências geram pedido de adiamento",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/",
-      "resumo": "CNC, CNA e CNT acionaram o STF para adiar a cobrança da CBS e do IBS ; Receita mantém previsão de início em janeiro. Leia mais em https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento/"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "NFS-e: novas atualizações incluem mudanças em APIs e calculadora",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81269/nfs-e-novas-atualizacoes-incluem-mudancas-em-apis-e-calculadora/",
-      "resumo": "Plataforma da NFS-e Nacional recebe melhorias em APIs e na Calculadora de Tributos, com novas validações e consultas para os municípios. Leia mais em https://www.contabeis.com.br/noticias/81269/nfs-e-novas-atualizacoes-incluem-mudancas-em-apis-e-calculadora/"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
-      "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Atualmente, a tributação pelo ISS segue, como regra, a lógica da origem, concentrando a arrecadação no município em que está localizado o estabelecimento prestador. Com a reforma tributária, o IBS – Imposto sobre Bens […]"
-    },
-    {
-      "data": "29/11/2026",
-      "titulo": "Ferramenta gratuita reúne mudanças para MEIs e pequenos negócios",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/ferramenta-gratuita-reune-mudancas-para-meis-e-pequenos-negocios/",
-      "resumo": "Plataforma apresenta 11 medidas sobre faturamento, impostos e dívidas Microempreendedores individuais (MEIs) e donos de pequenos negócios podem consultar gratuitamente as mudanças previstas nas regras de faturamento, tributação e regularização de dívidas. O Radar das Mudanças para Pequenos Negócios reúne 11 medidas relacionadas à reforma tributária e ao pacote Prospera MEI, com"
-    },
-    {
-      "data": "29/11/2026",
-      "titulo": "Reforma Tributária pelo Brasil reúne 200 participantes em Vitória",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-200-participantes-em-vitoria/",
-      "resumo": "Encontro no Espírito Santo promoveu debates sobre os impactos das novas regras tributárias e as oportunidades para empresas e profissionais da contabilidade O projeto Reforma Tributária pelo Brasil chegou ao Espírito Santo e reuniu cerca de 200 participantes no Auditório do Sebrae, em Vitória, no dia 26 de novembro. Especialistas e lideranças do setor participaram […]"
+      "url": "https://www.contabeis.com.br/noticias/81300/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
+      "resumo": "O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81300/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/"
     }
   ],
   "nts_criticas_lucro_real": [
