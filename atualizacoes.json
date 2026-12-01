@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-30T20:04:52-03:00",
+  "gerado_em": "2026-11-30T22:28:08-03:00",
   "versao": "2.0",
   "revisao_radar": "30 nov/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-11-30T20:04:21-03:00"
+        "verificado_em": "2026-11-30T22:27:38-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [Errno 104] Connection reset by peer>",
-        "verificado_em": "2026-11-30T20:04:32-03:00"
+        "verificado_em": "2026-11-30T22:27:49-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-11-30T20:04:36-03:00"
+        "verificado_em": "2026-11-30T22:27:52-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-11-30T20:04:38-03:00"
+        "verificado_em": "2026-11-30T22:27:54-03:00"
       }
     ]
   },
