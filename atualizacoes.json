@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T16:53:09-03:00",
+  "gerado_em": "2026-12-01T18:52:40-03:00",
   "versao": "2.0",
   "revisao_radar": "01 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-01T16:52:57-03:00"
+        "verificado_em": "2026-12-01T18:52:30-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-01T16:52:59-03:00"
+        "verificado_em": "2026-12-01T18:52:32-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-12-01T16:53:03-03:00"
+        "verificado_em": "2026-12-01T18:52:35-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-01T16:53:05-03:00"
+        "verificado_em": "2026-12-01T18:52:36-03:00"
       }
     ]
   },
@@ -93,11 +93,18 @@
   "noticias": [
     {
       "data": "01/12/2026",
+      "titulo": "Cultura organizacional é decisiva para o avanço da transformação digital",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/cultura-organizacional-e-decisiva-para-o-avanco-da-transformacao-digital/",
+      "resumo": "A transformação digital nas organizações depende não apenas da adoção de novas tecnologias, mas também da capacidade das equipes de rever comportamentos, integrar áreas e desenvolver uma cultura de inovação. Essa foi a principal reflexão do Seminário Cultura Digital e Inovação Organizacional, promovido, nesta terça-feira (1º/12), pela Escola de Governança e Gestão dos Conselhos",
+      "novo": true
+    },
+    {
+      "data": "01/12/2026",
       "titulo": "À Contas em Revista, presidente da Fenacon ressalta que reforma tributária exige integração além da contabilidade e do fiscal",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/contas-em-revista-presidente-fenacon-reforma-tributaria-integracao-alem-da-contabilidade-fiscal/",
-      "resumo": "Para o dirigente, preços, compras, vendas, tecnologia e finanças devem participar da adaptação e validar operações como notas, devoluções e créditos.",
-      "novo": true
+      "resumo": "Para o dirigente, preços, compras, vendas, tecnologia e finanças devem participar da adaptação e validar operações como notas, devoluções e créditos."
     },
     {
       "data": "01/12/2026",
@@ -139,16 +146,14 @@
       "titulo": "NF-e para não contribuinte do ICMS começa hoje (1º)",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o/",
-      "resumo": "Obrigatoriedade da NF-e para contribuintes do IBS e da CBS sem Inscrição Estadual começa em 1º de dezembro; veja quem precisa emitir. Leia mais em https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o/",
-      "novo": true
+      "resumo": "Obrigatoriedade da NF-e para contribuintes do IBS e da CBS sem Inscrição Estadual começa em 1º de dezembro; veja quem precisa emitir. Leia mais em https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o/"
     },
     {
       "data": "01/12/2026",
       "titulo": "NF-e ABI: nova versão chega à produção em dezembro",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/",
-      "resumo": "Nota Técnica 2026.001 prevê implantação da NF-e ABI em produção em 14 de dezembro e atualiza eventos, QR Code, DANFE -ABI e regras de validação. Leia mais em https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/",
-      "novo": true
+      "resumo": "Nota Técnica 2026.001 prevê implantação da NF-e ABI em produção em 14 de dezembro e atualiza eventos, QR Code, DANFE -ABI e regras de validação. Leia mais em https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/"
     },
     {
       "data": "01/12/2026",
@@ -222,13 +227,6 @@
     },
     {
       "data": "30/11/2026",
-      "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios/",
-      "resumo": "A emissão de documento fiscal será exigida apenas em situações específicas previstas em lei e será realizada por meio de um processo simplificado, desenvolvido em diálogo com as entidades representativas do setor Informações divulgadas recentemente sobre a Reforma Tributária sobre o Consumo têm gerado dúvidas quanto à suposta obrigatoriedade de emissão de documentos fiscais por"
-    },
-    {
-      "data": "30/11/2026",
       "titulo": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
@@ -240,6 +238,13 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
       "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar as regras de elegibilidade. Leia mais em https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/"
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios/",
+      "resumo": "A emissão de documento fiscal será exigida apenas em situações específicas previstas em lei e será realizada por meio de um processo simplificado, desenvolvido em diálogo com as entidades representativas do setor Informações divulgadas recentemente sobre a Reforma Tributária sobre o Consumo têm gerado dúvidas quanto à suposta obrigatoriedade de emissão de documentos fiscais por"
     },
     {
       "data": "30/11/2026",
@@ -261,13 +266,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81287/reforma-tributaria-base-de-conhecimento-evita-que-o-escritorio-responda-a-mesma-duvida/",
       "resumo": "Veja como escritórios contábeis podem criar uma base de conhecimento para organizar orientações aos clientes durante a transição da Reforma Tributária . Leia mais em https://www.contabeis.com.br/noticias/81287/reforma-tributaria-base-de-conhecimento-evita-que-o-escritorio-responda-a-mesma-duvida/"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "NFS-e pelo tomador: veja o que testar na importação",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81273/nfs-e-pelo-tomador-veja-o-que-testar-na-importacao/",
-      "resumo": "Veja como identificar emitente e prestador estrangeiro na NFS-e de importação, conferir os dados e preparar os testes antes da implantação prevista. Leia mais em https://www.contabeis.com.br/noticias/81273/nfs-e-pelo-tomador-veja-o-que-testar-na-importacao/"
     }
   ],
   "nts_criticas_lucro_real": [
