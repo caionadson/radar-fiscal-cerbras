@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-11-30T22:28:08-03:00",
+  "gerado_em": "2026-12-01T00:52:52-03:00",
   "versao": "2.0",
-  "revisao_radar": "30 nov/2026",
+  "revisao_radar": "01 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
-    "fontes_ok": 3,
+    "fontes_ok": 4,
     "fontes_total": 4,
     "monitoramento": [
       {
@@ -15,16 +15,16 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-11-30T22:27:38-03:00"
+        "verificado_em": "2026-12-01T00:52:40-03:00"
       },
       {
         "id": "rfb",
         "label": "Receita Federal — RTC",
         "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
-        "ok": false,
-        "titulo_pagina": null,
-        "erro": "<urlopen error [Errno 104] Connection reset by peer>",
-        "verificado_em": "2026-11-30T22:27:49-03:00"
+        "ok": true,
+        "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
+        "erro": null,
+        "verificado_em": "2026-12-01T00:52:42-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-11-30T22:27:52-03:00"
+        "verificado_em": "2026-12-01T00:52:45-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-11-30T22:27:54-03:00"
+        "verificado_em": "2026-12-01T00:52:47-03:00"
       }
     ]
   },
@@ -91,6 +91,30 @@
   ],
   "novas_normas": [],
   "noticias": [
+    {
+      "data": "01/12/2026",
+      "titulo": "2027: um ano para os empresários da Contabilidade terem cautela, mas não medo",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/2027-um-ano-para-os-empresarios-da-contabilidade-terem-cautela-mas-nao-medo/",
+      "resumo": "Em tempos de prosperidade, a Contabilidade é necessária para orientar o crescimento. Em tempos de dificuldades, torna-se ainda mais importante para assegurar a continuidade dos negócios. Por João Aleixo Pereira* Quando olhamos para as perspectivas de 2027, compreendemos a preocupação de muitos empresários da Contabilidade. Temos pela frente uma combinação de fatores que merece ",
+      "novo": true
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "Imposto do Pecado: entenda a tributação de produtos prejudiciais à saúde",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/imposto-do-pecado-entenda-a-tributacao-de-produtos-prejudiciais-a-saude/",
+      "resumo": "Imposto seletivo prevê taxas sobre cigarros, bebidas alcoólicas e refrigerantes, entre outros produtos, com o objetivo de desestimular o consumo e reduzir os impactos sobre a saúde pública e o meio ambiente Por Gustavo Radaelli* O imposto seletivo, popularmente conhecido como Imposto do Pecado, é um tributo criado pela Reforma Tributária para incidir sobre produtos […]",
+      "novo": true
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria-2/",
+      "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na quarta-feira (2), audiência pública para discutir a regulamentação da reforma tributária. Foi convidado o secretário especial da Receita Federal, Robinson Barreirinhas. O debate será realizado às 10 horas, no p",
+      "novo": true
+    },
     {
       "data": "30/11/2026",
       "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
@@ -244,27 +268,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/",
       "resumo": "CBS começa a ser cobrada em 2027 e exige revisão de preços, fornecedores, contratos, imóveis e informações fiscais das empresas. Leia mais em https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/"
-    },
-    {
-      "data": "28/11/2026",
-      "titulo": "CBS na base do ICMS: ganhar a ação não é ganhar o caixa",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/cbs-na-base-do-icms-ganhar-a-acao-nao-e-ganhar-o-caixa/",
-      "resumo": "Por Matheus Bueno Direto ao ponto: A partir de 2027, quando a CBS passa a ser efetivamente cobrada, os Estados […] O post CBS na base do ICMS: ganhar a ação não é ganhar o caixa apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "28/11/2026",
-      "titulo": "IRRF sobre aluguel: como calcular com dois proprietários",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/",
-      "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash Empresa que aluga imóvel de mais de um proprietário deve calcular o IRRF por beneficiário. Veja como conferir contrato, rateio e pagamentos. Leia mais em https://www.contabeis.com.br/noticias/81215/irrf-sobre-aluguel-como-calcular-com-dois-proprietarios/"
-    },
-    {
-      "data": "27/11/2026",
-      "titulo": "Condomínios terão modelo simplificado para emissão de notas fiscais com IBS/CBS",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/iva/condominios-terao-modelo-simplificado-para-emissao-de-notas-fiscais-com-ibs-cbs/",
-      "resumo": "Por Redação A Receita Federal e o Comitê Gestor do IBS (Imposto sobre Bens e Serviços) disseram nesta 6ª feira […] O post Condomínios terão modelo simplificado para emissão de notas fiscais com IBS/CBS apareceu primeiro em Portal Reforma Tributária ."
     }
   ],
   "nts_criticas_lucro_real": [
