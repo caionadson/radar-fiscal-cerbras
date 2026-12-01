@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T18:52:40-03:00",
+  "gerado_em": "2026-12-01T20:39:34-03:00",
   "versao": "2.0",
   "revisao_radar": "01 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-01T18:52:30-03:00"
+        "verificado_em": "2026-12-01T20:39:26-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-01T18:52:32-03:00"
+        "verificado_em": "2026-12-01T20:39:27-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-12-01T18:52:35-03:00"
+        "verificado_em": "2026-12-01T20:39:30-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-01T18:52:36-03:00"
+        "verificado_em": "2026-12-01T20:39:31-03:00"
       }
     ]
   },
@@ -96,8 +96,7 @@
       "titulo": "Cultura organizacional é decisiva para o avanço da transformação digital",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/cultura-organizacional-e-decisiva-para-o-avanco-da-transformacao-digital/",
-      "resumo": "A transformação digital nas organizações depende não apenas da adoção de novas tecnologias, mas também da capacidade das equipes de rever comportamentos, integrar áreas e desenvolver uma cultura de inovação. Essa foi a principal reflexão do Seminário Cultura Digital e Inovação Organizacional, promovido, nesta terça-feira (1º/12), pela Escola de Governança e Gestão dos Conselhos",
-      "novo": true
+      "resumo": "A transformação digital nas organizações depende não apenas da adoção de novas tecnologias, mas também da capacidade das equipes de rever comportamentos, integrar áreas e desenvolver uma cultura de inovação. Essa foi a principal reflexão do Seminário Cultura Digital e Inovação Organizacional, promovido, nesta terça-feira (1º/12), pela Escola de Governança e Gestão dos Conselhos"
     },
     {
       "data": "01/12/2026",
@@ -199,13 +198,6 @@
     },
     {
       "data": "30/11/2026",
-      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
-      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "30/11/2026",
       "titulo": "Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/tecnologia/webinar-do-portal-debatera-desafios-tecnicos-e-operacionais-da-apuracao-assistida/",
@@ -238,6 +230,13 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
       "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar as regras de elegibilidade. Leia mais em https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/"
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
+      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "30/11/2026",
