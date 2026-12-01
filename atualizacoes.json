@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-01T00:52:52-03:00",
+  "gerado_em": "2026-12-01T03:09:20-03:00",
   "versao": "2.0",
   "revisao_radar": "01 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
-    "fontes_ok": 4,
+    "fontes_ok": 3,
     "fontes_total": 4,
     "monitoramento": [
       {
@@ -15,16 +15,16 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-01T00:52:40-03:00"
+        "verificado_em": "2026-12-01T03:08:50-03:00"
       },
       {
         "id": "rfb",
         "label": "Receita Federal — RTC",
         "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
-        "ok": true,
-        "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
-        "erro": null,
-        "verificado_em": "2026-12-01T00:52:42-03:00"
+        "ok": false,
+        "titulo_pagina": null,
+        "erro": "<urlopen error [Errno 104] Connection reset by peer>",
+        "verificado_em": "2026-12-01T03:09:01-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-12-01T00:52:45-03:00"
+        "verificado_em": "2026-12-01T03:09:05-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-01T00:52:47-03:00"
+        "verificado_em": "2026-12-01T03:09:07-03:00"
       }
     ]
   },
@@ -93,34 +93,40 @@
   "noticias": [
     {
       "data": "01/12/2026",
+      "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/",
+      "resumo": "Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir de 30/11/2026, o ambiente de Produção Restrita da Declaração de Regimes Específicos (DeRE) […]",
+      "novo": true
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria/",
+      "resumo": "Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida A Receita Federal prepara um programa de conformidade para afastar punições a empresas que cometerem erros de boa-fé no início da Reforma Tributária. A informação é do secretário especial da Receita, Robinson Barreirinhas, em entrevista à GloboN",
+      "novo": true
+    },
+    {
+      "data": "01/12/2026",
       "titulo": "2027: um ano para os empresários da Contabilidade terem cautela, mas não medo",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/2027-um-ano-para-os-empresarios-da-contabilidade-terem-cautela-mas-nao-medo/",
-      "resumo": "Em tempos de prosperidade, a Contabilidade é necessária para orientar o crescimento. Em tempos de dificuldades, torna-se ainda mais importante para assegurar a continuidade dos negócios. Por João Aleixo Pereira* Quando olhamos para as perspectivas de 2027, compreendemos a preocupação de muitos empresários da Contabilidade. Temos pela frente uma combinação de fatores que merece ",
-      "novo": true
+      "resumo": "Em tempos de prosperidade, a Contabilidade é necessária para orientar o crescimento. Em tempos de dificuldades, torna-se ainda mais importante para assegurar a continuidade dos negócios. Por João Aleixo Pereira* Quando olhamos para as perspectivas de 2027, compreendemos a preocupação de muitos empresários da Contabilidade. Temos pela frente uma combinação de fatores que merece "
     },
     {
       "data": "01/12/2026",
       "titulo": "Imposto do Pecado: entenda a tributação de produtos prejudiciais à saúde",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/imposto-do-pecado-entenda-a-tributacao-de-produtos-prejudiciais-a-saude/",
-      "resumo": "Imposto seletivo prevê taxas sobre cigarros, bebidas alcoólicas e refrigerantes, entre outros produtos, com o objetivo de desestimular o consumo e reduzir os impactos sobre a saúde pública e o meio ambiente Por Gustavo Radaelli* O imposto seletivo, popularmente conhecido como Imposto do Pecado, é um tributo criado pela Reforma Tributária para incidir sobre produtos […]",
-      "novo": true
+      "resumo": "Imposto seletivo prevê taxas sobre cigarros, bebidas alcoólicas e refrigerantes, entre outros produtos, com o objetivo de desestimular o consumo e reduzir os impactos sobre a saúde pública e o meio ambiente Por Gustavo Radaelli* O imposto seletivo, popularmente conhecido como Imposto do Pecado, é um tributo criado pela Reforma Tributária para incidir sobre produtos […]"
     },
     {
       "data": "01/12/2026",
       "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria-2/",
-      "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na quarta-feira (2), audiência pública para discutir a regulamentação da reforma tributária. Foi convidado o secretário especial da Receita Federal, Robinson Barreirinhas. O debate será realizado às 10 horas, no p",
-      "novo": true
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
-      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
+      "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na quarta-feira (2), audiência pública para discutir a regulamentação da reforma tributária. Foi convidado o secretário especial da Receita Federal, Robinson Barreirinhas. O debate será realizado às 10 horas, no p"
     },
     {
       "data": "30/11/2026",
@@ -156,13 +162,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/projeto-reforma-tributaria-pelo-brasil-promove-atualizacao-em-goias/",
       "resumo": "Evento debateu regulamentação da CBS e do IBS, integração tecnológica e reflexos do novo sistema tributário nos negócios A Reforma Tributária já é uma realidade, e preparar os profissionais da contabilidade para as transformações que ela representa é fundamental. Com esse propósito, Goiânia recebeu, na sexta-feira (27), a edição Goiás do projeto Reforma Tributária pelo […]"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
-      "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Atualmente, a tributação pelo ISS segue, como regra, a lógica da origem, concentrando a arrecadação no município em que está localizado o estabelecimento prestador. Com a reforma tributária, o IBS – Imposto sobre Bens […]"
     },
     {
       "data": "30/11/2026",
@@ -242,6 +241,20 @@
       "resumo": "Plataforma da NFS-e Nacional recebe melhorias em APIs e na Calculadora de Tributos, com novas validações e consultas para os municípios. Leia mais em https://www.contabeis.com.br/noticias/81269/nfs-e-novas-atualizacoes-incluem-mudancas-em-apis-e-calculadora/"
     },
     {
+      "data": "30/11/2026",
+      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
+      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Reforma tributária: Onde será devido o IBS nas operações com serviços?",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-onde-sera-devido-o-ibs-nas-operacoes-com-servicos/",
+      "resumo": "A reforma tributária alterará o local de recolhimento do imposto sobre serviços, com a adoção do princípio do destino pelo IBS. Atualmente, a tributação pelo ISS segue, como regra, a lógica da origem, concentrando a arrecadação no município em que está localizado o estabelecimento prestador. Com a reforma tributária, o IBS – Imposto sobre Bens […]"
+    },
+    {
       "data": "29/11/2026",
       "titulo": "Ferramenta gratuita reúne mudanças para MEIs e pequenos negócios",
       "fonte": "FENACON",
@@ -254,20 +267,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-200-participantes-em-vitoria/",
       "resumo": "Encontro no Espírito Santo promoveu debates sobre os impactos das novas regras tributárias e as oportunidades para empresas e profissionais da contabilidade O projeto Reforma Tributária pelo Brasil chegou ao Espírito Santo e reuniu cerca de 200 participantes no Auditório do Sebrae, em Vitória, no dia 26 de novembro. Especialistas e lideranças do setor participaram […]"
-    },
-    {
-      "data": "29/11/2026",
-      "titulo": "Cerca de 200 profissionais, entre empresários, gestores e contadores, participam do seminário Reforma Tributária pelo Brasil, edição MT",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/cerca-de-200-profissionais-entre-empresarios-gestores-e-contadores-participam-do-seminario-reforma-tributaria-pelo-brasil-edicao-mt/",
-      "resumo": "Por Lousdembergue Rondon Cerca de 200 profissionais, entre empresários, gestores e contadores, participaram do seminário Reforma Tributária pelo Brasil nesta quinta-feira (26.11), no auditório da Câmara dos Dirigentes Lojistas (CDL), em Cuiabá. O evento reuniu cinco especialistas para discutir as transformações no sistema tributário brasileiro e seus impactos para as empresas e"
-    },
-    {
-      "data": "29/11/2026",
-      "titulo": "Reforma tributária: 5 medidas para empresas se prepararem para 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/",
-      "resumo": "CBS começa a ser cobrada em 2027 e exige revisão de preços, fornecedores, contratos, imóveis e informações fiscais das empresas. Leia mais em https://www.contabeis.com.br/noticias/81221/reforma-tributaria-5-medidas-para-empresas-se-prepararem-para-2027/"
     }
   ],
   "nts_criticas_lucro_real": [
