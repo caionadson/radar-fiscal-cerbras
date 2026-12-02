@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T01:12:12-03:00",
+  "gerado_em": "2026-12-02T05:16:03-03:00",
   "versao": "2.0",
   "revisao_radar": "02 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-02T01:12:01-03:00"
+        "verificado_em": "2026-12-02T05:15:50-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-02T01:12:03-03:00"
+        "verificado_em": "2026-12-02T05:15:52-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-12-02T01:12:06-03:00"
+        "verificado_em": "2026-12-02T05:15:56-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-02T01:12:08-03:00"
+        "verificado_em": "2026-12-02T05:15:58-03:00"
       }
     ]
   },
@@ -96,7 +96,14 @@
       "titulo": "Área tributária ganha importância estratégica para 83% dos executivos brasileiros, aponta PwC",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/area-tributaria-ganha-importancia-estrategica-para-83-dos-executivos-brasileiros-aponta-pwc/",
-      "resumo": "Estudo da consultoria mostra como a Reforma Tributária, a inteligência artificial, as pressões fiscais e a transição climática estão levando empresas a integrar o planejamento tributário às decisões de negócio Por Comunicação Fenacon A tributação deixou de ser vista apenas como uma obrigação regulatória e passou a ocupar um papel estratégico nas decisões das empresas. […]",
+      "resumo": "Estudo da consultoria mostra como a Reforma Tributária, a inteligência artificial, as pressões fiscais e a transição climática estão levando empresas a integrar o planejamento tributário às decisões de negócio A tributação deixou de ser vista apenas como uma obrigação regulatória e passou a ocupar um papel estratégico nas decisões das empresas. É o que […]"
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027/",
+      "resumo": "As contribuições poderão ser enviadas no período de 1º/12/2026 a 9/12/2026 Com o objetivo de promover maior transparência, previsibilidade e segurança jurídica na implementação da Reforma Tributária do Consumo, a Receita Federal disponibiliza para consulta pública as listas preliminares dos produtos que poderão permanecer sujeitos à cobrança do Imposto sobre Produtos Industrial",
       "novo": true
     },
     {
@@ -104,7 +111,14 @@
       "titulo": "CNC: às vésperas do fim da escala 6×1 e da reforma tributária, confiança do comércio recua ao menor nível desde 2021",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/cnc-as-vesperas-do-fim-da-escala-6x1-e-da-reforma-tributaria-confianca-do-comercio-recua-ao-menor-nivel-desde-2021/",
-      "resumo": "Icec caiu 0,9% em novembro e atingiu 95,7 pontos; concorrência desleal das importações diretas, redução da jornada semanal e indefinições das novas alíquotas aumentam receio no setor Pressionado pela iminência de mudanças estruturais nos custos operacionais e tributários, o varejo brasileiro registrou a quinta retração consecutiva na confiança medida pelo Índice de Confiança do",
+      "resumo": "Icec caiu 0,9% em novembro e atingiu 95,7 pontos; concorrência desleal das importações diretas, redução da jornada semanal e indefinições das novas alíquotas aumentam receio no setor Pressionado pela iminência de mudanças estruturais nos custos operacionais e tributários, o varejo brasileiro registrou a quinta retração consecutiva na confiança medida pelo Índice de Confiança do"
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "A eutanásia estatal do lucro presumido",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/a-eutanasia-estatal-do-lucro-presumido/",
+      "resumo": "Aos poucos, o governo mina as empresas desse regime com aumentos de carga tributária. Segundo advogados tributaristas, a intenção é esvaziá-lo, direcionando as companhias para a única opção restante, o lucro real, que é mais complexo. A situação deve provocar uma onda de ações judiciais Por Silvia Pimentel O lucro presumido, tradicionalmente escolhido pela simplicidade […]",
       "novo": true
     },
     {
@@ -120,27 +134,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/contas-em-revista-presidente-fenacon-reforma-tributaria-integracao-alem-da-contabilidade-fiscal/",
       "resumo": "Para o dirigente, preços, compras, vendas, tecnologia e finanças devem participar da adaptação e validar operações como notas, devoluções e créditos."
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/",
-      "resumo": "Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir de 30/11/2026, o ambiente de Produção Restrita da Declaração de Regimes Específicos (DeRE) […]"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria/",
-      "resumo": "Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida A Receita Federal prepara um programa de conformidade para afastar punições a empresas que cometerem erros de boa-fé no início da Reforma Tributária. A informação é do secretário especial da Receita, Robinson Barreirinhas, em entrevista à GloboN"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "2027: um ano para os empresários da Contabilidade terem cautela, mas não medo",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/2027-um-ano-para-os-empresarios-da-contabilidade-terem-cautela-mas-nao-medo/",
-      "resumo": "Em tempos de prosperidade, a Contabilidade é necessária para orientar o crescimento. Em tempos de dificuldades, torna-se ainda mais importante para assegurar a continuidade dos negócios. Por João Aleixo Pereira* Quando olhamos para as perspectivas de 2027, compreendemos a preocupação de muitos empresários da Contabilidade. Temos pela frente uma combinação de fatores que merece "
     },
     {
       "data": "01/12/2026",
@@ -200,6 +193,27 @@
     },
     {
       "data": "01/12/2026",
+      "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/",
+      "resumo": "Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir de 30/11/2026, o ambiente de Produção Restrita da Declaração de Regimes Específicos (DeRE) […]"
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria/",
+      "resumo": "Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida A Receita Federal prepara um programa de conformidade para afastar punições a empresas que cometerem erros de boa-fé no início da Reforma Tributária. A informação é do secretário especial da Receita, Robinson Barreirinhas, em entrevista à GloboN"
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "2027: um ano para os empresários da Contabilidade terem cautela, mas não medo",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/2027-um-ano-para-os-empresarios-da-contabilidade-terem-cautela-mas-nao-medo/",
+      "resumo": "Em tempos de prosperidade, a Contabilidade é necessária para orientar o crescimento. Em tempos de dificuldades, torna-se ainda mais importante para assegurar a continuidade dos negócios. Por João Aleixo Pereira* Quando olhamos para as perspectivas de 2027, compreendemos a preocupação de muitos empresários da Contabilidade. Temos pela frente uma combinação de fatores que merece "
+    },
+    {
+      "data": "01/12/2026",
       "titulo": "Imposto do Pecado: entenda a tributação de produtos prejudiciais à saúde",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/imposto-do-pecado-entenda-a-tributacao-de-produtos-prejudiciais-a-saude/",
@@ -211,20 +225,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria-2/",
       "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na quarta-feira (2), audiência pública para discutir a regulamentação da reforma tributária. Foi convidado o secretário especial da Receita Federal, Robinson Barreirinhas. O debate será realizado às 10 horas, no p"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
-      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tecnologia/webinar-do-portal-debatera-desafios-tecnicos-e-operacionais-da-apuracao-assistida/",
-      "resumo": "Por Redação O Portal realizará um webinar na próxima 2ª feira (30.nov.2026) às 17h sobre os desafios técnicos e operacionais […] O post Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "30/11/2026",
@@ -249,24 +249,24 @@
     },
     {
       "data": "30/11/2026",
+      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
+      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/tecnologia/webinar-do-portal-debatera-desafios-tecnicos-e-operacionais-da-apuracao-assistida/",
+      "resumo": "Por Redação O Portal realizará um webinar na próxima 2ª feira (30.nov.2026) às 17h sobre os desafios técnicos e operacionais […] O post Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/11/2026",
       "titulo": "Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-profissionais-e-liderancas-em-roraima/",
       "resumo": "Encontro na Assembleia Legislativa promoveu palestras, debates e homenagens, com foco nos impactos práticos do novo sistema tributário O projeto Reforma Tributária pelo Brasil chegou a Roraima e reuniu, na última sexta-feira (27), contadores, empresários e lideranças no Plenarinho da Assembleia Legislativa do estado. O encontro promoveu uma jornada de conhecimento e troca de ex"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios/",
-      "resumo": "A emissão de documento fiscal será exigida apenas em situações específicas previstas em lei e será realizada por meio de um processo simplificado, desenvolvido em diálogo com as entidades representativas do setor Informações divulgadas recentemente sobre a Reforma Tributária sobre o Consumo têm gerado dúvidas quanto à suposta obrigatoriedade de emissão de documentos fiscais por"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "PIS/Cofins: como separar créditos próprios e recebidos na sucessão",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81293/pis-cofins-como-separar-creditos-proprios-e-recebidos-na-sucessao/",
-      "resumo": "Aproveitamento de créditos na sucessão empresarial depende da origem dos valores, da operação societária e dos requisitos previstos na legislação. Leia mais em https://www.contabeis.com.br/noticias/81293/pis-cofins-como-separar-creditos-proprios-e-recebidos-na-sucessao/"
     }
   ],
   "nts_criticas_lucro_real": [
