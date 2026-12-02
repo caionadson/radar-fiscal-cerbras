@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-01T22:49:41-03:00",
+  "gerado_em": "2026-12-02T01:12:12-03:00",
   "versao": "2.0",
-  "revisao_radar": "01 dez/2026",
+  "revisao_radar": "02 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-01T22:49:27-03:00"
+        "verificado_em": "2026-12-02T01:12:01-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-01T22:49:29-03:00"
+        "verificado_em": "2026-12-02T01:12:03-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-12-01T22:49:31-03:00"
+        "verificado_em": "2026-12-02T01:12:06-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-01T22:49:37-03:00"
+        "verificado_em": "2026-12-02T01:12:08-03:00"
       }
     ]
   },
@@ -92,6 +92,22 @@
   "novas_normas": [],
   "noticias": [
     {
+      "data": "02/12/2026",
+      "titulo": "Área tributária ganha importância estratégica para 83% dos executivos brasileiros, aponta PwC",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/area-tributaria-ganha-importancia-estrategica-para-83-dos-executivos-brasileiros-aponta-pwc/",
+      "resumo": "Estudo da consultoria mostra como a Reforma Tributária, a inteligência artificial, as pressões fiscais e a transição climática estão levando empresas a integrar o planejamento tributário às decisões de negócio Por Comunicação Fenacon A tributação deixou de ser vista apenas como uma obrigação regulatória e passou a ocupar um papel estratégico nas decisões das empresas. […]",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "CNC: às vésperas do fim da escala 6×1 e da reforma tributária, confiança do comércio recua ao menor nível desde 2021",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/cnc-as-vesperas-do-fim-da-escala-6x1-e-da-reforma-tributaria-confianca-do-comercio-recua-ao-menor-nivel-desde-2021/",
+      "resumo": "Icec caiu 0,9% em novembro e atingiu 95,7 pontos; concorrência desleal das importações diretas, redução da jornada semanal e indefinições das novas alíquotas aumentam receio no setor Pressionado pela iminência de mudanças estruturais nos custos operacionais e tributários, o varejo brasileiro registrou a quinta retração consecutiva na confiança medida pelo Índice de Confiança do",
+      "novo": true
+    },
+    {
       "data": "01/12/2026",
       "titulo": "Cultura organizacional é decisiva para o avanço da transformação digital",
       "fonte": "CFC",
@@ -125,20 +141,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/2027-um-ano-para-os-empresarios-da-contabilidade-terem-cautela-mas-nao-medo/",
       "resumo": "Em tempos de prosperidade, a Contabilidade é necessária para orientar o crescimento. Em tempos de dificuldades, torna-se ainda mais importante para assegurar a continuidade dos negócios. Por João Aleixo Pereira* Quando olhamos para as perspectivas de 2027, compreendemos a preocupação de muitos empresários da Contabilidade. Temos pela frente uma combinação de fatores que merece "
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Imposto do Pecado: entenda a tributação de produtos prejudiciais à saúde",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/imposto-do-pecado-entenda-a-tributacao-de-produtos-prejudiciais-a-saude/",
-      "resumo": "Imposto seletivo prevê taxas sobre cigarros, bebidas alcoólicas e refrigerantes, entre outros produtos, com o objetivo de desestimular o consumo e reduzir os impactos sobre a saúde pública e o meio ambiente Por Gustavo Radaelli* O imposto seletivo, popularmente conhecido como Imposto do Pecado, é um tributo criado pela Reforma Tributária para incidir sobre produtos […]"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria-2/",
-      "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na quarta-feira (2), audiência pública para discutir a regulamentação da reforma tributária. Foi convidado o secretário especial da Receita Federal, Robinson Barreirinhas. O debate será realizado às 10 horas, no p"
     },
     {
       "data": "01/12/2026",
@@ -197,6 +199,20 @@
       "resumo": "Produção Restrita da DeRE recebe eventos transacionais desde 30 de novembro. Veja as operações contempladas e os critérios para transmissão. Leia mais em https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/"
     },
     {
+      "data": "01/12/2026",
+      "titulo": "Imposto do Pecado: entenda a tributação de produtos prejudiciais à saúde",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/imposto-do-pecado-entenda-a-tributacao-de-produtos-prejudiciais-a-saude/",
+      "resumo": "Imposto seletivo prevê taxas sobre cigarros, bebidas alcoólicas e refrigerantes, entre outros produtos, com o objetivo de desestimular o consumo e reduzir os impactos sobre a saúde pública e o meio ambiente Por Gustavo Radaelli* O imposto seletivo, popularmente conhecido como Imposto do Pecado, é um tributo criado pela Reforma Tributária para incidir sobre produtos […]"
+    },
+    {
+      "data": "01/12/2026",
+      "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria-2/",
+      "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na quarta-feira (2), audiência pública para discutir a regulamentação da reforma tributária. Foi convidado o secretário especial da Receita Federal, Robinson Barreirinhas. O debate será realizado às 10 horas, no p"
+    },
+    {
       "data": "30/11/2026",
       "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
       "fonte": "Portal da Reforma Tributária",
@@ -251,20 +267,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81293/pis-cofins-como-separar-creditos-proprios-e-recebidos-na-sucessao/",
       "resumo": "Aproveitamento de créditos na sucessão empresarial depende da origem dos valores, da operação societária e dos requisitos previstos na legislação. Leia mais em https://www.contabeis.com.br/noticias/81293/pis-cofins-como-separar-creditos-proprios-e-recebidos-na-sucessao/"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Projeto Reforma Tributária pelo Brasil promove atualização em Goiás",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/projeto-reforma-tributaria-pelo-brasil-promove-atualizacao-em-goias/",
-      "resumo": "Evento debateu regulamentação da CBS e do IBS, integração tecnológica e reflexos do novo sistema tributário nos negócios A Reforma Tributária já é uma realidade, e preparar os profissionais da contabilidade para as transformações que ela representa é fundamental. Com esse propósito, Goiânia recebeu, na sexta-feira (27), a edição Goiás do projeto Reforma Tributária pelo […]"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Reforma Tributária: base de conhecimento evita que o escritório responda a mesma dúvida",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81287/reforma-tributaria-base-de-conhecimento-evita-que-o-escritorio-responda-a-mesma-duvida/",
-      "resumo": "Veja como escritórios contábeis podem criar uma base de conhecimento para organizar orientações aos clientes durante a transição da Reforma Tributária . Leia mais em https://www.contabeis.com.br/noticias/81287/reforma-tributaria-base-de-conhecimento-evita-que-o-escritorio-responda-a-mesma-duvida/"
     }
   ],
   "nts_criticas_lucro_real": [
