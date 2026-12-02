@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-02T13:13:11-03:00",
+  "gerado_em": "2026-12-02T16:50:45-03:00",
   "versao": "2.0",
   "revisao_radar": "02 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
-    "fontes_ok": 4,
+    "fontes_ok": 3,
     "fontes_total": 4,
     "monitoramento": [
       {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-02T13:12:59-03:00"
+        "verificado_em": "2026-12-02T16:50:38-03:00"
       },
       {
         "id": "rfb",
@@ -24,16 +24,16 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-02T13:13:01-03:00"
+        "verificado_em": "2026-12-02T16:50:40-03:00"
       },
       {
         "id": "nfe",
         "label": "Portal Nacional NF-e",
         "url": "https://www.nfe.fazenda.gov.br",
-        "ok": true,
-        "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
-        "erro": null,
-        "verificado_em": "2026-12-02T13:13:05-03:00"
+        "ok": false,
+        "titulo_pagina": null,
+        "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+        "verificado_em": "2026-12-02T16:50:40-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-02T13:13:07-03:00"
+        "verificado_em": "2026-12-02T16:50:42-03:00"
       }
     ]
   },
@@ -93,19 +93,25 @@
   "noticias": [
     {
       "data": "02/12/2026",
+      "titulo": "Painel destaca a essencialidade do método, das provas e da fundamentação científica na perícia contábil",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/painel-destaca-a-essencialidade-do-metodo-das-provas-e-da-fundamentacao-cientifica-na-pericia-contabil/",
+      "resumo": "A importância da perícia contábil como instrumento de produção de provas judiciais foi tema do painel Fundamentos, Prova e Epistemologia da Perícia Contábil, realizado nesta quarta-feira (2), durante a Conferência Nacional de Perícia Contábil (CNPC), em Brasília (DF). O debate reuniu a perita criminal e assistente técnica em processos Vanya Marcon, a perita judicial e extrajudi",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
       "titulo": "Manipulação de provas por inteligência artificial acende alerta para peritos contábeis",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/manipulacao-de-provas-por-inteligencia-artificial-acende-alerta-para-peritos-contabeis/",
-      "resumo": "A inserção de comandos ocultos em documentos judiciais para manipular sistemas de inteligência artificial (IA) e os desafios éticos e jurídicos dessa prática marcaram a primeira palestra da 1ª Conferência Nacional de Perícia Contábil (CNPC), realizada na manhã desta quarta-feira (2), em Brasília (DF). Com o tema “A importância da perícia contábil na efetividade jurisdicional: P",
-      "novo": true
+      "resumo": "A inserção de comandos ocultos em documentos judiciais para manipular sistemas de inteligência artificial (IA) e os desafios éticos e jurídicos dessa prática marcaram a primeira palestra da 1ª Conferência Nacional de Perícia Contábil (CNPC), realizada na manhã desta quarta-feira (2), em Brasília (DF). Com o tema “A importância da perícia contábil na efetividade jurisdicional: P"
     },
     {
       "data": "02/12/2026",
       "titulo": "CFC defende valorização dos peritos contábeis e fortalecimento da segurança jurídica em conferência nacional",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/cfc-defende-valorizacao-dos-peritos-contabeis-e-fortalecimento-da-seguranca-juridica-em-conferencia-nacional/",
-      "resumo": "A ampliação do reconhecimento dos peritos contábeis pelo Poder Judiciário, o investimento em qualificação profissional e o fortalecimento da perícia como instrumento de segurança jurídica marcaram a abertura da Conferência Nacional de Perícia Contábil, na manhã desta quarta-feira (2), em Brasília (DF). Realizado pela Fundação Brasileira de Contabilidade (FBC), com a correalizaç",
-      "novo": true
+      "resumo": "A ampliação do reconhecimento dos peritos contábeis pelo Poder Judiciário, o investimento em qualificação profissional e o fortalecimento da perícia como instrumento de segurança jurídica marcaram a abertura da Conferência Nacional de Perícia Contábil, na manhã desta quarta-feira (2), em Brasília (DF). Realizado pela Fundação Brasileira de Contabilidade (FBC), com a correalizaç"
     },
     {
       "data": "02/12/2026",
@@ -144,67 +150,99 @@
     },
     {
       "data": "02/12/2026",
+      "titulo": "Gorjetas no Simples: STJ vai fixar entendimento sobre tributação",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81405/gorjetas-no-simples-stj-vai-fixar-entendimento-sobre-tributacao/",
+      "resumo": "Tema repetitivo discutirá se valores repassados aos funcionários integram a receita bruta; Receita já reconhece a exclusão administrativamente. Leia mais em https://www.contabeis.com.br/noticias/81405/gorjetas-no-simples-stj-vai-fixar-entendimento-sobre-tributacao/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "Receita abre consulta sobre produtos com IPI em 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/",
+      "resumo": "Consulta pública da Receita Federal recebe sugestões até 9 de dezembro sobre produtos da Zona Franca de Manaus que poderão manter o IPI. Leia mais em https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "Aneel prorroga prazo para atualizar cadastro da Tarifa Social",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81395/aneel-prorroga-prazo-para-atualizar-cadastro-da-tarifa-social/",
+      "resumo": "Famílias beneficiárias da Tarifa Social de Energia têm até 30 de abril de 2027 para regularizar titularidade e endereço da conta de luz. Leia mais em https://www.contabeis.com.br/noticias/81395/aneel-prorroga-prazo-para-atualizar-cadastro-da-tarifa-social/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "Reforma tributária: veja o que ainda falta definir para 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/",
+      "resumo": "CBS , créditos tributários, sistemas fiscais e regras do IPI estão entre as pendências da reforma tributária a menos de um mês da implementação. Leia mais em https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "Reforma tributária: pendências levam especialistas a defender adiamento",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/",
+      "resumo": "Falta de regulamentação, instabilidade nos sistemas e dúvidas sobre créditos preocupam empresas a menos de um mês da nova etapa da reforma. Leia mais em https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
       "titulo": "Holdings imobiliárias: cuidados com o redutor de IBS e CBS",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
-      "resumo": "Veja como vendas, desmembramentos e devoluções de capital afetam o planejamento das holdings imobiliárias na reforma tributária . Leia mais em https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
-      "novo": true
+      "resumo": "Veja como vendas, desmembramentos e devoluções de capital afetam o planejamento das holdings imobiliárias na reforma tributária . Leia mais em https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/"
     },
     {
       "data": "02/12/2026",
       "titulo": "Receita Federal e CGIBS estabelecem papel do contador na reforma tributária em 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/",
-      "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta a atuação dos contadores na assistência à conformidade fiscal, sem ampliar suas responsabilidades legais ou contratuais. Leia mais em https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/",
-      "novo": true
+      "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta a atuação dos contadores na assistência à conformidade fiscal, sem ampliar suas responsabilidades legais ou contratuais. Leia mais em https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/"
     },
     {
       "data": "02/12/2026",
       "titulo": "13º salário é obrigatório; veja regras de PLR e férias coletivas",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81388/13o-salario-e-obrigatorio-veja-regras-de-plr-e-ferias-coletivas/",
-      "resumo": "Entenda o que a empresa deve pagar no fim do ano e quais benefícios dependem de negociação ou decisão do empregador. Leia mais em https://www.contabeis.com.br/noticias/81388/13o-salario-e-obrigatorio-veja-regras-de-plr-e-ferias-coletivas/",
-      "novo": true
+      "resumo": "Entenda o que a empresa deve pagar no fim do ano e quais benefícios dependem de negociação ou decisão do empregador. Leia mais em https://www.contabeis.com.br/noticias/81388/13o-salario-e-obrigatorio-veja-regras-de-plr-e-ferias-coletivas/"
     },
     {
       "data": "02/12/2026",
       "titulo": "Reforma tributária: empresas cobram regras para documentos fiscais e cashback",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback/",
-      "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash Setores apontam pendências em sistemas, documentos fiscais e devolução de tributos antes do início das novas obrigações em 2027. Leia mais em https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback/",
-      "novo": true
+      "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash Setores apontam pendências em sistemas, documentos fiscais e devolução de tributos antes do início das novas obrigações em 2027. Leia mais em https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback/"
     },
     {
       "data": "02/12/2026",
       "titulo": "Governo eleva alíquotas da CBS sobre combustíveis a partir de março de 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81387/governo-eleva-aliquotas-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/",
-      "resumo": "Portaria MF nº 3.543/2026 eleva as alíquotas da CBS sobre combustíveis a partir de março de 2027 e altera regras para biodiesel e gás de cozinha. Leia mais em https://www.contabeis.com.br/noticias/81387/governo-eleva-aliquotas-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/",
-      "novo": true
+      "resumo": "Portaria MF nº 3.543/2026 eleva as alíquotas da CBS sobre combustíveis a partir de março de 2027 e altera regras para biodiesel e gás de cozinha. Leia mais em https://www.contabeis.com.br/noticias/81387/governo-eleva-aliquotas-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/"
     },
     {
       "data": "02/12/2026",
       "titulo": "TCU pauta metodologia de cálculo da CBS para 2028",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/",
-      "resumo": "TCU prevê analisar nesta quarta (2) a metodologia da CBS e o redutor de compras públicas para 2028. A fixação do percentual cabe ao Senado. Leia mais em https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/",
-      "novo": true
+      "resumo": "TCU prevê analisar nesta quarta (2) a metodologia da CBS e o redutor de compras públicas para 2028. A fixação do percentual cabe ao Senado. Leia mais em https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/"
     },
     {
       "data": "02/12/2026",
       "titulo": "IBS e CBS: empresas de boa-fé terão proteção contra multas em 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/",
-      "resumo": "Programa da Receita Federal e do CGIBS prevê dispensa de penalidades para contribuintes que cumprirem critérios de boa-fé na transição tributária. Leia mais em https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/",
-      "novo": true
+      "resumo": "Programa da Receita Federal e do CGIBS prevê dispensa de penalidades para contribuintes que cumprirem critérios de boa-fé na transição tributária. Leia mais em https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/"
     },
     {
       "data": "02/12/2026",
       "titulo": "DeRE: Receita Federal e CGIBS aprovam nova documentação técnica",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/",
-      "resumo": "Receita Federal e CGIBS aprovam a versão 1.4.0 da documentação técnica da DeRE e informam sobre testes de eventos transacionais. Leia mais em https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/",
-      "novo": true
+      "resumo": "Receita Federal e CGIBS aprovam a versão 1.4.0 da documentação técnica da DeRE e informam sobre testes de eventos transacionais. Leia mais em https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/"
     },
     {
       "data": "02/12/2026",
@@ -215,66 +253,27 @@
     },
     {
       "data": "01/12/2026",
-      "titulo": "Cultura organizacional é decisiva para o avanço da transformação digital",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/cultura-organizacional-e-decisiva-para-o-avanco-da-transformacao-digital/",
-      "resumo": "A transformação digital nas organizações depende não apenas da adoção de novas tecnologias, mas também da capacidade das equipes de rever comportamentos, integrar áreas e desenvolver uma cultura de inovação. Essa foi a principal reflexão do Seminário Cultura Digital e Inovação Organizacional, promovido, nesta terça-feira (1º/12), pela Escola de Governança e Gestão dos Conselhos"
+      "titulo": "DeRE: ambiente de produção recebe eventos periódicos transacionais para testes",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/dere-ambiente-de-producao-recebe-eventos-periodicos-transacionais-para-testes/",
+      "resumo": "Por Redação O ambiente de produção restrita da DeRE (Declaração de Regimes Específicos) recebe desde 2ª feira (30.nov.2026) os eventos […] O post DeRE: ambiente de produção recebe eventos periódicos transacionais para testes apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
     },
     {
       "data": "01/12/2026",
-      "titulo": "À Contas em Revista, presidente da Fenacon ressalta que reforma tributária exige integração além da contabilidade e do fiscal",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/contas-em-revista-presidente-fenacon-reforma-tributaria-integracao-alem-da-contabilidade-fiscal/",
-      "resumo": "Para o dirigente, preços, compras, vendas, tecnologia e finanças devem participar da adaptação e validar operações como notas, devoluções e créditos."
+      "titulo": "Membro do Comitê Gestor defende noventena para cobrança de CBS/IBS",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/iva/membro-do-comite-gestor-defende-noventena-para-cobranca-de-cbs-ibs/",
+      "resumo": "Por Gabriel Benevides, de Brasília O auditor fiscal Antônio Alcoforado, integrante do Comitê Gestor do IBS (Imposto sobre Bens e Serviços), […] O post Membro do Comitê Gestor defende noventena para cobrança de CBS/IBS apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
     },
     {
       "data": "01/12/2026",
-      "titulo": "NF-e para não contribuinte do ICMS começa hoje (1º)",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o/",
-      "resumo": "Obrigatoriedade da NF-e para contribuintes do IBS e da CBS sem Inscrição Estadual começa em 1º de dezembro; veja quem precisa emitir. Leia mais em https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o/"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "NF-e ABI: nova versão chega à produção em dezembro",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/",
-      "resumo": "Nota Técnica 2026.001 prevê implantação da NF-e ABI em produção em 14 de dezembro e atualiza eventos, QR Code, DANFE -ABI e regras de validação. Leia mais em https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "CGIBS cria Comissão de Ética e define prazos para novas normas",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/",
-      "resumo": "Resolução do CGIBS cria Comissão de Ética, define composição e estabelece prazos de 45 e 90 dias para propostas de regulamento e código. Leia mais em https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "CGIBS define regras para créditos suplementares no orçamento",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/",
-      "resumo": "Resolução 22/2026 do CGIBS define competências, controles e publicidade para alterações orçamentárias e abertura de créditos suplementares. Leia mais em https://www.contabeis.com.br/noticias/81342/cgibs-define-regras-para-creditos-suplementares-no-orcamento/"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "IBS e CBS: STF e STJ avaliam novas regras para disputas tributárias na Justiça",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/",
-      "resumo": "STF e STJ discutem como serão julgadas ações sobre IBS e CBS . Propostas buscam evitar processos duplicados e decisões contraditórias. Leia mais em https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Banco Central cria contas para CBS e IBS no Cosif em 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/",
-      "resumo": "IN BCB nº 790/2026 inclui rubricas para créditos, tributos diferidos, receitas e despesas das novas contribuições no padrão contábil. Leia mais em https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "CBS e Imposto Seletivo: Câmara ouve Receita nesta quarta",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
-      "resumo": "Audiência de 2 de dezembro terá Barreirinhas e discutirá alíquota da CBS , Imposto Seletivo, créditos tributários e adaptação dos sistemas. Leia mais em https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/"
+      "titulo": "CBS de 11,3% foi “uma surpresa desagradável”, diz sócio da Quality Tax",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/tax-capital/cbs-de-113-foi-uma-surpresa-desagradavel-diz-socio-da-quality-tax/",
+      "resumo": "Por Leonardo Alexandre, de São Paulo O sócio da Quality Tax, Fernando Moura, classificou como “uma surpresa desagradável” a alíquota […] O post CBS de 11,3% foi “uma surpresa desagradável”, diz sócio da Quality Tax apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
     }
   ],
   "nts_criticas_lucro_real": [
