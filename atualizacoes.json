@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T16:50:45-03:00",
+  "gerado_em": "2026-12-02T18:54:17-03:00",
   "versao": "2.0",
   "revisao_radar": "02 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-02T16:50:38-03:00"
+        "verificado_em": "2026-12-02T18:54:08-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-02T16:50:40-03:00"
+        "verificado_em": "2026-12-02T18:54:10-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-02T16:50:40-03:00"
+        "verificado_em": "2026-12-02T18:54:11-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-02T16:50:42-03:00"
+        "verificado_em": "2026-12-02T18:54:13-03:00"
       }
     ]
   },
@@ -96,7 +96,14 @@
       "titulo": "Painel destaca a essencialidade do método, das provas e da fundamentação científica na perícia contábil",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/painel-destaca-a-essencialidade-do-metodo-das-provas-e-da-fundamentacao-cientifica-na-pericia-contabil/",
-      "resumo": "A importância da perícia contábil como instrumento de produção de provas judiciais foi tema do painel Fundamentos, Prova e Epistemologia da Perícia Contábil, realizado nesta quarta-feira (2), durante a Conferência Nacional de Perícia Contábil (CNPC), em Brasília (DF). O debate reuniu a perita criminal e assistente técnica em processos Vanya Marcon, a perita judicial e extrajudi",
+      "resumo": "A importância da perícia contábil como instrumento de produção de provas judiciais foi tema do painel Fundamentos, Prova e Epistemologia da Perícia Contábil, realizado nesta quarta-feira (2), durante a Conferência Nacional de Perícia Contábil (CNPC), em Brasília (DF). O debate reuniu a perita criminal e assistente técnica em processos Vanya Marcon, a perita judicial e extrajudi"
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "Linguagem clara e uso responsável da inteligência artificial são desafios para a perícia contábil",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/linguagem-clara-e-uso-responsavel-da-inteligencia-artificial-sao-desafios-para-a-pericia-contabil/",
+      "resumo": "A comunicação dos resultados periciais e o uso responsável da inteligência artificial no sistema de Justiça estiveram no centro dos debates do painel realizado durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), nesta terça-feira (2), em Brasília (DF). O encontro reuniu o defensor público do Distrito Federal e presidente da Associação das Defensoras e Def",
       "novo": true
     },
     {
@@ -150,43 +157,46 @@
     },
     {
       "data": "02/12/2026",
+      "titulo": "Reforma tributária: o que clínicas devem revisar",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
+      "resumo": "Reforma tributária começa a mudar impostos e créditos em 2027. Veja como clínicas podem revisar custos, regime tributário, preços e fluxo de caixa. Leia mais em https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
       "titulo": "Gorjetas no Simples: STJ vai fixar entendimento sobre tributação",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81405/gorjetas-no-simples-stj-vai-fixar-entendimento-sobre-tributacao/",
-      "resumo": "Tema repetitivo discutirá se valores repassados aos funcionários integram a receita bruta; Receita já reconhece a exclusão administrativamente. Leia mais em https://www.contabeis.com.br/noticias/81405/gorjetas-no-simples-stj-vai-fixar-entendimento-sobre-tributacao/",
-      "novo": true
+      "resumo": "Tema repetitivo discutirá se valores repassados aos funcionários integram a receita bruta; Receita já reconhece a exclusão administrativamente. Leia mais em https://www.contabeis.com.br/noticias/81405/gorjetas-no-simples-stj-vai-fixar-entendimento-sobre-tributacao/"
     },
     {
       "data": "02/12/2026",
       "titulo": "Receita abre consulta sobre produtos com IPI em 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/",
-      "resumo": "Consulta pública da Receita Federal recebe sugestões até 9 de dezembro sobre produtos da Zona Franca de Manaus que poderão manter o IPI. Leia mais em https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/",
-      "novo": true
+      "resumo": "Consulta pública da Receita Federal recebe sugestões até 9 de dezembro sobre produtos da Zona Franca de Manaus que poderão manter o IPI. Leia mais em https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/"
     },
     {
       "data": "02/12/2026",
       "titulo": "Aneel prorroga prazo para atualizar cadastro da Tarifa Social",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81395/aneel-prorroga-prazo-para-atualizar-cadastro-da-tarifa-social/",
-      "resumo": "Famílias beneficiárias da Tarifa Social de Energia têm até 30 de abril de 2027 para regularizar titularidade e endereço da conta de luz. Leia mais em https://www.contabeis.com.br/noticias/81395/aneel-prorroga-prazo-para-atualizar-cadastro-da-tarifa-social/",
-      "novo": true
+      "resumo": "Famílias beneficiárias da Tarifa Social de Energia têm até 30 de abril de 2027 para regularizar titularidade e endereço da conta de luz. Leia mais em https://www.contabeis.com.br/noticias/81395/aneel-prorroga-prazo-para-atualizar-cadastro-da-tarifa-social/"
     },
     {
       "data": "02/12/2026",
       "titulo": "Reforma tributária: veja o que ainda falta definir para 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/",
-      "resumo": "CBS , créditos tributários, sistemas fiscais e regras do IPI estão entre as pendências da reforma tributária a menos de um mês da implementação. Leia mais em https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/",
-      "novo": true
+      "resumo": "CBS , créditos tributários, sistemas fiscais e regras do IPI estão entre as pendências da reforma tributária a menos de um mês da implementação. Leia mais em https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/"
     },
     {
       "data": "02/12/2026",
       "titulo": "Reforma tributária: pendências levam especialistas a defender adiamento",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/",
-      "resumo": "Falta de regulamentação, instabilidade nos sistemas e dúvidas sobre créditos preocupam empresas a menos de um mês da nova etapa da reforma. Leia mais em https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/",
-      "novo": true
+      "resumo": "Falta de regulamentação, instabilidade nos sistemas e dúvidas sobre créditos preocupam empresas a menos de um mês da nova etapa da reforma. Leia mais em https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/"
     },
     {
       "data": "02/12/2026",
@@ -253,26 +263,10 @@
     },
     {
       "data": "01/12/2026",
-      "titulo": "DeRE: ambiente de produção recebe eventos periódicos transacionais para testes",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/dere-ambiente-de-producao-recebe-eventos-periodicos-transacionais-para-testes/",
-      "resumo": "Por Redação O ambiente de produção restrita da DeRE (Declaração de Regimes Específicos) recebe desde 2ª feira (30.nov.2026) os eventos […] O post DeRE: ambiente de produção recebe eventos periódicos transacionais para testes apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Membro do Comitê Gestor defende noventena para cobrança de CBS/IBS",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/iva/membro-do-comite-gestor-defende-noventena-para-cobranca-de-cbs-ibs/",
-      "resumo": "Por Gabriel Benevides, de Brasília O auditor fiscal Antônio Alcoforado, integrante do Comitê Gestor do IBS (Imposto sobre Bens e Serviços), […] O post Membro do Comitê Gestor defende noventena para cobrança de CBS/IBS apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "CBS de 11,3% foi “uma surpresa desagradável”, diz sócio da Quality Tax",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tax-capital/cbs-de-113-foi-uma-surpresa-desagradavel-diz-socio-da-quality-tax/",
-      "resumo": "Por Leonardo Alexandre, de São Paulo O sócio da Quality Tax, Fernando Moura, classificou como “uma surpresa desagradável” a alíquota […] O post CBS de 11,3% foi “uma surpresa desagradável”, diz sócio da Quality Tax apareceu primeiro em Portal Reforma Tributária .",
+      "titulo": "Cultura organizacional é decisiva para o avanço da transformação digital",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/cultura-organizacional-e-decisiva-para-o-avanco-da-transformacao-digital/",
+      "resumo": "A transformação digital nas organizações depende não apenas da adoção de novas tecnologias, mas também da capacidade das equipes de rever comportamentos, integrar áreas e desenvolver uma cultura de inovação. Essa foi a principal reflexão do Seminário Cultura Digital e Inovação Organizacional, promovido, nesta terça-feira (1º/12), pela Escola de Governança e Gestão dos Conselhos",
       "novo": true
     }
   ],
