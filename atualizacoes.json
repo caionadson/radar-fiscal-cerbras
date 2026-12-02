@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T05:16:03-03:00",
+  "gerado_em": "2026-12-02T09:08:09-03:00",
   "versao": "2.0",
   "revisao_radar": "02 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-02T05:15:50-03:00"
+        "verificado_em": "2026-12-02T09:07:58-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-02T05:15:52-03:00"
+        "verificado_em": "2026-12-02T09:08:00-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-12-02T05:15:56-03:00"
+        "verificado_em": "2026-12-02T09:08:03-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-02T05:15:58-03:00"
+        "verificado_em": "2026-12-02T09:08:05-03:00"
       }
     ]
   },
@@ -93,6 +93,14 @@
   "noticias": [
     {
       "data": "02/12/2026",
+      "titulo": "Atuação do CFC fortalece a valorização dos profissionais da contabilidade na reforma tributária",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/atuacao-do-cfc-fortalece-a-valorizacao-dos-profissionais-da-contabilidade-na-reforma-tributaria/",
+      "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS valoriza a atuação dos profissionais da contabilidade, resguarda os limites de suas responsabilidades e fortalece o protagonismo do CFC nas decisões sobre a reforma tributária Os profissionais da contabilidade conquistaram importante reconhecimento de sua atuação na reforma tributária do consumo. O ato conjunto Nº 9, de ",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
       "titulo": "Área tributária ganha importância estratégica para 83% dos executivos brasileiros, aponta PwC",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/area-tributaria-ganha-importancia-estrategica-para-83-dos-executivos-brasileiros-aponta-pwc/",
@@ -103,8 +111,7 @@
       "titulo": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027/",
-      "resumo": "As contribuições poderão ser enviadas no período de 1º/12/2026 a 9/12/2026 Com o objetivo de promover maior transparência, previsibilidade e segurança jurídica na implementação da Reforma Tributária do Consumo, a Receita Federal disponibiliza para consulta pública as listas preliminares dos produtos que poderão permanecer sujeitos à cobrança do Imposto sobre Produtos Industrial",
-      "novo": true
+      "resumo": "As contribuições poderão ser enviadas no período de 1º/12/2026 a 9/12/2026 Com o objetivo de promover maior transparência, previsibilidade e segurança jurídica na implementação da Reforma Tributária do Consumo, a Receita Federal disponibiliza para consulta pública as listas preliminares dos produtos que poderão permanecer sujeitos à cobrança do Imposto sobre Produtos Industrial"
     },
     {
       "data": "02/12/2026",
@@ -118,7 +125,14 @@
       "titulo": "A eutanásia estatal do lucro presumido",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/a-eutanasia-estatal-do-lucro-presumido/",
-      "resumo": "Aos poucos, o governo mina as empresas desse regime com aumentos de carga tributária. Segundo advogados tributaristas, a intenção é esvaziá-lo, direcionando as companhias para a única opção restante, o lucro real, que é mais complexo. A situação deve provocar uma onda de ações judiciais Por Silvia Pimentel O lucro presumido, tradicionalmente escolhido pela simplicidade […]",
+      "resumo": "Aos poucos, o governo mina as empresas desse regime com aumentos de carga tributária. Segundo advogados tributaristas, a intenção é esvaziá-lo, direcionando as companhias para a única opção restante, o lucro real, que é mais complexo. A situação deve provocar uma onda de ações judiciais Por Silvia Pimentel O lucro presumido, tradicionalmente escolhido pela simplicidade […]"
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "IBS e CBS: proteção contra multas terá regras em 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
+      "resumo": "PNCT de 2027 define condições para afastar penalidades por divergências de interpretação nas obrigações acessórias de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
       "novo": true
     },
     {
@@ -228,27 +242,6 @@
     },
     {
       "data": "30/11/2026",
-      "titulo": "Limite a compensações tributárias exige revisão de créditos, diz executivo",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/limite-a-compensacoes-tributarias-exige-revisao-de-creditos-diz-executivo/",
-      "resumo": "Por Enzo Bernardes, de Brasília A limitação das compensações tributárias prevista na lei de ajuste fiscal (LC 239 de 2026) […] O post Limite a compensações tributárias exige revisão de créditos, diz executivo apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
-      "resumo": "Caso do McDonald’s mostra como composição, NCM e enquadramento legal podem alterar a carga tributária e por que os cadastros fiscais precisam ser revistos para CBS e IBS . Leia mais em https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "CBS 2027: veja quais estoques podem gerar crédito presumido",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/",
-      "resumo": "Crédito de abertura da CBS alcança estoques específicos; empresas devem fazer inventário em 31 de dezembro e observar as regras de elegibilidade. Leia mais em https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/"
-    },
-    {
-      "data": "30/11/2026",
       "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
@@ -263,10 +256,17 @@
     },
     {
       "data": "30/11/2026",
-      "titulo": "Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-profissionais-e-liderancas-em-roraima/",
-      "resumo": "Encontro na Assembleia Legislativa promoveu palestras, debates e homenagens, com foco nos impactos práticos do novo sistema tributário O projeto Reforma Tributária pelo Brasil chegou a Roraima e reuniu, na última sexta-feira (27), contadores, empresários e lideranças no Plenarinho da Assembleia Legislativa do estado. O encontro promoveu uma jornada de conhecimento e troca de ex"
+      "titulo": "Limite a compensações tributárias exige revisão de créditos, diz executivo",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/limite-a-compensacoes-tributarias-exige-revisao-de-creditos-diz-executivo/",
+      "resumo": "Por Enzo Bernardes, de Brasília A limitação das compensações tributárias prevista na lei de ajuste fiscal (LC 239 de 2026) […] O post Limite a compensações tributárias exige revisão de créditos, diz executivo apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/11/2026",
+      "titulo": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
+      "resumo": "Caso do McDonald’s mostra como composição, NCM e enquadramento legal podem alterar a carga tributária e por que os cadastros fiscais precisam ser revistos para CBS e IBS . Leia mais em https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/"
     }
   ],
   "nts_criticas_lucro_real": [
