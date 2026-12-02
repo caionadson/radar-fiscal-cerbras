@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T09:08:09-03:00",
+  "gerado_em": "2026-12-02T13:13:11-03:00",
   "versao": "2.0",
   "revisao_radar": "02 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-02T09:07:58-03:00"
+        "verificado_em": "2026-12-02T13:12:59-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-02T09:08:00-03:00"
+        "verificado_em": "2026-12-02T13:13:01-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-12-02T09:08:03-03:00"
+        "verificado_em": "2026-12-02T13:13:05-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-02T09:08:05-03:00"
+        "verificado_em": "2026-12-02T13:13:07-03:00"
       }
     ]
   },
@@ -93,11 +93,26 @@
   "noticias": [
     {
       "data": "02/12/2026",
+      "titulo": "Manipulação de provas por inteligência artificial acende alerta para peritos contábeis",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/manipulacao-de-provas-por-inteligencia-artificial-acende-alerta-para-peritos-contabeis/",
+      "resumo": "A inserção de comandos ocultos em documentos judiciais para manipular sistemas de inteligência artificial (IA) e os desafios éticos e jurídicos dessa prática marcaram a primeira palestra da 1ª Conferência Nacional de Perícia Contábil (CNPC), realizada na manhã desta quarta-feira (2), em Brasília (DF). Com o tema “A importância da perícia contábil na efetividade jurisdicional: P",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "CFC defende valorização dos peritos contábeis e fortalecimento da segurança jurídica em conferência nacional",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/cfc-defende-valorizacao-dos-peritos-contabeis-e-fortalecimento-da-seguranca-juridica-em-conferencia-nacional/",
+      "resumo": "A ampliação do reconhecimento dos peritos contábeis pelo Poder Judiciário, o investimento em qualificação profissional e o fortalecimento da perícia como instrumento de segurança jurídica marcaram a abertura da Conferência Nacional de Perícia Contábil, na manhã desta quarta-feira (2), em Brasília (DF). Realizado pela Fundação Brasileira de Contabilidade (FBC), com a correalizaç",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
       "titulo": "Atuação do CFC fortalece a valorização dos profissionais da contabilidade na reforma tributária",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/atuacao-do-cfc-fortalece-a-valorizacao-dos-profissionais-da-contabilidade-na-reforma-tributaria/",
-      "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS valoriza a atuação dos profissionais da contabilidade, resguarda os limites de suas responsabilidades e fortalece o protagonismo do CFC nas decisões sobre a reforma tributária Os profissionais da contabilidade conquistaram importante reconhecimento de sua atuação na reforma tributária do consumo. O ato conjunto Nº 9, de ",
-      "novo": true
+      "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS valoriza a atuação dos profissionais da contabilidade, resguarda os limites de suas responsabilidades e fortalece o protagonismo do CFC nas decisões sobre a reforma tributária Os profissionais da contabilidade conquistaram importante reconhecimento de sua atuação na reforma tributária do consumo. O ato conjunto Nº 9, de "
     },
     {
       "data": "02/12/2026",
@@ -129,11 +144,74 @@
     },
     {
       "data": "02/12/2026",
+      "titulo": "Holdings imobiliárias: cuidados com o redutor de IBS e CBS",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
+      "resumo": "Veja como vendas, desmembramentos e devoluções de capital afetam o planejamento das holdings imobiliárias na reforma tributária . Leia mais em https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "Receita Federal e CGIBS estabelecem papel do contador na reforma tributária em 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/",
+      "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta a atuação dos contadores na assistência à conformidade fiscal, sem ampliar suas responsabilidades legais ou contratuais. Leia mais em https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "13º salário é obrigatório; veja regras de PLR e férias coletivas",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81388/13o-salario-e-obrigatorio-veja-regras-de-plr-e-ferias-coletivas/",
+      "resumo": "Entenda o que a empresa deve pagar no fim do ano e quais benefícios dependem de negociação ou decisão do empregador. Leia mais em https://www.contabeis.com.br/noticias/81388/13o-salario-e-obrigatorio-veja-regras-de-plr-e-ferias-coletivas/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "Reforma tributária: empresas cobram regras para documentos fiscais e cashback",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback/",
+      "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash Setores apontam pendências em sistemas, documentos fiscais e devolução de tributos antes do início das novas obrigações em 2027. Leia mais em https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "Governo eleva alíquotas da CBS sobre combustíveis a partir de março de 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81387/governo-eleva-aliquotas-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/",
+      "resumo": "Portaria MF nº 3.543/2026 eleva as alíquotas da CBS sobre combustíveis a partir de março de 2027 e altera regras para biodiesel e gás de cozinha. Leia mais em https://www.contabeis.com.br/noticias/81387/governo-eleva-aliquotas-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "TCU pauta metodologia de cálculo da CBS para 2028",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/",
+      "resumo": "TCU prevê analisar nesta quarta (2) a metodologia da CBS e o redutor de compras públicas para 2028. A fixação do percentual cabe ao Senado. Leia mais em https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "IBS e CBS: empresas de boa-fé terão proteção contra multas em 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/",
+      "resumo": "Programa da Receita Federal e do CGIBS prevê dispensa de penalidades para contribuintes que cumprirem critérios de boa-fé na transição tributária. Leia mais em https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "DeRE: Receita Federal e CGIBS aprovam nova documentação técnica",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/",
+      "resumo": "Receita Federal e CGIBS aprovam a versão 1.4.0 da documentação técnica da DeRE e informam sobre testes de eventos transacionais. Leia mais em https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
       "titulo": "IBS e CBS: proteção contra multas terá regras em 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
-      "resumo": "PNCT de 2027 define condições para afastar penalidades por divergências de interpretação nas obrigações acessórias de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
-      "novo": true
+      "resumo": "PNCT de 2027 define condições para afastar penalidades por divergências de interpretação nas obrigações acessórias de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/"
     },
     {
       "data": "01/12/2026",
@@ -197,76 +275,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/",
       "resumo": "Audiência de 2 de dezembro terá Barreirinhas e discutirá alíquota da CBS , Imposto Seletivo, créditos tributários e adaptação dos sistemas. Leia mais em https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta/"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Empresas já podem testar novos eventos transacionais da DeRE",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/",
-      "resumo": "Produção Restrita da DeRE recebe eventos transacionais desde 30 de novembro. Veja as operações contempladas e os critérios para transmissão. Leia mais em https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Recepção dos eventos transacionais está disponível no ambiente de Produção Restrita da DeRE",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/recepcao-dos-eventos-transacionais-esta-disponivel-no-ambiente-de-producao-restrita-da-dere/",
-      "resumo": "Empresas do projeto piloto já podem testar o envio dos eventos com o pacote atualizado de esquemas XSD O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir de 30/11/2026, o ambiente de Produção Restrita da Declaração de Regimes Específicos (DeRE) […]"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria/",
-      "resumo": "Secretário Robinson Barreirinhas diz que empresas com sistemas atrasados terão alternativas, como corrigir a declaração pré-preenchida A Receita Federal prepara um programa de conformidade para afastar punições a empresas que cometerem erros de boa-fé no início da Reforma Tributária. A informação é do secretário especial da Receita, Robinson Barreirinhas, em entrevista à GloboN"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "2027: um ano para os empresários da Contabilidade terem cautela, mas não medo",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/2027-um-ano-para-os-empresarios-da-contabilidade-terem-cautela-mas-nao-medo/",
-      "resumo": "Em tempos de prosperidade, a Contabilidade é necessária para orientar o crescimento. Em tempos de dificuldades, torna-se ainda mais importante para assegurar a continuidade dos negócios. Por João Aleixo Pereira* Quando olhamos para as perspectivas de 2027, compreendemos a preocupação de muitos empresários da Contabilidade. Temos pela frente uma combinação de fatores que merece "
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Imposto do Pecado: entenda a tributação de produtos prejudiciais à saúde",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/imposto-do-pecado-entenda-a-tributacao-de-produtos-prejudiciais-a-saude/",
-      "resumo": "Imposto seletivo prevê taxas sobre cigarros, bebidas alcoólicas e refrigerantes, entre outros produtos, com o objetivo de desestimular o consumo e reduzir os impactos sobre a saúde pública e o meio ambiente Por Gustavo Radaelli* O imposto seletivo, popularmente conhecido como Imposto do Pecado, é um tributo criado pela Reforma Tributária para incidir sobre produtos […]"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria-2/",
-      "resumo": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário A Comissão de Finanças e Tributação da Câmara dos Deputados realiza, na quarta-feira (2), audiência pública para discutir a regulamentação da reforma tributária. Foi convidado o secretário especial da Receita Federal, Robinson Barreirinhas. O debate será realizado às 10 horas, no p"
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
-      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tecnologia/webinar-do-portal-debatera-desafios-tecnicos-e-operacionais-da-apuracao-assistida/",
-      "resumo": "Por Redação O Portal realizará um webinar na próxima 2ª feira (30.nov.2026) às 17h sobre os desafios técnicos e operacionais […] O post Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Limite a compensações tributárias exige revisão de créditos, diz executivo",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/limite-a-compensacoes-tributarias-exige-revisao-de-creditos-diz-executivo/",
-      "resumo": "Por Enzo Bernardes, de Brasília A limitação das compensações tributárias prevista na lei de ajuste fiscal (LC 239 de 2026) […] O post Limite a compensações tributárias exige revisão de créditos, diz executivo apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Classificação tributária de alimentos muda com CBS e IBS? Entenda o caso da casquinha",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/",
-      "resumo": "Caso do McDonald’s mostra como composição, NCM e enquadramento legal podem alterar a carga tributária e por que os cadastros fiscais precisam ser revistos para CBS e IBS . Leia mais em https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha/"
     }
   ],
   "nts_criticas_lucro_real": [
