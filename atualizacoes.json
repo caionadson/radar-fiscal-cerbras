@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-01T20:39:34-03:00",
+  "gerado_em": "2026-12-01T22:49:41-03:00",
   "versao": "2.0",
   "revisao_radar": "01 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-01T20:39:26-03:00"
+        "verificado_em": "2026-12-01T22:49:27-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-01T20:39:27-03:00"
+        "verificado_em": "2026-12-01T22:49:29-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": true,
         "titulo_pagina": "Portal Nacional da Nota Fiscal Eletrônica",
         "erro": null,
-        "verificado_em": "2026-12-01T20:39:30-03:00"
+        "verificado_em": "2026-12-01T22:49:31-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-01T20:39:31-03:00"
+        "verificado_em": "2026-12-01T22:49:37-03:00"
       }
     ]
   },
@@ -198,6 +198,13 @@
     },
     {
       "data": "30/11/2026",
+      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
+      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/11/2026",
       "titulo": "Ao vivo: Webinar do Portal debate desafios técnicos e operacionais da apuração assistida",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/tecnologia/webinar-do-portal-debatera-desafios-tecnicos-e-operacionais-da-apuracao-assistida/",
@@ -209,13 +216,6 @@
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/limite-a-compensacoes-tributarias-exige-revisao-de-creditos-diz-executivo/",
       "resumo": "Por Enzo Bernardes, de Brasília A limitação das compensações tributárias prevista na lei de ajuste fiscal (LC 239 de 2026) […] O post Limite a compensações tributárias exige revisão de créditos, diz executivo apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "30/11/2026",
-      "titulo": "Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-profissionais-e-liderancas-em-roraima/",
-      "resumo": "Encontro na Assembleia Legislativa promoveu palestras, debates e homenagens, com foco nos impactos práticos do novo sistema tributário O projeto Reforma Tributária pelo Brasil chegou a Roraima e reuniu, na última sexta-feira (27), contadores, empresários e lideranças no Plenarinho da Assembleia Legislativa do estado. O encontro promoveu uma jornada de conhecimento e troca de ex"
     },
     {
       "data": "30/11/2026",
@@ -233,10 +233,10 @@
     },
     {
       "data": "30/11/2026",
-      "titulo": "Boleto pode ganhar relevância com split payment, diz executivo do Santander",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
-      "resumo": "Por Redação O Sr. Head de Payments (líder sênior de pagamentos) do Santander Brasil, Ailton Aparecido da Silva, afirmou na […] O post Boleto pode ganhar relevância com split payment, diz executivo do Santander apareceu primeiro em Portal Reforma Tributária ."
+      "titulo": "Reforma Tributária pelo Brasil reúne profissionais e lideranças em Roraima",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-reune-profissionais-e-liderancas-em-roraima/",
+      "resumo": "Encontro na Assembleia Legislativa promoveu palestras, debates e homenagens, com foco nos impactos práticos do novo sistema tributário O projeto Reforma Tributária pelo Brasil chegou a Roraima e reuniu, na última sexta-feira (27), contadores, empresários e lideranças no Plenarinho da Assembleia Legislativa do estado. O encontro promoveu uma jornada de conhecimento e troca de ex"
     },
     {
       "data": "30/11/2026",
