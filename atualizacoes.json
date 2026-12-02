@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T18:54:17-03:00",
+  "gerado_em": "2026-12-02T20:50:51-03:00",
   "versao": "2.0",
   "revisao_radar": "02 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-02T18:54:08-03:00"
+        "verificado_em": "2026-12-02T20:50:41-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-02T18:54:10-03:00"
+        "verificado_em": "2026-12-02T20:50:43-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-02T18:54:11-03:00"
+        "verificado_em": "2026-12-02T20:50:44-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-02T18:54:13-03:00"
+        "verificado_em": "2026-12-02T20:50:46-03:00"
       }
     ]
   },
@@ -103,7 +103,14 @@
       "titulo": "Linguagem clara e uso responsável da inteligência artificial são desafios para a perícia contábil",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/linguagem-clara-e-uso-responsavel-da-inteligencia-artificial-sao-desafios-para-a-pericia-contabil/",
-      "resumo": "A comunicação dos resultados periciais e o uso responsável da inteligência artificial no sistema de Justiça estiveram no centro dos debates do painel realizado durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), nesta terça-feira (2), em Brasília (DF). O encontro reuniu o defensor público do Distrito Federal e presidente da Associação das Defensoras e Def",
+      "resumo": "A comunicação dos resultados periciais e o uso responsável da inteligência artificial no sistema de Justiça estiveram no centro dos debates do painel realizado durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), nesta terça-feira (2), em Brasília (DF). O encontro reuniu o defensor público do Distrito Federal e presidente da Associação das Defensoras e Def"
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "Peritos contábeis ganham destaque como agentes estratégicos no combate à corrupção na CNPC",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/peritos-contabeis-ganham-destaque-como-agentes-estrategicos-no-combate-a-corrupcao-na-cnpc/",
+      "resumo": "A perícia contábil como instrumento de combate à corrupção e de efetividade da justiça foi o tema do primeiro painel da Conferência Nacional de Perícia Contábil (CNPC). O evento acontece na modalidade híbrida e reúne mais de 400 participantes. As atividades presenciais ocorrem em Brasília/DF, nos dias 2 e 3 de dezembro. O membro cofundador e diretor do Movimento de Continuar Le",
       "novo": true
     },
     {
@@ -160,8 +167,7 @@
       "titulo": "Reforma tributária: o que clínicas devem revisar",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
-      "resumo": "Reforma tributária começa a mudar impostos e créditos em 2027. Veja como clínicas podem revisar custos, regime tributário, preços e fluxo de caixa. Leia mais em https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
-      "novo": true
+      "resumo": "Reforma tributária começa a mudar impostos e créditos em 2027. Veja como clínicas podem revisar custos, regime tributário, preços e fluxo de caixa. Leia mais em https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/"
     },
     {
       "data": "02/12/2026",
@@ -260,14 +266,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
       "resumo": "PNCT de 2027 define condições para afastar penalidades por divergências de interpretação nas obrigações acessórias de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/"
-    },
-    {
-      "data": "01/12/2026",
-      "titulo": "Cultura organizacional é decisiva para o avanço da transformação digital",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/cultura-organizacional-e-decisiva-para-o-avanco-da-transformacao-digital/",
-      "resumo": "A transformação digital nas organizações depende não apenas da adoção de novas tecnologias, mas também da capacidade das equipes de rever comportamentos, integrar áreas e desenvolver uma cultura de inovação. Essa foi a principal reflexão do Seminário Cultura Digital e Inovação Organizacional, promovido, nesta terça-feira (1º/12), pela Escola de Governança e Gestão dos Conselhos",
-      "novo": true
     }
   ],
   "nts_criticas_lucro_real": [
