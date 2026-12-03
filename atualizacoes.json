@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-03T11:00:27-03:00",
+  "gerado_em": "2026-12-03T14:56:36-03:00",
   "versao": "2.0",
   "revisao_radar": "03 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-03T11:00:21-03:00"
+        "verificado_em": "2026-12-03T14:56:30-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-03T11:00:22-03:00"
+        "verificado_em": "2026-12-03T14:56:31-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-03T11:00:23-03:00"
+        "verificado_em": "2026-12-03T14:56:31-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-03T11:00:24-03:00"
+        "verificado_em": "2026-12-03T14:56:33-03:00"
       }
     ]
   },
@@ -93,6 +93,22 @@
   "noticias": [
     {
       "data": "03/12/2026",
+      "titulo": "Palestra magna aborda rigor técnico e responsabilidade na elaboração do laudo pericial contábil",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/palestra-magna-aborda-rigor-tecnico-e-responsabilidade-na-elaboracao-do-laudo-pericial-contabil/",
+      "resumo": "A qualidade do laudo pericial contábil e sua contribuição para as decisões judiciais foram o tema da palestra magna “Laudo pericial contábil: qualidade da prova e contribuição para a justiça”, realizada nesta quinta-feira (3), durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), em Brasília (DF). O professor, autor, perito contábil e advogado tributarista ",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Inovação tecnológica e valorização dos honorários periciais pautam debate na Conferência Nacional de Perícia Contábil",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/inovacao-tecnologica-e-valorizacao-dos-honorarios-periciais-pautam-debate-na-conferencia-nacional-de-pericia-contabil/",
+      "resumo": "Os impactos da inteligência artificial (IA) na atividade pericial, a segurança das informações, a qualidade dos trabalhos técnicos e os desafios relacionados à remuneração dos profissionais estiveram no centro das discussões do painel “Inovação, Tecnologia, Qualidade e Honorários Periciais”, realizado no segundo dia da Conferência Nacional de Perícia Contábil. Sob a moderação d",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
       "titulo": "Governo publica alterações nos regulamentos do IBS e da CBS",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
@@ -121,27 +137,48 @@
     },
     {
       "data": "03/12/2026",
+      "titulo": "Doações de Natal: recibo garante desconto no IRPF?",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81442/doacoes-de-natal-recibo-garante-desconto-no-irpf/",
+      "resumo": "Foto: Ivan / Unsplash · Licença Unsplash Saiba quando doações de Natal podem reduzir o IRPF , por que o recibo não basta e o que conferir antes de contribuir para fundos incentivados. Leia mais em https://www.contabeis.com.br/noticias/81442/doacoes-de-natal-recibo-garante-desconto-no-irpf/",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Tesouro prorroga entrega de programas fiscais até 11/12",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81423/tesouro-prorroga-entrega-de-programas-fiscais-ate-11-12/",
+      "resumo": "Prazo até 11 de dezembro vale para versões definitivas de dois programas fiscais em 2026. Portaria também amplia prazo de conversão ligado ao espaço fiscal. Leia mais em https://www.contabeis.com.br/noticias/81423/tesouro-prorroga-entrega-de-programas-fiscais-ate-11-12/",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "CNPJ em 2027: quem deve se cadastrar e quais são as dispensas",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
+      "resumo": "Veja quais pessoas físicas estão sujeitas ao CNPJ em 2027, as condições para nanoempreendedores e outras dispensas previstas nas regras do IBS e da CBS . Leia mais em https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
       "titulo": "V360 aponta avanço desigual da CBS nas notas fiscais",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81416/v360-aponta-avanco-desigual-da-cbs-nas-notas-fiscais/",
-      "resumo": "CBS ganha presença nas notas da base da V360, mas proporção de fornecedores com destaque cresce menos. Veja os dados e os limites do levantamento. Leia mais em https://www.contabeis.com.br/noticias/81416/v360-aponta-avanco-desigual-da-cbs-nas-notas-fiscais/",
-      "novo": true
+      "resumo": "CBS ganha presença nas notas da base da V360, mas proporção de fornecedores com destaque cresce menos. Veja os dados e os limites do levantamento. Leia mais em https://www.contabeis.com.br/noticias/81416/v360-aponta-avanco-desigual-da-cbs-nas-notas-fiscais/"
     },
     {
       "data": "03/12/2026",
       "titulo": "IBS e CBS: regras para substituir documento fiscal com erro",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/",
-      "resumo": "Regulamentos do IBS e da CBS definem efeitos da substituição de documentos com erro. Hipóteses de uso dependem de ato conjunto da Receita e do CGIBS. Leia mais em https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/",
-      "novo": true
+      "resumo": "Regulamentos do IBS e da CBS definem efeitos da substituição de documentos com erro. Hipóteses de uso dependem de ato conjunto da Receita e do CGIBS. Leia mais em https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/"
     },
     {
       "data": "03/12/2026",
       "titulo": "Fazenda e CGIBS atualizam regulamentos da CBS e do IBS",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/",
-      "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 atualizam procedimentos fiscais, créditos tributários e regras para setores econômicos. Leia mais em https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/",
-      "novo": true
+      "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 atualizam procedimentos fiscais, créditos tributários e regras para setores econômicos. Leia mais em https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/"
     },
     {
       "data": "02/12/2026",
@@ -177,20 +214,6 @@
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/manipulacao-de-provas-por-inteligencia-artificial-acende-alerta-para-peritos-contabeis/",
       "resumo": "A inserção de comandos ocultos em documentos judiciais para manipular sistemas de inteligência artificial (IA) e os desafios éticos e jurídicos dessa prática marcaram a primeira palestra da 1ª Conferência Nacional de Perícia Contábil (CNPC), realizada na manhã desta quarta-feira (2), em Brasília (DF). Com o tema “A importância da perícia contábil na efetividade jurisdicional: P"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "CFC defende valorização dos peritos contábeis e fortalecimento da segurança jurídica em conferência nacional",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/cfc-defende-valorizacao-dos-peritos-contabeis-e-fortalecimento-da-seguranca-juridica-em-conferencia-nacional/",
-      "resumo": "A ampliação do reconhecimento dos peritos contábeis pelo Poder Judiciário, o investimento em qualificação profissional e o fortalecimento da perícia como instrumento de segurança jurídica marcaram a abertura da Conferência Nacional de Perícia Contábil, na manhã desta quarta-feira (2), em Brasília (DF). Realizado pela Fundação Brasileira de Contabilidade (FBC), com a correalizaç"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Atuação do CFC fortalece a valorização dos profissionais da contabilidade na reforma tributária",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/atuacao-do-cfc-fortalece-a-valorizacao-dos-profissionais-da-contabilidade-na-reforma-tributaria/",
-      "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS valoriza a atuação dos profissionais da contabilidade, resguarda os limites de suas responsabilidades e fortalece o protagonismo do CFC nas decisões sobre a reforma tributária Os profissionais da contabilidade conquistaram importante reconhecimento de sua atuação na reforma tributária do consumo. O ato conjunto Nº 9, de "
     },
     {
       "data": "02/12/2026",
@@ -247,27 +270,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/",
       "resumo": "Falta de regulamentação, instabilidade nos sistemas e dúvidas sobre créditos preocupam empresas a menos de um mês da nova etapa da reforma. Leia mais em https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Holdings imobiliárias: cuidados com o redutor de IBS e CBS",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/",
-      "resumo": "Veja como vendas, desmembramentos e devoluções de capital afetam o planejamento das holdings imobiliárias na reforma tributária . Leia mais em https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Receita Federal e CGIBS estabelecem papel do contador na reforma tributária em 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/",
-      "resumo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS regulamenta a atuação dos contadores na assistência à conformidade fiscal, sem ampliar suas responsabilidades legais ou contratuais. Leia mais em https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "13º salário é obrigatório; veja regras de PLR e férias coletivas",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81388/13o-salario-e-obrigatorio-veja-regras-de-plr-e-ferias-coletivas/",
-      "resumo": "Entenda o que a empresa deve pagar no fim do ano e quais benefícios dependem de negociação ou decisão do empregador. Leia mais em https://www.contabeis.com.br/noticias/81388/13o-salario-e-obrigatorio-veja-regras-de-plr-e-ferias-coletivas/"
     }
   ],
   "nts_criticas_lucro_real": [
