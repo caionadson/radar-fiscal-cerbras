@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-03T16:54:05-03:00",
+  "gerado_em": "2026-12-03T18:50:45-03:00",
   "versao": "2.0",
   "revisao_radar": "03 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-03T16:53:56-03:00"
+        "verificado_em": "2026-12-03T18:50:35-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-03T16:53:58-03:00"
+        "verificado_em": "2026-12-03T18:50:37-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-03T16:53:58-03:00"
+        "verificado_em": "2026-12-03T18:50:37-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-03T16:54:01-03:00"
+        "verificado_em": "2026-12-03T18:50:40-03:00"
       }
     ]
   },
@@ -96,16 +96,14 @@
       "titulo": "Enciclopédia da Perícia Contábil fortalece a produção científica e amplia perspectivas de atuação profissional",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/enciclopedia-da-pericia-contabil-fortalece-a-producao-cientifica-e-amplia-perspectivas-de-atuacao-profissional/",
-      "resumo": "O avanço da tecnologia, o rigor científico na produção de provas e a valorização do trabalho dos peritos contábeis foram destaques da palestra magna de Wilson Zappa Hoog, realizada nesta quinta-feira (3), durante a Conferência Nacional de Perícia Contábil. Com o tema “Perícia Contábil e Contabilidade Forense na Era da Governança, Tecnologia e Sustentabilidade”, o palestrante ap",
-      "novo": true
+      "resumo": "O avanço da tecnologia, o rigor científico na produção de provas e a valorização do trabalho dos peritos contábeis foram destaques da palestra magna de Wilson Zappa Hoog, realizada nesta quinta-feira (3), durante a Conferência Nacional de Perícia Contábil. Com o tema “Perícia Contábil e Contabilidade Forense na Era da Governança, Tecnologia e Sustentabilidade”, o palestrante ap"
     },
     {
       "data": "03/12/2026",
       "titulo": "Enciclopédia inédita é lançada em evento de perícia",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/enciclopedia-inedita-e-lancada-em-evento-de-pericia/",
-      "resumo": "Os profissionais da contabilidade passam a contar com uma nova fonte de conhecimento de qualidade. Nesta quinta-feira (3), a Enciclopédia da Perícia Contábil foi lançada durante a Conferência Nacional de Perícia Contábil (CNPC). A atividade reuniu parte dos autores da obra e contou com a entrega oficial da coleção aos escritores. Composto de 17 volumes, o conjunto de livros foi",
-      "novo": true
+      "resumo": "Os profissionais da contabilidade passam a contar com uma nova fonte de conhecimento de qualidade. Nesta quinta-feira (3), a Enciclopédia da Perícia Contábil foi lançada durante a Conferência Nacional de Perícia Contábil (CNPC). A atividade reuniu parte dos autores da obra e contou com a entrega oficial da coleção aos escritores. Composto de 17 volumes, o conjunto de livros foi"
     },
     {
       "data": "03/12/2026",
