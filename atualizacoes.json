@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-03T18:50:45-03:00",
+  "gerado_em": "2026-12-03T20:40:23-03:00",
   "versao": "2.0",
   "revisao_radar": "03 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-03T18:50:35-03:00"
+        "verificado_em": "2026-12-03T20:40:15-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-03T18:50:37-03:00"
+        "verificado_em": "2026-12-03T20:40:17-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-03T18:50:37-03:00"
+        "verificado_em": "2026-12-03T20:40:17-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-03T18:50:40-03:00"
+        "verificado_em": "2026-12-03T20:40:19-03:00"
       }
     ]
   },
