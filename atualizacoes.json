@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-02T23:07:50-03:00",
+  "gerado_em": "2026-12-03T03:14:53-03:00",
   "versao": "2.0",
-  "revisao_radar": "02 dez/2026",
+  "revisao_radar": "03 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-02T23:07:43-03:00"
+        "verificado_em": "2026-12-03T03:14:44-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-02T23:07:45-03:00"
+        "verificado_em": "2026-12-03T03:14:46-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-02T23:07:45-03:00"
+        "verificado_em": "2026-12-03T03:14:46-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-02T23:07:47-03:00"
+        "verificado_em": "2026-12-03T03:14:49-03:00"
       }
     ]
   },
@@ -92,6 +92,38 @@
   "novas_normas": [],
   "noticias": [
     {
+      "data": "03/12/2026",
+      "titulo": "Governo publica alterações nos regulamentos do IBS e da CBS",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
+      "resumo": "Decreto nº 13.194 e Resolução CGIBS nº 23 atualizam regras sobre documentos fiscais, regimes específicos e operações de setores como serviços financeiros e mercado imobiliário Por Comunicação Fenacon O Ministério da Fazenda e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram, em 2 de dezembro de 2026, alterações nos regulamentos da Contribuição […]",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/",
+      "resumo": "Iniciativa estabelece garantias para contribuintes que agirem de boa-fé diante de dúvidas sobre o IBS e a CBS. Profissionais da contabilidade ganham papel de destaque na orientação e na assistência à conformidade fiscal Por Comunicação Fenacon A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa […]",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Reforma tributária: pleito defendido pela CNC é atendido",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-pleito-defendido-pela-cnc-e-atendido/",
+      "resumo": "Programa Nacional de Conformidade Tributária prevê o afastamento de penalidades em determinadas situações durante a transição para o novo sistema tributário, atendendo a uma demanda do setor produtivo A busca por maior segurança jurídica para as empresas durante a implementação da reforma tributária avançou com a publicação do Ato Conjunto RFB/CGIBS nº 9/2026, que regulamenta [",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027/",
+      "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas e veículos. A comissão será presidida […]",
+      "novo": true
+    },
+    {
       "data": "02/12/2026",
       "titulo": "Painel destaca a essencialidade do método, das provas e da fundamentação científica na perícia contábil",
       "fonte": "CFC",
@@ -135,31 +167,18 @@
     },
     {
       "data": "02/12/2026",
+      "titulo": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco/",
+      "resumo": "Apesar de crescimento, 62% de fornecedores não destacam tributo A Contribuição sobre Bens e Serviços (CBS) ganhou espaço nas notas fiscais ao longo de 2026, mas a adesão dos fornecedores ao novo modelo tributário continua avançando em ritmo lento. Levantamento da empresa de tecnologia fiscal V360 mostra que a participação de notas fiscais eletrônicas com […]",
+      "novo": true
+    },
+    {
+      "data": "02/12/2026",
       "titulo": "Área tributária ganha importância estratégica para 83% dos executivos brasileiros, aponta PwC",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/area-tributaria-ganha-importancia-estrategica-para-83-dos-executivos-brasileiros-aponta-pwc/",
       "resumo": "Estudo da consultoria mostra como a Reforma Tributária, a inteligência artificial, as pressões fiscais e a transição climática estão levando empresas a integrar o planejamento tributário às decisões de negócio A tributação deixou de ser vista apenas como uma obrigação regulatória e passou a ocupar um papel estratégico nas decisões das empresas. É o que […]"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027/",
-      "resumo": "As contribuições poderão ser enviadas no período de 1º/12/2026 a 9/12/2026 Com o objetivo de promover maior transparência, previsibilidade e segurança jurídica na implementação da Reforma Tributária do Consumo, a Receita Federal disponibiliza para consulta pública as listas preliminares dos produtos que poderão permanecer sujeitos à cobrança do Imposto sobre Produtos Industrial"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "CNC: às vésperas do fim da escala 6×1 e da reforma tributária, confiança do comércio recua ao menor nível desde 2021",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/cnc-as-vesperas-do-fim-da-escala-6x1-e-da-reforma-tributaria-confianca-do-comercio-recua-ao-menor-nivel-desde-2021/",
-      "resumo": "Icec caiu 0,9% em novembro e atingiu 95,7 pontos; concorrência desleal das importações diretas, redução da jornada semanal e indefinições das novas alíquotas aumentam receio no setor Pressionado pela iminência de mudanças estruturais nos custos operacionais e tributários, o varejo brasileiro registrou a quinta retração consecutiva na confiança medida pelo Índice de Confiança do"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "A eutanásia estatal do lucro presumido",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/a-eutanasia-estatal-do-lucro-presumido/",
-      "resumo": "Aos poucos, o governo mina as empresas desse regime com aumentos de carga tributária. Segundo advogados tributaristas, a intenção é esvaziá-lo, direcionando as companhias para a única opção restante, o lucro real, que é mais complexo. A situação deve provocar uma onda de ações judiciais Por Silvia Pimentel O lucro presumido, tradicionalmente escolhido pela simplicidade […]"
     },
     {
       "data": "02/12/2026",
@@ -251,20 +270,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/",
       "resumo": "Programa da Receita Federal e do CGIBS prevê dispensa de penalidades para contribuintes que cumprirem critérios de boa-fé na transição tributária. Leia mais em https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "DeRE: Receita Federal e CGIBS aprovam nova documentação técnica",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/",
-      "resumo": "Receita Federal e CGIBS aprovam a versão 1.4.0 da documentação técnica da DeRE e informam sobre testes de eventos transacionais. Leia mais em https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "IBS e CBS: proteção contra multas terá regras em 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/",
-      "resumo": "PNCT de 2027 define condições para afastar penalidades por divergências de interpretação nas obrigações acessórias de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81378/ibs-e-cbs-protecao-contra-multas-tera-regras-em-2027/"
     }
   ],
   "nts_criticas_lucro_real": [
