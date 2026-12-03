@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-03T03:14:53-03:00",
+  "gerado_em": "2026-12-03T07:39:35-03:00",
   "versao": "2.0",
   "revisao_radar": "03 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-03T03:14:44-03:00"
+        "verificado_em": "2026-12-03T07:39:26-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-03T03:14:46-03:00"
+        "verificado_em": "2026-12-03T07:39:28-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-03T03:14:46-03:00"
+        "verificado_em": "2026-12-03T07:39:28-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-03T03:14:49-03:00"
+        "verificado_em": "2026-12-03T07:39:31-03:00"
       }
     ]
   },
@@ -96,31 +96,35 @@
       "titulo": "Governo publica alterações nos regulamentos do IBS e da CBS",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
-      "resumo": "Decreto nº 13.194 e Resolução CGIBS nº 23 atualizam regras sobre documentos fiscais, regimes específicos e operações de setores como serviços financeiros e mercado imobiliário Por Comunicação Fenacon O Ministério da Fazenda e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram, em 2 de dezembro de 2026, alterações nos regulamentos da Contribuição […]",
-      "novo": true
+      "resumo": "Decreto nº 13.194 e Resolução CGIBS nº 23 atualizam regras sobre documentos fiscais, regimes específicos e operações de setores como serviços financeiros e mercado imobiliário Por Comunicação Fenacon O Ministério da Fazenda e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram, em 2 de dezembro de 2026, alterações nos regulamentos da Contribuição […]"
     },
     {
       "data": "03/12/2026",
       "titulo": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/",
-      "resumo": "Iniciativa estabelece garantias para contribuintes que agirem de boa-fé diante de dúvidas sobre o IBS e a CBS. Profissionais da contabilidade ganham papel de destaque na orientação e na assistência à conformidade fiscal Por Comunicação Fenacon A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa […]",
-      "novo": true
+      "resumo": "Iniciativa estabelece garantias para contribuintes que agirem de boa-fé diante de dúvidas sobre o IBS e a CBS. Profissionais da contabilidade ganham papel de destaque na orientação e na assistência à conformidade fiscal Por Comunicação Fenacon A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa […]"
     },
     {
       "data": "03/12/2026",
       "titulo": "Reforma tributária: pleito defendido pela CNC é atendido",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-pleito-defendido-pela-cnc-e-atendido/",
-      "resumo": "Programa Nacional de Conformidade Tributária prevê o afastamento de penalidades em determinadas situações durante a transição para o novo sistema tributário, atendendo a uma demanda do setor produtivo A busca por maior segurança jurídica para as empresas durante a implementação da reforma tributária avançou com a publicação do Ato Conjunto RFB/CGIBS nº 9/2026, que regulamenta [",
-      "novo": true
+      "resumo": "Programa Nacional de Conformidade Tributária prevê o afastamento de penalidades em determinadas situações durante a transição para o novo sistema tributário, atendendo a uma demanda do setor produtivo A busca por maior segurança jurídica para as empresas durante a implementação da reforma tributária avançou com a publicação do Ato Conjunto RFB/CGIBS nº 9/2026, que regulamenta ["
     },
     {
       "data": "03/12/2026",
       "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027/",
-      "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas e veículos. A comissão será presidida […]",
+      "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas e veículos. A comissão será presidida […]"
+    },
+    {
+      "data": "02/12/2026",
+      "titulo": "Perícia Contábil no contencioso cível e societário é tema de painel de conferência nacional",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/pericia-contabil-no-contencioso-civel-e-societario-e-tema-de-painel-de-conferencia-nacional/",
+      "resumo": "O quarto painel da Conferência Nacional de Perícia Contábil levou o público do evento a refletir sobre a Perícia Contábil no contencioso cível e societário. A discussão aconteceu na tarde desta quarta-feira (2), em Brasília/DF, com transmissão ao vivo para os participantes on-line. A iniciativa é uma realização da Fundação Brasileira de Contabilidade (FBC), com correalização do",
       "novo": true
     },
     {
@@ -170,8 +174,7 @@
       "titulo": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco/",
-      "resumo": "Apesar de crescimento, 62% de fornecedores não destacam tributo A Contribuição sobre Bens e Serviços (CBS) ganhou espaço nas notas fiscais ao longo de 2026, mas a adesão dos fornecedores ao novo modelo tributário continua avançando em ritmo lento. Levantamento da empresa de tecnologia fiscal V360 mostra que a participação de notas fiscais eletrônicas com […]",
-      "novo": true
+      "resumo": "Apesar de crescimento, 62% de fornecedores não destacam tributo A Contribuição sobre Bens e Serviços (CBS) ganhou espaço nas notas fiscais ao longo de 2026, mas a adesão dos fornecedores ao novo modelo tributário continua avançando em ritmo lento. Levantamento da empresa de tecnologia fiscal V360 mostra que a participação de notas fiscais eletrônicas com […]"
     },
     {
       "data": "02/12/2026",
@@ -263,13 +266,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/",
       "resumo": "TCU prevê analisar nesta quarta (2) a metodologia da CBS e o redutor de compras públicas para 2028. A fixação do percentual cabe ao Senado. Leia mais em https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "IBS e CBS: empresas de boa-fé terão proteção contra multas em 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/",
-      "resumo": "Programa da Receita Federal e do CGIBS prevê dispensa de penalidades para contribuintes que cumprirem critérios de boa-fé na transição tributária. Leia mais em https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027/"
     }
   ],
   "nts_criticas_lucro_real": [
