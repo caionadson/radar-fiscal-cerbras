@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-03T14:56:36-03:00",
+  "gerado_em": "2026-12-03T16:54:05-03:00",
   "versao": "2.0",
   "revisao_radar": "03 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-03T14:56:30-03:00"
+        "verificado_em": "2026-12-03T16:53:56-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-03T14:56:31-03:00"
+        "verificado_em": "2026-12-03T16:53:58-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-03T14:56:31-03:00"
+        "verificado_em": "2026-12-03T16:53:58-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-03T14:56:33-03:00"
+        "verificado_em": "2026-12-03T16:54:01-03:00"
       }
     ]
   },
@@ -93,19 +93,33 @@
   "noticias": [
     {
       "data": "03/12/2026",
+      "titulo": "Enciclopédia da Perícia Contábil fortalece a produção científica e amplia perspectivas de atuação profissional",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/enciclopedia-da-pericia-contabil-fortalece-a-producao-cientifica-e-amplia-perspectivas-de-atuacao-profissional/",
+      "resumo": "O avanço da tecnologia, o rigor científico na produção de provas e a valorização do trabalho dos peritos contábeis foram destaques da palestra magna de Wilson Zappa Hoog, realizada nesta quinta-feira (3), durante a Conferência Nacional de Perícia Contábil. Com o tema “Perícia Contábil e Contabilidade Forense na Era da Governança, Tecnologia e Sustentabilidade”, o palestrante ap",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Enciclopédia inédita é lançada em evento de perícia",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/enciclopedia-inedita-e-lancada-em-evento-de-pericia/",
+      "resumo": "Os profissionais da contabilidade passam a contar com uma nova fonte de conhecimento de qualidade. Nesta quinta-feira (3), a Enciclopédia da Perícia Contábil foi lançada durante a Conferência Nacional de Perícia Contábil (CNPC). A atividade reuniu parte dos autores da obra e contou com a entrega oficial da coleção aos escritores. Composto de 17 volumes, o conjunto de livros foi",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
       "titulo": "Palestra magna aborda rigor técnico e responsabilidade na elaboração do laudo pericial contábil",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/palestra-magna-aborda-rigor-tecnico-e-responsabilidade-na-elaboracao-do-laudo-pericial-contabil/",
-      "resumo": "A qualidade do laudo pericial contábil e sua contribuição para as decisões judiciais foram o tema da palestra magna “Laudo pericial contábil: qualidade da prova e contribuição para a justiça”, realizada nesta quinta-feira (3), durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), em Brasília (DF). O professor, autor, perito contábil e advogado tributarista ",
-      "novo": true
+      "resumo": "A qualidade do laudo pericial contábil e sua contribuição para as decisões judiciais foram o tema da palestra magna “Laudo pericial contábil: qualidade da prova e contribuição para a justiça”, realizada nesta quinta-feira (3), durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), em Brasília (DF). O professor, autor, perito contábil e advogado tributarista "
     },
     {
       "data": "03/12/2026",
       "titulo": "Inovação tecnológica e valorização dos honorários periciais pautam debate na Conferência Nacional de Perícia Contábil",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/inovacao-tecnologica-e-valorizacao-dos-honorarios-periciais-pautam-debate-na-conferencia-nacional-de-pericia-contabil/",
-      "resumo": "Os impactos da inteligência artificial (IA) na atividade pericial, a segurança das informações, a qualidade dos trabalhos técnicos e os desafios relacionados à remuneração dos profissionais estiveram no centro das discussões do painel “Inovação, Tecnologia, Qualidade e Honorários Periciais”, realizado no segundo dia da Conferência Nacional de Perícia Contábil. Sob a moderação d",
-      "novo": true
+      "resumo": "Os impactos da inteligência artificial (IA) na atividade pericial, a segurança das informações, a qualidade dos trabalhos técnicos e os desafios relacionados à remuneração dos profissionais estiveram no centro das discussões do painel “Inovação, Tecnologia, Qualidade e Honorários Periciais”, realizado no segundo dia da Conferência Nacional de Perícia Contábil. Sob a moderação d"
     },
     {
       "data": "03/12/2026",
@@ -140,24 +154,21 @@
       "titulo": "Doações de Natal: recibo garante desconto no IRPF?",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81442/doacoes-de-natal-recibo-garante-desconto-no-irpf/",
-      "resumo": "Foto: Ivan / Unsplash · Licença Unsplash Saiba quando doações de Natal podem reduzir o IRPF , por que o recibo não basta e o que conferir antes de contribuir para fundos incentivados. Leia mais em https://www.contabeis.com.br/noticias/81442/doacoes-de-natal-recibo-garante-desconto-no-irpf/",
-      "novo": true
+      "resumo": "Foto: Ivan / Unsplash · Licença Unsplash Saiba quando doações de Natal podem reduzir o IRPF , por que o recibo não basta e o que conferir antes de contribuir para fundos incentivados. Leia mais em https://www.contabeis.com.br/noticias/81442/doacoes-de-natal-recibo-garante-desconto-no-irpf/"
     },
     {
       "data": "03/12/2026",
       "titulo": "Tesouro prorroga entrega de programas fiscais até 11/12",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81423/tesouro-prorroga-entrega-de-programas-fiscais-ate-11-12/",
-      "resumo": "Prazo até 11 de dezembro vale para versões definitivas de dois programas fiscais em 2026. Portaria também amplia prazo de conversão ligado ao espaço fiscal. Leia mais em https://www.contabeis.com.br/noticias/81423/tesouro-prorroga-entrega-de-programas-fiscais-ate-11-12/",
-      "novo": true
+      "resumo": "Prazo até 11 de dezembro vale para versões definitivas de dois programas fiscais em 2026. Portaria também amplia prazo de conversão ligado ao espaço fiscal. Leia mais em https://www.contabeis.com.br/noticias/81423/tesouro-prorroga-entrega-de-programas-fiscais-ate-11-12/"
     },
     {
       "data": "03/12/2026",
       "titulo": "CNPJ em 2027: quem deve se cadastrar e quais são as dispensas",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
-      "resumo": "Veja quais pessoas físicas estão sujeitas ao CNPJ em 2027, as condições para nanoempreendedores e outras dispensas previstas nas regras do IBS e da CBS . Leia mais em https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
-      "novo": true
+      "resumo": "Veja quais pessoas físicas estão sujeitas ao CNPJ em 2027, as condições para nanoempreendedores e outras dispensas previstas nas regras do IBS e da CBS . Leia mais em https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/"
     },
     {
       "data": "03/12/2026",
@@ -210,13 +221,6 @@
     },
     {
       "data": "02/12/2026",
-      "titulo": "Manipulação de provas por inteligência artificial acende alerta para peritos contábeis",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/manipulacao-de-provas-por-inteligencia-artificial-acende-alerta-para-peritos-contabeis/",
-      "resumo": "A inserção de comandos ocultos em documentos judiciais para manipular sistemas de inteligência artificial (IA) e os desafios éticos e jurídicos dessa prática marcaram a primeira palestra da 1ª Conferência Nacional de Perícia Contábil (CNPC), realizada na manhã desta quarta-feira (2), em Brasília (DF). Com o tema “A importância da perícia contábil na efetividade jurisdicional: P"
-    },
-    {
-      "data": "02/12/2026",
       "titulo": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco/",
@@ -263,13 +267,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/",
       "resumo": "CBS , créditos tributários, sistemas fiscais e regras do IPI estão entre as pendências da reforma tributária a menos de um mês da implementação. Leia mais em https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Reforma tributária: pendências levam especialistas a defender adiamento",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/",
-      "resumo": "Falta de regulamentação, instabilidade nos sistemas e dúvidas sobre créditos preocupam empresas a menos de um mês da nova etapa da reforma. Leia mais em https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/"
     }
   ],
   "nts_criticas_lucro_real": [
