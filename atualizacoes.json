@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T20:50:51-03:00",
+  "gerado_em": "2026-12-02T23:07:50-03:00",
   "versao": "2.0",
   "revisao_radar": "02 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-02T20:50:41-03:00"
+        "verificado_em": "2026-12-02T23:07:43-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-02T20:50:43-03:00"
+        "verificado_em": "2026-12-02T23:07:45-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-02T20:50:44-03:00"
+        "verificado_em": "2026-12-02T23:07:45-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-02T20:50:46-03:00"
+        "verificado_em": "2026-12-02T23:07:47-03:00"
       }
     ]
   },
@@ -110,8 +110,7 @@
       "titulo": "Peritos contábeis ganham destaque como agentes estratégicos no combate à corrupção na CNPC",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/peritos-contabeis-ganham-destaque-como-agentes-estrategicos-no-combate-a-corrupcao-na-cnpc/",
-      "resumo": "A perícia contábil como instrumento de combate à corrupção e de efetividade da justiça foi o tema do primeiro painel da Conferência Nacional de Perícia Contábil (CNPC). O evento acontece na modalidade híbrida e reúne mais de 400 participantes. As atividades presenciais ocorrem em Brasília/DF, nos dias 2 e 3 de dezembro. O membro cofundador e diretor do Movimento de Continuar Le",
-      "novo": true
+      "resumo": "A perícia contábil como instrumento de combate à corrupção e de efetividade da justiça foi o tema do primeiro painel da Conferência Nacional de Perícia Contábil (CNPC). O evento acontece na modalidade híbrida e reúne mais de 400 participantes. As atividades presenciais ocorrem em Brasília/DF, nos dias 2 e 3 de dezembro. O membro cofundador e diretor do Movimento de Continuar Le"
     },
     {
       "data": "02/12/2026",
