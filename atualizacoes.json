@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-03T07:39:35-03:00",
+  "gerado_em": "2026-12-03T11:00:27-03:00",
   "versao": "2.0",
   "revisao_radar": "03 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-03T07:39:26-03:00"
+        "verificado_em": "2026-12-03T11:00:21-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-03T07:39:28-03:00"
+        "verificado_em": "2026-12-03T11:00:22-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-03T07:39:28-03:00"
+        "verificado_em": "2026-12-03T11:00:23-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-03T07:39:31-03:00"
+        "verificado_em": "2026-12-03T11:00:24-03:00"
       }
     ]
   },
@@ -120,12 +120,35 @@
       "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas e veículos. A comissão será presidida […]"
     },
     {
+      "data": "03/12/2026",
+      "titulo": "V360 aponta avanço desigual da CBS nas notas fiscais",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81416/v360-aponta-avanco-desigual-da-cbs-nas-notas-fiscais/",
+      "resumo": "CBS ganha presença nas notas da base da V360, mas proporção de fornecedores com destaque cresce menos. Veja os dados e os limites do levantamento. Leia mais em https://www.contabeis.com.br/noticias/81416/v360-aponta-avanco-desigual-da-cbs-nas-notas-fiscais/",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "IBS e CBS: regras para substituir documento fiscal com erro",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/",
+      "resumo": "Regulamentos do IBS e da CBS definem efeitos da substituição de documentos com erro. Hipóteses de uso dependem de ato conjunto da Receita e do CGIBS. Leia mais em https://www.contabeis.com.br/noticias/81424/ibs-e-cbs-regras-para-substituir-documento-fiscal-com-erro/",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Fazenda e CGIBS atualizam regulamentos da CBS e do IBS",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/",
+      "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 atualizam procedimentos fiscais, créditos tributários e regras para setores econômicos. Leia mais em https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/",
+      "novo": true
+    },
+    {
       "data": "02/12/2026",
       "titulo": "Perícia Contábil no contencioso cível e societário é tema de painel de conferência nacional",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/pericia-contabil-no-contencioso-civel-e-societario-e-tema-de-painel-de-conferencia-nacional/",
-      "resumo": "O quarto painel da Conferência Nacional de Perícia Contábil levou o público do evento a refletir sobre a Perícia Contábil no contencioso cível e societário. A discussão aconteceu na tarde desta quarta-feira (2), em Brasília/DF, com transmissão ao vivo para os participantes on-line. A iniciativa é uma realização da Fundação Brasileira de Contabilidade (FBC), com correalização do",
-      "novo": true
+      "resumo": "O quarto painel da Conferência Nacional de Perícia Contábil levou o público do evento a refletir sobre a Perícia Contábil no contencioso cível e societário. A discussão aconteceu na tarde desta quarta-feira (2), em Brasília/DF, com transmissão ao vivo para os participantes on-line. A iniciativa é uma realização da Fundação Brasileira de Contabilidade (FBC), com correalização do"
     },
     {
       "data": "02/12/2026",
@@ -245,27 +268,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81388/13o-salario-e-obrigatorio-veja-regras-de-plr-e-ferias-coletivas/",
       "resumo": "Entenda o que a empresa deve pagar no fim do ano e quais benefícios dependem de negociação ou decisão do empregador. Leia mais em https://www.contabeis.com.br/noticias/81388/13o-salario-e-obrigatorio-veja-regras-de-plr-e-ferias-coletivas/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Reforma tributária: empresas cobram regras para documentos fiscais e cashback",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback/",
-      "resumo": "Foto: Jakub Żerdzicki / Unsplash · Licença Unsplash Setores apontam pendências em sistemas, documentos fiscais e devolução de tributos antes do início das novas obrigações em 2027. Leia mais em https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Governo eleva alíquotas da CBS sobre combustíveis a partir de março de 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81387/governo-eleva-aliquotas-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/",
-      "resumo": "Portaria MF nº 3.543/2026 eleva as alíquotas da CBS sobre combustíveis a partir de março de 2027 e altera regras para biodiesel e gás de cozinha. Leia mais em https://www.contabeis.com.br/noticias/81387/governo-eleva-aliquotas-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "TCU pauta metodologia de cálculo da CBS para 2028",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/",
-      "resumo": "TCU prevê analisar nesta quarta (2) a metodologia da CBS e o redutor de compras públicas para 2028. A fixação do percentual cabe ao Senado. Leia mais em https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/"
     }
   ],
   "nts_criticas_lucro_real": [
