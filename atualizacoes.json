@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T07:55:31-03:00",
+  "gerado_em": "2026-12-04T10:13:42-03:00",
   "versao": "2.0",
   "revisao_radar": "04 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-04T07:55:21-03:00"
+        "verificado_em": "2026-12-04T10:13:33-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-04T07:55:23-03:00"
+        "verificado_em": "2026-12-04T10:13:35-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-04T07:55:24-03:00"
+        "verificado_em": "2026-12-04T10:13:36-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-04T07:55:26-03:00"
+        "verificado_em": "2026-12-04T10:13:38-03:00"
       }
     ]
   },
@@ -134,68 +134,76 @@
       "resumo": "Prorrogação decorre de decisão judicial e amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime tributário aplicável em 2027. Mais de 5 mil opções já foram registradas A Receita Federal do Brasil (RFB) e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) informam que foi prorrogado para […]"
     },
     {
+      "data": "04/12/2026",
+      "titulo": "DeRE: 15 códigos exigem revisão do plano de contas",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81469/dere-15-codigos-exigem-revisao-do-plano-de-contas/",
+      "resumo": "DeRE reutilizou 15 códigos de tributação na versão 1.4.0. Contribuintes devem revisar o PGCC antes da entrega dos eventos mensais. Leia mais em https://www.contabeis.com.br/noticias/81469/dere-15-codigos-exigem-revisao-do-plano-de-contas/",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "DeRE receberá eventos mensais em produção beta nesta sexta (4)",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81468/dere-recebera-eventos-mensais-em-producao-beta-nesta-sexta-4/",
+      "resumo": "Receita e CGIBS anunciam recepção de eventos mensais da DeRE às 9h desta sexta (4). Informações de novembro devem ser enviadas até dia 15. Leia mais em https://www.contabeis.com.br/noticias/81468/dere-recebera-eventos-mensais-em-producao-beta-nesta-sexta-4/",
+      "novo": true
+    },
+    {
       "data": "03/12/2026",
       "titulo": "IPI em 2027: como as empresas devem proceder",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/opiniao/ipi-em-2027-como-as-empresas-devem-proceder/",
-      "resumo": "Por Francinele Lima Faltam poucas semanas para a virada do ano, e a pergunta que chega a toda área fiscal […] O post IPI em 2027: como as empresas devem proceder apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Por Francinele Lima Faltam poucas semanas para a virada do ano, e a pergunta que chega a toda área fiscal […] O post IPI em 2027: como as empresas devem proceder apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "03/12/2026",
       "titulo": "Reforma Tributária em Ajuste reúne setor industrial e pede prorrogação da reforma",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/iva/reforma-tributaria-em-ajuste-reune-setor-industrial-e-pede-prorrogacao-da-reforma/",
-      "resumo": "Por Ana Carolina Brasil Vasques Criado em 7 de outubro de 2026 pelo Instituto Unidos Brasil e pela Frente Parlamentar do […] O post Reforma Tributária em Ajuste reúne setor industrial e pede prorrogação da reforma apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Por Ana Carolina Brasil Vasques Criado em 7 de outubro de 2026 pelo Instituto Unidos Brasil e pela Frente Parlamentar do […] O post Reforma Tributária em Ajuste reúne setor industrial e pede prorrogação da reforma apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "03/12/2026",
       "titulo": "Comitê Gestor do IBS adota sistema integrado para gestão orçamentária e financeira",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/comite-gestor-do-ibs-adota-sistema-integrado-para-gestao-orcamentaria-e-financeira/",
-      "resumo": "Por Redação O Comitê Gestor do IBS (Imposto sobre Bens e Serviços) instituiu o Sigef (Sistema Integrado de Planejamento e […] O post Comitê Gestor do IBS adota sistema integrado para gestão orçamentária e financeira apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Por Redação O Comitê Gestor do IBS (Imposto sobre Bens e Serviços) instituiu o Sigef (Sistema Integrado de Planejamento e […] O post Comitê Gestor do IBS adota sistema integrado para gestão orçamentária e financeira apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "03/12/2026",
       "titulo": "DeRE: acesse nova documentação técnica do Comitê Gestor e da Receita Federal",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/documentos-fiscais/dere-acesse-nova-documentacao-tecnica-do-comite-gestor-e-da-receita-federal/",
-      "resumo": "Por Redação O Comitê Gestor do IBS (Imposto sobre Bens e Serviços) e a Receita Federal publicaram na 4ª feira […] O post DeRE: acesse nova documentação técnica do Comitê Gestor e da Receita Federal apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Por Redação O Comitê Gestor do IBS (Imposto sobre Bens e Serviços) e a Receita Federal publicaram na 4ª feira […] O post DeRE: acesse nova documentação técnica do Comitê Gestor e da Receita Federal apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "03/12/2026",
       "titulo": "Toffoli dá 5 dias para governo e Comitê se manifestarem sobre adiamento da reforma tributária",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/justica/toffoli-da-5-dias-para-governo-e-comite-se-manifestarem-sobre-adiamento-da-reforma-tributaria/",
-      "resumo": "Por Redação O ministro do STF (Supremo Tribunal Federal) Dias Toffoli deu um prazo de 5 dias corridos para que […] O post Toffoli dá 5 dias para governo e Comitê se manifestarem sobre adiamento da reforma tributária apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Por Redação O ministro do STF (Supremo Tribunal Federal) Dias Toffoli deu um prazo de 5 dias corridos para que […] O post Toffoli dá 5 dias para governo e Comitê se manifestarem sobre adiamento da reforma tributária apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "03/12/2026",
       "titulo": "Fisco atualiza nota técnica sobre vinculação de pagamento",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/documentos-fiscais/fisco-atualiza-nota-tecnica-sobre-vinculacao-de-pagamento/",
-      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou na 4ª feira (2.dez.2026) uma nota técnica (2026.006 – Vinculação com a […] O post Fisco atualiza nota técnica sobre vinculação de pagamento apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou na 4ª feira (2.dez.2026) uma nota técnica (2026.006 – Vinculação com a […] O post Fisco atualiza nota técnica sobre vinculação de pagamento apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "03/12/2026",
       "titulo": "Valor líquido: Fisco atualiza nota técnica para identificar preço sem tributos na NFe",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/documentos-fiscais/valor-liquido-fisco-atualiza-nota-tecnica-para-identificar-preco-sem-tributos-na-nfe/",
-      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou na 4ª feira (2.dez.2026) uma nota técnica (2026.008 – versão 1.02) para […] O post Valor líquido: Fisco atualiza nota técnica para identificar preço sem tributos na NFe apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou na 4ª feira (2.dez.2026) uma nota técnica (2026.008 – versão 1.02) para […] O post Valor líquido: Fisco atualiza nota técnica para identificar preço sem tributos na NFe apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "03/12/2026",
       "titulo": "Simulação de casos práticos das rotinas dos peritos é apresentada na CNPC",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/simulacao-de-casos-praticos-das-rotinas-dos-peritos-e-apresentada-na-cnpc/",
-      "resumo": "Os participantes da Conferência Nacional de Perícia Contábil (CNPC) tiveram acesso a casos práticos da área. Após a conclusão da agenda teórica do evento, o público pôde assistir à simulação de situações do dia a dia, como as audiências, e observar a aplicação do conhecimento transmitido durante o encontro. O Roleplay – Técnica, Persuasão e Ética na Reunião Técnica Pericial Con",
-      "novo": true
+      "resumo": "Os participantes da Conferência Nacional de Perícia Contábil (CNPC) tiveram acesso a casos práticos da área. Após a conclusão da agenda teórica do evento, o público pôde assistir à simulação de situações do dia a dia, como as audiências, e observar a aplicação do conhecimento transmitido durante o encontro. O Roleplay – Técnica, Persuasão e Ética na Reunião Técnica Pericial Con"
     },
     {
       "data": "03/12/2026",
@@ -234,24 +242,10 @@
     },
     {
       "data": "03/12/2026",
-      "titulo": "Doações de Natal: recibo garante desconto no IRPF?",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81442/doacoes-de-natal-recibo-garante-desconto-no-irpf/",
-      "resumo": "Foto: Ivan / Unsplash · Licença Unsplash Saiba quando doações de Natal podem reduzir o IRPF , por que o recibo não basta e o que conferir antes de contribuir para fundos incentivados. Leia mais em https://www.contabeis.com.br/noticias/81442/doacoes-de-natal-recibo-garante-desconto-no-irpf/"
-    },
-    {
-      "data": "03/12/2026",
       "titulo": "Tesouro prorroga entrega de programas fiscais até 11/12",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81423/tesouro-prorroga-entrega-de-programas-fiscais-ate-11-12/",
       "resumo": "Prazo até 11 de dezembro vale para versões definitivas de dois programas fiscais em 2026. Portaria também amplia prazo de conversão ligado ao espaço fiscal. Leia mais em https://www.contabeis.com.br/noticias/81423/tesouro-prorroga-entrega-de-programas-fiscais-ate-11-12/"
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "CNPJ em 2027: quem deve se cadastrar e quais são as dispensas",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
-      "resumo": "Veja quais pessoas físicas estão sujeitas ao CNPJ em 2027, as condições para nanoempreendedores e outras dispensas previstas nas regras do IBS e da CBS . Leia mais em https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/"
     },
     {
       "data": "03/12/2026",
