@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T06:02:04-03:00",
+  "gerado_em": "2026-12-04T07:55:31-03:00",
   "versao": "2.0",
   "revisao_radar": "04 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-04T06:01:56-03:00"
+        "verificado_em": "2026-12-04T07:55:21-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-04T06:01:58-03:00"
+        "verificado_em": "2026-12-04T07:55:23-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-04T06:01:59-03:00"
+        "verificado_em": "2026-12-04T07:55:24-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-04T06:02:01-03:00"
+        "verificado_em": "2026-12-04T07:55:26-03:00"
       }
     ]
   },
@@ -135,6 +135,70 @@
     },
     {
       "data": "03/12/2026",
+      "titulo": "IPI em 2027: como as empresas devem proceder",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/opiniao/ipi-em-2027-como-as-empresas-devem-proceder/",
+      "resumo": "Por Francinele Lima Faltam poucas semanas para a virada do ano, e a pergunta que chega a toda área fiscal […] O post IPI em 2027: como as empresas devem proceder apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Reforma Tributária em Ajuste reúne setor industrial e pede prorrogação da reforma",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/iva/reforma-tributaria-em-ajuste-reune-setor-industrial-e-pede-prorrogacao-da-reforma/",
+      "resumo": "Por Ana Carolina Brasil Vasques Criado em 7 de outubro de 2026 pelo Instituto Unidos Brasil e pela Frente Parlamentar do […] O post Reforma Tributária em Ajuste reúne setor industrial e pede prorrogação da reforma apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Comitê Gestor do IBS adota sistema integrado para gestão orçamentária e financeira",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/comite-gestor-do-ibs-adota-sistema-integrado-para-gestao-orcamentaria-e-financeira/",
+      "resumo": "Por Redação O Comitê Gestor do IBS (Imposto sobre Bens e Serviços) instituiu o Sigef (Sistema Integrado de Planejamento e […] O post Comitê Gestor do IBS adota sistema integrado para gestão orçamentária e financeira apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "DeRE: acesse nova documentação técnica do Comitê Gestor e da Receita Federal",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/dere-acesse-nova-documentacao-tecnica-do-comite-gestor-e-da-receita-federal/",
+      "resumo": "Por Redação O Comitê Gestor do IBS (Imposto sobre Bens e Serviços) e a Receita Federal publicaram na 4ª feira […] O post DeRE: acesse nova documentação técnica do Comitê Gestor e da Receita Federal apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Toffoli dá 5 dias para governo e Comitê se manifestarem sobre adiamento da reforma tributária",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/justica/toffoli-da-5-dias-para-governo-e-comite-se-manifestarem-sobre-adiamento-da-reforma-tributaria/",
+      "resumo": "Por Redação O ministro do STF (Supremo Tribunal Federal) Dias Toffoli deu um prazo de 5 dias corridos para que […] O post Toffoli dá 5 dias para governo e Comitê se manifestarem sobre adiamento da reforma tributária apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Fisco atualiza nota técnica sobre vinculação de pagamento",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/fisco-atualiza-nota-tecnica-sobre-vinculacao-de-pagamento/",
+      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou na 4ª feira (2.dez.2026) uma nota técnica (2026.006 – Vinculação com a […] O post Fisco atualiza nota técnica sobre vinculação de pagamento apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Valor líquido: Fisco atualiza nota técnica para identificar preço sem tributos na NFe",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/valor-liquido-fisco-atualiza-nota-tecnica-para-identificar-preco-sem-tributos-na-nfe/",
+      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou na 4ª feira (2.dez.2026) uma nota técnica (2026.008 – versão 1.02) para […] O post Valor líquido: Fisco atualiza nota técnica para identificar preço sem tributos na NFe apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Simulação de casos práticos das rotinas dos peritos é apresentada na CNPC",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/simulacao-de-casos-praticos-das-rotinas-dos-peritos-e-apresentada-na-cnpc/",
+      "resumo": "Os participantes da Conferência Nacional de Perícia Contábil (CNPC) tiveram acesso a casos práticos da área. Após a conclusão da agenda teórica do evento, o público pôde assistir à simulação de situações do dia a dia, como as audiências, e observar a aplicação do conhecimento transmitido durante o encontro. O Roleplay – Técnica, Persuasão e Ética na Reunião Técnica Pericial Con",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
       "titulo": "Enciclopédia da Perícia Contábil fortalece a produção científica e amplia perspectivas de atuação profissional",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/enciclopedia-da-pericia-contabil-fortalece-a-producao-cientifica-e-amplia-perspectivas-de-atuacao-profissional/",
@@ -209,62 +273,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/",
       "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 atualizam procedimentos fiscais, créditos tributários e regras para setores econômicos. Leia mais em https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/"
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/",
-      "resumo": "Iniciativa estabelece garantias para contribuintes que agirem de boa-fé diante de dúvidas sobre o IBS e a CBS. Profissionais da contabilidade ganham papel de destaque na orientação e na assistência à conformidade fiscal Por Comunicação Fenacon A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa […]"
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Reforma tributária: pleito defendido pela CNC é atendido",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-pleito-defendido-pela-cnc-e-atendido/",
-      "resumo": "Programa Nacional de Conformidade Tributária prevê o afastamento de penalidades em determinadas situações durante a transição para o novo sistema tributário, atendendo a uma demanda do setor produtivo A busca por maior segurança jurídica para as empresas durante a implementação da reforma tributária avançou com a publicação do Ato Conjunto RFB/CGIBS nº 9/2026, que regulamenta ["
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027/",
-      "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas e veículos. A comissão será presidida […]"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Perícia Contábil no contencioso cível e societário é tema de painel de conferência nacional",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/pericia-contabil-no-contencioso-civel-e-societario-e-tema-de-painel-de-conferencia-nacional/",
-      "resumo": "O quarto painel da Conferência Nacional de Perícia Contábil levou o público do evento a refletir sobre a Perícia Contábil no contencioso cível e societário. A discussão aconteceu na tarde desta quarta-feira (2), em Brasília/DF, com transmissão ao vivo para os participantes on-line. A iniciativa é uma realização da Fundação Brasileira de Contabilidade (FBC), com correalização do"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Painel destaca a essencialidade do método, das provas e da fundamentação científica na perícia contábil",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/painel-destaca-a-essencialidade-do-metodo-das-provas-e-da-fundamentacao-cientifica-na-pericia-contabil/",
-      "resumo": "A importância da perícia contábil como instrumento de produção de provas judiciais foi tema do painel Fundamentos, Prova e Epistemologia da Perícia Contábil, realizado nesta quarta-feira (2), durante a Conferência Nacional de Perícia Contábil (CNPC), em Brasília (DF). O debate reuniu a perita criminal e assistente técnica em processos Vanya Marcon, a perita judicial e extrajudi"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Linguagem clara e uso responsável da inteligência artificial são desafios para a perícia contábil",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/linguagem-clara-e-uso-responsavel-da-inteligencia-artificial-sao-desafios-para-a-pericia-contabil/",
-      "resumo": "A comunicação dos resultados periciais e o uso responsável da inteligência artificial no sistema de Justiça estiveram no centro dos debates do painel realizado durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), nesta terça-feira (2), em Brasília (DF). O encontro reuniu o defensor público do Distrito Federal e presidente da Associação das Defensoras e Def"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Peritos contábeis ganham destaque como agentes estratégicos no combate à corrupção na CNPC",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/peritos-contabeis-ganham-destaque-como-agentes-estrategicos-no-combate-a-corrupcao-na-cnpc/",
-      "resumo": "A perícia contábil como instrumento de combate à corrupção e de efetividade da justiça foi o tema do primeiro painel da Conferência Nacional de Perícia Contábil (CNPC). O evento acontece na modalidade híbrida e reúne mais de 400 participantes. As atividades presenciais ocorrem em Brasília/DF, nos dias 2 e 3 de dezembro. O membro cofundador e diretor do Movimento de Continuar Le"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Reforma tributária: o que clínicas devem revisar",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
-      "resumo": "Reforma tributária começa a mudar impostos e créditos em 2027. Veja como clínicas podem revisar custos, regime tributário, preços e fluxo de caixa. Leia mais em https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/"
     }
   ],
   "nts_criticas_lucro_real": [
