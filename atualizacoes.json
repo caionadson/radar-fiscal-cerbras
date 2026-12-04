@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-03T23:04:53-03:00",
+  "gerado_em": "2026-12-04T02:06:16-03:00",
   "versao": "2.0",
-  "revisao_radar": "03 dez/2026",
+  "revisao_radar": "04 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-03T23:04:46-03:00"
+        "verificado_em": "2026-12-04T02:06:09-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-03T23:04:48-03:00"
+        "verificado_em": "2026-12-04T02:06:10-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-03T23:04:48-03:00"
+        "verificado_em": "2026-12-04T02:06:11-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-03T23:04:50-03:00"
+        "verificado_em": "2026-12-04T02:06:13-03:00"
       }
     ]
   },
@@ -91,6 +91,30 @@
   ],
   "novas_normas": [],
   "noticias": [
+    {
+      "data": "04/12/2026",
+      "titulo": "Fenacon participa da abertura da Conferência Nacional de Perícia Contábil, em Brasília",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/fenacon-participa-da-abertura-da-conferencia-nacional-de-pericia-contabil-em-brasilia/",
+      "resumo": "Diretora Cleide Rodrigues Barreto Matheus representou a Federação no evento, que reúne profissionais e especialistas para debater a qualificação, os desafios e as perspectivas da perícia contábil A Fenacon participou, nesta quarta-feira (2), da abertura da Conferência Nacional de Perícia Contábil, realizada em Brasília (DF). A diretora da Federação, Cleide Rodrigues Barreto Mat",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "Reforma Tributária pelo Brasil realiza edição em Minas Gerais",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-realiza-edicao-em-minas-gerais/",
+      "resumo": "O projeto Reforma Tributária pelo Brasil, iniciativa da Fenacon em parceria com o Conselho Federal de Contabilidade (CFC), realizou mais uma edição nesta quinta-feira (3), em Minas Gerais. O encontro reuniu empresários e profissionais da contabilidade para discutir os impactos da nova legislação e os desafios da transição para o novo sistema tributário. A programação […]",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "Receita Federal e CGIBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs/",
+      "resumo": "Prorrogação decorre de decisão judicial e amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime tributário aplicável em 2027. Mais de 5 mil opções já foram registradas A Receita Federal do Brasil (RFB) e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) informam que foi prorrogado para […]",
+      "novo": true
+    },
     {
       "data": "03/12/2026",
       "titulo": "Enciclopédia da Perícia Contábil fortalece a produção científica e amplia perspectivas de atuação profissional",
@@ -142,13 +166,6 @@
     },
     {
       "data": "03/12/2026",
-      "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027/",
-      "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas e veículos. A comissão será presidida […]"
-    },
-    {
-      "data": "03/12/2026",
       "titulo": "Doações de Natal: recibo garante desconto no IRPF?",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81442/doacoes-de-natal-recibo-garante-desconto-no-irpf/",
@@ -190,6 +207,13 @@
       "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Decreto nº 13.194/2026 e Resolução CGIBS nº 23/2026 atualizam procedimentos fiscais, créditos tributários e regras para setores econômicos. Leia mais em https://www.contabeis.com.br/noticias/81419/fazenda-e-cgibs-atualizam-regulamentos-da-cbs-e-do-ibs/"
     },
     {
+      "data": "03/12/2026",
+      "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027/",
+      "resumo": "O Congresso Nacional instalou nesta quarta-feira (2) a comissão mista que vai analisar a medida provisória (MP) com as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas e veículos. A comissão será presidida […]"
+    },
+    {
       "data": "02/12/2026",
       "titulo": "Perícia Contábil no contencioso cível e societário é tema de painel de conferência nacional",
       "fonte": "CFC",
@@ -219,20 +243,6 @@
     },
     {
       "data": "02/12/2026",
-      "titulo": "CBS aparece em mais notas, mas adesão de empresas avança pouco",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco/",
-      "resumo": "Apesar de crescimento, 62% de fornecedores não destacam tributo A Contribuição sobre Bens e Serviços (CBS) ganhou espaço nas notas fiscais ao longo de 2026, mas a adesão dos fornecedores ao novo modelo tributário continua avançando em ritmo lento. Levantamento da empresa de tecnologia fiscal V360 mostra que a participação de notas fiscais eletrônicas com […]"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Área tributária ganha importância estratégica para 83% dos executivos brasileiros, aponta PwC",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/area-tributaria-ganha-importancia-estrategica-para-83-dos-executivos-brasileiros-aponta-pwc/",
-      "resumo": "Estudo da consultoria mostra como a Reforma Tributária, a inteligência artificial, as pressões fiscais e a transição climática estão levando empresas a integrar o planejamento tributário às decisões de negócio A tributação deixou de ser vista apenas como uma obrigação regulatória e passou a ocupar um papel estratégico nas decisões das empresas. É o que […]"
-    },
-    {
-      "data": "02/12/2026",
       "titulo": "Reforma tributária: o que clínicas devem revisar",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
@@ -258,13 +268,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81395/aneel-prorroga-prazo-para-atualizar-cadastro-da-tarifa-social/",
       "resumo": "Famílias beneficiárias da Tarifa Social de Energia têm até 30 de abril de 2027 para regularizar titularidade e endereço da conta de luz. Leia mais em https://www.contabeis.com.br/noticias/81395/aneel-prorroga-prazo-para-atualizar-cadastro-da-tarifa-social/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Reforma tributária: veja o que ainda falta definir para 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/",
-      "resumo": "CBS , créditos tributários, sistemas fiscais e regras do IPI estão entre as pendências da reforma tributária a menos de um mês da implementação. Leia mais em https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/"
     }
   ],
   "nts_criticas_lucro_real": [
