@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T12:01:30-03:00",
+  "gerado_em": "2026-12-04T13:56:36-03:00",
   "versao": "2.0",
   "revisao_radar": "04 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-04T12:01:22-03:00"
+        "verificado_em": "2026-12-04T13:56:27-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-04T12:01:23-03:00"
+        "verificado_em": "2026-12-04T13:56:29-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-04T12:01:24-03:00"
+        "verificado_em": "2026-12-04T13:56:29-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-04T12:01:26-03:00"
+        "verificado_em": "2026-12-04T13:56:32-03:00"
       }
     ]
   },
@@ -93,35 +93,10 @@
   "noticias": [
     {
       "data": "04/12/2026",
-      "titulo": "ADI 8.053: tese rejeitada, pedido atrasado e 23 falácias",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/adi-8053-noventena-cbs/",
-      "resumo": "Quase três anos depois da Emenda 132 e a cinco semanas da CBS, a ação pede ao Supremo a noventena que o constituinte já recusou. O pedido fere a separação dos Poderes e deixa fora da petição quem paga o adiamento: o povo brasileiro. O post ADI 8.053: tese rejeitada, pedido atrasado e 23 falácias apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "04/12/2026",
-      "titulo": "CBS e o rouba-monte fiscal",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/cbs-rouba-monte-fiscal-aliquota/",
-      "resumo": "Vitor Puppi, secretário de Finanças de Curitiba, argumenta que a calibragem da CBS pela média de 2012 a 2021 abre espaço para a União ampliar a arrecadação e ocupar a margem do Teto de Referência Total. O post CBS e o rouba-monte fiscal apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "04/12/2026",
-      "titulo": "Reforma tributária: Fisco atualiza nota técnica da NFSe e muda formação da chave única para evitar duplicidades",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/reforma-tributaria-fisco-atualiza-nota-tecnica-da-nfse-e-muda-formacao-da-chave-unica-para-evitar-duplicidades/",
-      "resumo": "Por Enzo Bernardes, de Brasília A Secretaria-Executiva do Comitê Gestor da NFSe (Nota Fiscal de Serviços Eletrônica) publicou na 4ª […] O post Reforma tributária: Fisco atualiza nota técnica da NFSe e muda formação da chave única para evitar duplicidades apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "04/12/2026",
       "titulo": "EQT 2/2026: resultado preliminar da prova discursiva já está disponível",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/eqt-2-2026-resultado-preliminar-da-prova-discursiva-ja-esta-disponivel/",
-      "resumo": "A consulta ao resultado definitivo da prova discursiva da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 já está disponível no site da Fundação Getulio Vargas (FGV), banca organizadora do certame. Os candidatos podem conferir o desempenho individual aqui. Quem desejar contestar o resultado poderá apresentar recurso até as 23h59 do dia 7 de dezembro de 2026, horário Co",
-      "novo": true
+      "resumo": "A consulta ao resultado definitivo da prova discursiva da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 já está disponível no site da Fundação Getulio Vargas (FGV), banca organizadora do certame. Os candidatos podem conferir o desempenho individual aqui. Quem desejar contestar o resultado poderá apresentar recurso até as 23h59 do dia 7 de dezembro de 2026, horário Co"
     },
     {
       "data": "04/12/2026",
@@ -170,8 +145,7 @@
       "titulo": "Cooperativas têm novo prazo para optar pelo regime de IBS e CBS",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81472/cooperativas-tem-novo-prazo-para-optar-pelo-regime-de-ibs-e-cbs/",
-      "resumo": "Prazo para cooperativas formalizarem opção pelo regime específico de IBS e CBS foi prorrogado para 15 de dezembro de 2026. Leia mais em https://www.contabeis.com.br/noticias/81472/cooperativas-tem-novo-prazo-para-optar-pelo-regime-de-ibs-e-cbs/",
-      "novo": true
+      "resumo": "Prazo para cooperativas formalizarem opção pelo regime específico de IBS e CBS foi prorrogado para 15 de dezembro de 2026. Leia mais em https://www.contabeis.com.br/noticias/81472/cooperativas-tem-novo-prazo-para-optar-pelo-regime-de-ibs-e-cbs/"
     },
     {
       "data": "04/12/2026",
@@ -186,6 +160,27 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81468/dere-recebera-eventos-mensais-em-producao-beta-nesta-sexta-4/",
       "resumo": "Receita e CGIBS anunciam recepção de eventos mensais da DeRE às 9h desta sexta (4). Informações de novembro devem ser enviadas até dia 15. Leia mais em https://www.contabeis.com.br/noticias/81468/dere-recebera-eventos-mensais-em-producao-beta-nesta-sexta-4/"
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "ADI 8.053: tese rejeitada, pedido atrasado e 23 falácias",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/opiniao/adi-8053-noventena-cbs/",
+      "resumo": "Quase três anos depois da Emenda 132 e a cinco semanas da CBS, a ação pede ao Supremo a noventena que o constituinte já recusou. O pedido fere a separação dos Poderes e deixa fora da petição quem paga o adiamento: o povo brasileiro. O post ADI 8.053: tese rejeitada, pedido atrasado e 23 falácias apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "CBS e o rouba-monte fiscal",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/opiniao/cbs-rouba-monte-fiscal-aliquota/",
+      "resumo": "Vitor Puppi, secretário de Finanças de Curitiba, argumenta que a calibragem da CBS pela média de 2012 a 2021 abre espaço para a União ampliar a arrecadação e ocupar a margem do Teto de Referência Total. O post CBS e o rouba-monte fiscal apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "Reforma tributária: Fisco atualiza nota técnica da NFSe e muda formação da chave única para evitar duplicidades",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/reforma-tributaria-fisco-atualiza-nota-tecnica-da-nfse-e-muda-formacao-da-chave-unica-para-evitar-duplicidades/",
+      "resumo": "Por Enzo Bernardes, de Brasília A Secretaria-Executiva do Comitê Gestor da NFSe (Nota Fiscal de Serviços Eletrônica) publicou na 4ª […] O post Reforma tributária: Fisco atualiza nota técnica da NFSe e muda formação da chave única para evitar duplicidades apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "03/12/2026",
@@ -231,6 +226,14 @@
     },
     {
       "data": "03/12/2026",
+      "titulo": "Valor líquido: Fisco atualiza nota técnica para identificar preço sem tributos na NFe",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/valor-liquido-fisco-atualiza-nota-tecnica-para-identificar-preco-sem-tributos-na-nfe/",
+      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou na 4ª feira (2.dez.2026) uma nota técnica (2026.008 – versão 1.02) para […] O post Valor líquido: Fisco atualiza nota técnica para identificar preço sem tributos na NFe apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "03/12/2026",
       "titulo": "Simulação de casos práticos das rotinas dos peritos é apresentada na CNPC",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/simulacao-de-casos-praticos-das-rotinas-dos-peritos-e-apresentada-na-cnpc/",
@@ -263,13 +266,6 @@
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/inovacao-tecnologica-e-valorizacao-dos-honorarios-periciais-pautam-debate-na-conferencia-nacional-de-pericia-contabil/",
       "resumo": "Os impactos da inteligência artificial (IA) na atividade pericial, a segurança das informações, a qualidade dos trabalhos técnicos e os desafios relacionados à remuneração dos profissionais estiveram no centro das discussões do painel “Inovação, Tecnologia, Qualidade e Honorários Periciais”, realizado no segundo dia da Conferência Nacional de Perícia Contábil. Sob a moderação d"
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Governo publica alterações nos regulamentos do IBS e da CBS",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
-      "resumo": "Decreto nº 13.194 e Resolução CGIBS nº 23 atualizam regras sobre documentos fiscais, regimes específicos e operações de setores como serviços financeiros e mercado imobiliário Por Comunicação Fenacon O Ministério da Fazenda e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram, em 2 de dezembro de 2026, alterações nos regulamentos da Contribuição […]"
     }
   ],
   "nts_criticas_lucro_real": [
