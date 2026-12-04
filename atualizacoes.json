@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T02:06:16-03:00",
+  "gerado_em": "2026-12-04T04:10:44-03:00",
   "versao": "2.0",
   "revisao_radar": "04 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-04T02:06:09-03:00"
+        "verificado_em": "2026-12-04T04:10:34-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-04T02:06:10-03:00"
+        "verificado_em": "2026-12-04T04:10:37-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-04T02:06:11-03:00"
+        "verificado_em": "2026-12-04T04:10:37-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-04T02:06:13-03:00"
+        "verificado_em": "2026-12-04T04:10:39-03:00"
       }
     ]
   },
@@ -93,27 +93,48 @@
   "noticias": [
     {
       "data": "04/12/2026",
+      "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/programa-de-conformidade-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs/",
+      "resumo": "Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal O presidente do CGIBS, Flávio César, participou de entrevista na GloboNews ao lado de Robinson Sakiyama Barreirinhas, secretário especial da Receita Federal do Brasil. A conversa abordou o Programa Nacional de Conformidade Tributária (PNCT), regulamentado para 2027. Na ",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "DeRE: ambiente de produção beta começa a receber eventos mensais nesta sexta-feira (4)",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/dere-ambiente-de-producao-beta-comeca-a-receber-eventos-mensais-nesta-sexta-feira-4/",
+      "resumo": "A partir das 9h, os contribuintes poderão transmitir os eventos relativos a novembro de 2026, com entrega até 15 de dezembro O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) informam que, a partir das 9h (horário de Brasília) desta sexta-feira (04/12), o ambiente […]",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte/",
+      "resumo": "Estados e municípios poderão conceder créditos do imposto a patrocinadores de projetos culturais e esportivos A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou na quarta-feira (2) a admissibilidade da Proposta de Emenda à Constituição (PEC) 13/26, que autoriza estados e municípios a apoiar projetos culturais e esportivos por […]",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
       "titulo": "Fenacon participa da abertura da Conferência Nacional de Perícia Contábil, em Brasília",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/fenacon-participa-da-abertura-da-conferencia-nacional-de-pericia-contabil-em-brasilia/",
-      "resumo": "Diretora Cleide Rodrigues Barreto Matheus representou a Federação no evento, que reúne profissionais e especialistas para debater a qualificação, os desafios e as perspectivas da perícia contábil A Fenacon participou, nesta quarta-feira (2), da abertura da Conferência Nacional de Perícia Contábil, realizada em Brasília (DF). A diretora da Federação, Cleide Rodrigues Barreto Mat",
-      "novo": true
+      "resumo": "Diretora Cleide Rodrigues Barreto Matheus representou a Federação no evento, que reúne profissionais e especialistas para debater a qualificação, os desafios e as perspectivas da perícia contábil A Fenacon participou, nesta quarta-feira (2), da abertura da Conferência Nacional de Perícia Contábil, realizada em Brasília (DF). A diretora da Federação, Cleide Rodrigues Barreto Mat"
     },
     {
       "data": "04/12/2026",
       "titulo": "Reforma Tributária pelo Brasil realiza edição em Minas Gerais",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-realiza-edicao-em-minas-gerais/",
-      "resumo": "O projeto Reforma Tributária pelo Brasil, iniciativa da Fenacon em parceria com o Conselho Federal de Contabilidade (CFC), realizou mais uma edição nesta quinta-feira (3), em Minas Gerais. O encontro reuniu empresários e profissionais da contabilidade para discutir os impactos da nova legislação e os desafios da transição para o novo sistema tributário. A programação […]",
-      "novo": true
+      "resumo": "O projeto Reforma Tributária pelo Brasil, iniciativa da Fenacon em parceria com o Conselho Federal de Contabilidade (CFC), realizou mais uma edição nesta quinta-feira (3), em Minas Gerais. O encontro reuniu empresários e profissionais da contabilidade para discutir os impactos da nova legislação e os desafios da transição para o novo sistema tributário. A programação […]"
     },
     {
       "data": "04/12/2026",
       "titulo": "Receita Federal e CGIBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-e-cgibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs/",
-      "resumo": "Prorrogação decorre de decisão judicial e amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime tributário aplicável em 2027. Mais de 5 mil opções já foram registradas A Receita Federal do Brasil (RFB) e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) informam que foi prorrogado para […]",
-      "novo": true
+      "resumo": "Prorrogação decorre de decisão judicial e amplia o prazo para que as cooperativas realizem os procedimentos necessários à opção pelo regime tributário aplicável em 2027. Mais de 5 mil opções já foram registradas A Receita Federal do Brasil (RFB) e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) informam que foi prorrogado para […]"
     },
     {
       "data": "03/12/2026",
@@ -149,20 +170,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/",
       "resumo": "Decreto nº 13.194 e Resolução CGIBS nº 23 atualizam regras sobre documentos fiscais, regimes específicos e operações de setores como serviços financeiros e mercado imobiliário Por Comunicação Fenacon O Ministério da Fazenda e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram, em 2 de dezembro de 2026, alterações nos regulamentos da Contribuição […]"
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/",
-      "resumo": "Iniciativa estabelece garantias para contribuintes que agirem de boa-fé diante de dúvidas sobre o IBS e a CBS. Profissionais da contabilidade ganham papel de destaque na orientação e na assistência à conformidade fiscal Por Comunicação Fenacon A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa […]"
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Reforma tributária: pleito defendido pela CNC é atendido",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-pleito-defendido-pela-cnc-e-atendido/",
-      "resumo": "Programa Nacional de Conformidade Tributária prevê o afastamento de penalidades em determinadas situações durante a transição para o novo sistema tributário, atendendo a uma demanda do setor produtivo A busca por maior segurança jurídica para as empresas durante a implementação da reforma tributária avançou com a publicação do Ato Conjunto RFB/CGIBS nº 9/2026, que regulamenta ["
     },
     {
       "data": "03/12/2026",
@@ -208,6 +215,20 @@
     },
     {
       "data": "03/12/2026",
+      "titulo": "Reforma Tributária: Receita Federal e CGIBS regulamentam Programa Nacional de Conformidade Tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/reforma-tributaria-receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria/",
+      "resumo": "Iniciativa estabelece garantias para contribuintes que agirem de boa-fé diante de dúvidas sobre o IBS e a CBS. Profissionais da contabilidade ganham papel de destaque na orientação e na assistência à conformidade fiscal Por Comunicação Fenacon A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) regulamentaram o Programa […]"
+    },
+    {
+      "data": "03/12/2026",
+      "titulo": "Reforma tributária: pleito defendido pela CNC é atendido",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-pleito-defendido-pela-cnc-e-atendido/",
+      "resumo": "Programa Nacional de Conformidade Tributária prevê o afastamento de penalidades em determinadas situações durante a transição para o novo sistema tributário, atendendo a uma demanda do setor produtivo A busca por maior segurança jurídica para as empresas durante a implementação da reforma tributária avançou com a publicação do Ato Conjunto RFB/CGIBS nº 9/2026, que regulamenta ["
+    },
+    {
+      "data": "03/12/2026",
       "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027/",
@@ -247,27 +268,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/",
       "resumo": "Reforma tributária começa a mudar impostos e créditos em 2027. Veja como clínicas podem revisar custos, regime tributário, preços e fluxo de caixa. Leia mais em https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Gorjetas no Simples: STJ vai fixar entendimento sobre tributação",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81405/gorjetas-no-simples-stj-vai-fixar-entendimento-sobre-tributacao/",
-      "resumo": "Tema repetitivo discutirá se valores repassados aos funcionários integram a receita bruta; Receita já reconhece a exclusão administrativamente. Leia mais em https://www.contabeis.com.br/noticias/81405/gorjetas-no-simples-stj-vai-fixar-entendimento-sobre-tributacao/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Receita abre consulta sobre produtos com IPI em 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/",
-      "resumo": "Consulta pública da Receita Federal recebe sugestões até 9 de dezembro sobre produtos da Zona Franca de Manaus que poderão manter o IPI. Leia mais em https://www.contabeis.com.br/noticias/81402/receita-abre-consulta-sobre-produtos-com-ipi-em-2027/"
-    },
-    {
-      "data": "02/12/2026",
-      "titulo": "Aneel prorroga prazo para atualizar cadastro da Tarifa Social",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81395/aneel-prorroga-prazo-para-atualizar-cadastro-da-tarifa-social/",
-      "resumo": "Famílias beneficiárias da Tarifa Social de Energia têm até 30 de abril de 2027 para regularizar titularidade e endereço da conta de luz. Leia mais em https://www.contabeis.com.br/noticias/81395/aneel-prorroga-prazo-para-atualizar-cadastro-da-tarifa-social/"
     }
   ],
   "nts_criticas_lucro_real": [
