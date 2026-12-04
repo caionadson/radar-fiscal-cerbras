@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T04:10:44-03:00",
+  "gerado_em": "2026-12-04T06:02:04-03:00",
   "versao": "2.0",
   "revisao_radar": "04 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-04T04:10:34-03:00"
+        "verificado_em": "2026-12-04T06:01:56-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-04T04:10:37-03:00"
+        "verificado_em": "2026-12-04T06:01:58-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-04T04:10:37-03:00"
+        "verificado_em": "2026-12-04T06:01:59-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-04T04:10:39-03:00"
+        "verificado_em": "2026-12-04T06:02:01-03:00"
       }
     ]
   },
@@ -96,24 +96,21 @@
       "titulo": "Programa de Conformidade tem como principal meta trazer segurança aos contribuintes, diz Presidente do CGIBS",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/programa-de-conformidade-tem-como-principal-meta-trazer-seguranca-aos-contribuintes-diz-presidente-do-cgibs/",
-      "resumo": "Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal O presidente do CGIBS, Flávio César, participou de entrevista na GloboNews ao lado de Robinson Sakiyama Barreirinhas, secretário especial da Receita Federal do Brasil. A conversa abordou o Programa Nacional de Conformidade Tributária (PNCT), regulamentado para 2027. Na ",
-      "novo": true
+      "resumo": "Em entrevista à Globonews, Flávio César enumera premissas do PNCT e reforça alinhamento com a Receita Federal O presidente do CGIBS, Flávio César, participou de entrevista na GloboNews ao lado de Robinson Sakiyama Barreirinhas, secretário especial da Receita Federal do Brasil. A conversa abordou o Programa Nacional de Conformidade Tributária (PNCT), regulamentado para 2027. Na "
     },
     {
       "data": "04/12/2026",
       "titulo": "DeRE: ambiente de produção beta começa a receber eventos mensais nesta sexta-feira (4)",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/dere-ambiente-de-producao-beta-comeca-a-receber-eventos-mensais-nesta-sexta-feira-4/",
-      "resumo": "A partir das 9h, os contribuintes poderão transmitir os eventos relativos a novembro de 2026, com entrega até 15 de dezembro O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) informam que, a partir das 9h (horário de Brasília) desta sexta-feira (04/12), o ambiente […]",
-      "novo": true
+      "resumo": "A partir das 9h, os contribuintes poderão transmitir os eventos relativos a novembro de 2026, com entrega até 15 de dezembro O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) informam que, a partir das 9h (horário de Brasília) desta sexta-feira (04/12), o ambiente […]"
     },
     {
       "data": "04/12/2026",
       "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte/",
-      "resumo": "Estados e municípios poderão conceder créditos do imposto a patrocinadores de projetos culturais e esportivos A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou na quarta-feira (2) a admissibilidade da Proposta de Emenda à Constituição (PEC) 13/26, que autoriza estados e municípios a apoiar projetos culturais e esportivos por […]",
-      "novo": true
+      "resumo": "Estados e municípios poderão conceder créditos do imposto a patrocinadores de projetos culturais e esportivos A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou na quarta-feira (2) a admissibilidade da Proposta de Emenda à Constituição (PEC) 13/26, que autoriza estados e municípios a apoiar projetos culturais e esportivos por […]"
     },
     {
       "data": "04/12/2026",
