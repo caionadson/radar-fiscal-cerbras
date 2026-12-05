@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T13:56:36-03:00",
+  "gerado_em": "2026-12-04T21:45:27-03:00",
   "versao": "2.0",
   "revisao_radar": "04 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-04T13:56:27-03:00"
+        "verificado_em": "2026-12-04T21:45:20-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-04T13:56:29-03:00"
+        "verificado_em": "2026-12-04T21:45:22-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-04T13:56:29-03:00"
+        "verificado_em": "2026-12-04T21:45:22-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-04T13:56:32-03:00"
+        "verificado_em": "2026-12-04T21:45:24-03:00"
       }
     ]
   },
@@ -142,6 +142,86 @@
     },
     {
       "data": "04/12/2026",
+      "titulo": "Cashback da reforma: aposentado sozinho pode ficar de fora",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/",
+      "resumo": "Aposentado que mora sozinho e recebe um salário mínimo pode não ter direito ao cashback da reforma tributária por superar o limite de renda por pessoa. Leia mais em https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "CNPJ técnico: veja regras para profissionais autônomos",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81493/cnpj-tecnico-veja-regras-para-profissionais-autonomos/",
+      "resumo": "CNPJ técnico será exigido de profissionais autônomos contribuintes do IBS e da CBS a partir de 2027. Veja quem deve emitir nota fiscal e como se preparar. Leia mais em https://www.contabeis.com.br/noticias/81493/cnpj-tecnico-veja-regras-para-profissionais-autonomos/",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "Reforma tributária: 5 cuidados para empresas em 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81486/reforma-tributaria-5-cuidados-para-empresas-em-2027/",
+      "resumo": "Veja cinco medidas para preparar a empresa para a reforma tributária em 2027, revisar contratos e preços, organizar créditos e ajustar o fluxo de caixa. Leia mais em https://www.contabeis.com.br/noticias/81486/reforma-tributaria-5-cuidados-para-empresas-em-2027/",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "Reforma Tributária muda operações de tecnologia em 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81466/reforma-tributaria-muda-operacoes-de-tecnologia-em-2027/",
+      "resumo": "Reforma Tributária pode alterar custos, contratos e operações de importação e exportação de tecnologia com o avanço do IVA Dual a partir de 2027. Leia mais em https://www.contabeis.com.br/noticias/81466/reforma-tributaria-muda-operacoes-de-tecnologia-em-2027/",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "GO: Produtor rural pessoa física já pode solicitar inscrição no CNPJ",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81501/go-produtor-rural-pessoa-fisica-ja-pode-solicitar-inscricao-no-cnpj/",
+      "resumo": "Cadastro será obrigatório em 2027 para produtores enquadrados como contribuintes do IBS e da CBS , conforme critérios de faturamento e opção tributária. Leia mais em https://www.contabeis.com.br/noticias/81501/go-produtor-rural-pessoa-fisica-ja-pode-solicitar-inscricao-no-cnpj/",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "Como preparar registros de forex e derivativos no exterior para o IR",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81435/como-preparar-registros-de-forex-e-derivativos-no-exterior-para-o-ir/",
+      "resumo": "aiba quais documentos reunir e como conciliar operações de forex no exterior antes de preparar a declaração anual de Imposto de Renda . Leia mais em https://www.contabeis.com.br/noticias/81435/como-preparar-registros-de-forex-e-derivativos-no-exterior-para-o-ir/",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "PGFN vai retirar 145 mil cobranças fiscais da Justiça Estadual",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81499/pgfn-vai-retirar-145-mil-cobrancas-fiscais-da-justica-estadual/",
+      "resumo": "Dívidas somam R$ 135 bilhões, mas continuarão sendo cobradas por meios extrajudiciais, como protesto e negativação. Leia mais em https://www.contabeis.com.br/noticias/81499/pgfn-vai-retirar-145-mil-cobrancas-fiscais-da-justica-estadual/",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "PEC do IPI: governo corre contra o prazo para evitar perda bilionária em 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81477/pec-do-ipi-governo-corre-contra-o-prazo-para-evitar-perda-bilionaria-em-2027/",
+      "resumo": "PEC do IPI propõe prorrogar temporariamente a cobrança do imposto para evitar perda de arrecadação na transição tributária de 2027. Leia mais em https://www.contabeis.com.br/noticias/81477/pec-do-ipi-governo-corre-contra-o-prazo-para-evitar-perda-bilionaria-em-2027/",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "CNJ estuda alternativas para cobrança de dívidas tributárias antes da judicialização",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81481/cnj-estuda-alternativas-para-cobranca-de-dividas-tributarias-antes-da-judicializacao/",
+      "resumo": "CNJ institui grupo de trabalho para estudar alternativas à execução fiscal e reduzir a litigiosidade tributária na cobrança de créditos públicos. Leia mais em https://www.contabeis.com.br/noticias/81481/cnj-estuda-alternativas-para-cobranca-de-dividas-tributarias-antes-da-judicializacao/",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
+      "titulo": "Reforma Tributária: quem pode entrar no Programa de Conformidade Tributária",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81473/reforma-tributaria-quem-pode-entrar-no-programa-de-conformidade-tributaria/",
+      "resumo": "Foto: Sasun Bughdaryan / Unsplash · Licença Unsplash Entenda como o Programa Nacional de Conformidade Tributária prevê garantias para contribuintes de boa-fé durante a transição para IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81473/reforma-tributaria-quem-pode-entrar-no-programa-de-conformidade-tributaria/",
+      "novo": true
+    },
+    {
+      "data": "04/12/2026",
       "titulo": "Cooperativas têm novo prazo para optar pelo regime de IBS e CBS",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81472/cooperativas-tem-novo-prazo-para-optar-pelo-regime-de-ibs-e-cbs/",
@@ -195,77 +275,6 @@
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/iva/reforma-tributaria-em-ajuste-reune-setor-industrial-e-pede-prorrogacao-da-reforma/",
       "resumo": "Por Ana Carolina Brasil Vasques Criado em 7 de outubro de 2026 pelo Instituto Unidos Brasil e pela Frente Parlamentar do […] O post Reforma Tributária em Ajuste reúne setor industrial e pede prorrogação da reforma apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Comitê Gestor do IBS adota sistema integrado para gestão orçamentária e financeira",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/comite-gestor-do-ibs-adota-sistema-integrado-para-gestao-orcamentaria-e-financeira/",
-      "resumo": "Por Redação O Comitê Gestor do IBS (Imposto sobre Bens e Serviços) instituiu o Sigef (Sistema Integrado de Planejamento e […] O post Comitê Gestor do IBS adota sistema integrado para gestão orçamentária e financeira apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "DeRE: acesse nova documentação técnica do Comitê Gestor e da Receita Federal",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/dere-acesse-nova-documentacao-tecnica-do-comite-gestor-e-da-receita-federal/",
-      "resumo": "Por Redação O Comitê Gestor do IBS (Imposto sobre Bens e Serviços) e a Receita Federal publicaram na 4ª feira […] O post DeRE: acesse nova documentação técnica do Comitê Gestor e da Receita Federal apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Toffoli dá 5 dias para governo e Comitê se manifestarem sobre adiamento da reforma tributária",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/justica/toffoli-da-5-dias-para-governo-e-comite-se-manifestarem-sobre-adiamento-da-reforma-tributaria/",
-      "resumo": "Por Redação O ministro do STF (Supremo Tribunal Federal) Dias Toffoli deu um prazo de 5 dias corridos para que […] O post Toffoli dá 5 dias para governo e Comitê se manifestarem sobre adiamento da reforma tributária apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Fisco atualiza nota técnica sobre vinculação de pagamento",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/fisco-atualiza-nota-tecnica-sobre-vinculacao-de-pagamento/",
-      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou na 4ª feira (2.dez.2026) uma nota técnica (2026.006 – Vinculação com a […] O post Fisco atualiza nota técnica sobre vinculação de pagamento apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Valor líquido: Fisco atualiza nota técnica para identificar preço sem tributos na NFe",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/valor-liquido-fisco-atualiza-nota-tecnica-para-identificar-preco-sem-tributos-na-nfe/",
-      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou na 4ª feira (2.dez.2026) uma nota técnica (2026.008 – versão 1.02) para […] O post Valor líquido: Fisco atualiza nota técnica para identificar preço sem tributos na NFe apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Simulação de casos práticos das rotinas dos peritos é apresentada na CNPC",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/simulacao-de-casos-praticos-das-rotinas-dos-peritos-e-apresentada-na-cnpc/",
-      "resumo": "Os participantes da Conferência Nacional de Perícia Contábil (CNPC) tiveram acesso a casos práticos da área. Após a conclusão da agenda teórica do evento, o público pôde assistir à simulação de situações do dia a dia, como as audiências, e observar a aplicação do conhecimento transmitido durante o encontro. O Roleplay – Técnica, Persuasão e Ética na Reunião Técnica Pericial Con"
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Enciclopédia da Perícia Contábil fortalece a produção científica e amplia perspectivas de atuação profissional",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/enciclopedia-da-pericia-contabil-fortalece-a-producao-cientifica-e-amplia-perspectivas-de-atuacao-profissional/",
-      "resumo": "O avanço da tecnologia, o rigor científico na produção de provas e a valorização do trabalho dos peritos contábeis foram destaques da palestra magna de Wilson Zappa Hoog, realizada nesta quinta-feira (3), durante a Conferência Nacional de Perícia Contábil. Com o tema “Perícia Contábil e Contabilidade Forense na Era da Governança, Tecnologia e Sustentabilidade”, o palestrante ap"
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Enciclopédia inédita é lançada em evento de perícia",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/enciclopedia-inedita-e-lancada-em-evento-de-pericia/",
-      "resumo": "Os profissionais da contabilidade passam a contar com uma nova fonte de conhecimento de qualidade. Nesta quinta-feira (3), a Enciclopédia da Perícia Contábil foi lançada durante a Conferência Nacional de Perícia Contábil (CNPC). A atividade reuniu parte dos autores da obra e contou com a entrega oficial da coleção aos escritores. Composto de 17 volumes, o conjunto de livros foi"
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Palestra magna aborda rigor técnico e responsabilidade na elaboração do laudo pericial contábil",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/palestra-magna-aborda-rigor-tecnico-e-responsabilidade-na-elaboracao-do-laudo-pericial-contabil/",
-      "resumo": "A qualidade do laudo pericial contábil e sua contribuição para as decisões judiciais foram o tema da palestra magna “Laudo pericial contábil: qualidade da prova e contribuição para a justiça”, realizada nesta quinta-feira (3), durante a 1ª Conferência Nacional de Perícia Contábil do Brasil (CFC/FBC), em Brasília (DF). O professor, autor, perito contábil e advogado tributarista "
-    },
-    {
-      "data": "03/12/2026",
-      "titulo": "Inovação tecnológica e valorização dos honorários periciais pautam debate na Conferência Nacional de Perícia Contábil",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/inovacao-tecnologica-e-valorizacao-dos-honorarios-periciais-pautam-debate-na-conferencia-nacional-de-pericia-contabil/",
-      "resumo": "Os impactos da inteligência artificial (IA) na atividade pericial, a segurança das informações, a qualidade dos trabalhos técnicos e os desafios relacionados à remuneração dos profissionais estiveram no centro das discussões do painel “Inovação, Tecnologia, Qualidade e Honorários Periciais”, realizado no segundo dia da Conferência Nacional de Perícia Contábil. Sob a moderação d"
     }
   ],
   "nts_criticas_lucro_real": [
