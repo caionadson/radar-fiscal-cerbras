@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-07T18:33:46-03:00",
+  "gerado_em": "2026-12-08T04:27:58-03:00",
   "versao": "2.0",
-  "revisao_radar": "07 dez/2026",
+  "revisao_radar": "08 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-07T18:33:39-03:00"
+        "verificado_em": "2026-12-08T04:27:50-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-07T18:33:41-03:00"
+        "verificado_em": "2026-12-08T04:27:52-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-07T18:33:41-03:00"
+        "verificado_em": "2026-12-08T04:27:52-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-07T18:33:43-03:00"
+        "verificado_em": "2026-12-08T04:27:54-03:00"
       }
     ]
   },
@@ -92,198 +92,191 @@
   "novas_normas": [],
   "noticias": [
     {
+      "data": "08/12/2026",
+      "titulo": "NFS-e: releases 1, 2 e 3 da Nota Técnica 009 entram em produção em 08 de dezembro",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/nfs-e-releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-em-08-de-dezembro/",
+      "resumo": "A Secretaria-Executiva do Comitê Gestor da NFS-e (SE/CGNFS-e) informa que as evoluções previstas na Nota Técnica 009 (NT009) avançam para uma nova etapa de implantação. Conforme cronograma divulgado aqui, os Releases 1, 2 e 3 serão disponibilizados em ambiente de Produção em 08 de dezembro de 2026, enquanto o Release 3 também será implantado em […]",
+      "novo": true
+    },
+    {
+      "data": "08/12/2026",
+      "titulo": "Fenacon assina moção conjunta pela valorização da perícia contábil",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/fenacon-assina-mocao-conjunta-pela-valorizacao-da-pericia-contabil/",
+      "resumo": "Diretora Cleide Barreto representou a Federação na assinatura do documento, realizada durante o encerramento da Conferência Nacional de Perícia Contábil, em Brasília A Fenacon participou da assinatura da Moção Conjunta das Entidades Representativas da Profissão Contábil pela Valorização da Função Pericial, realizada na tarde de quinta-feira (3), em Brasília (DF). A diretora da ",
+      "novo": true
+    },
+    {
+      "data": "08/12/2026",
+      "titulo": "Receita Federal atualiza o Perguntas e Respostas do Adicional da CSLL",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/receita-federal-atualiza-o-perguntas-e-respostas-do-adicional-da-csll/",
+      "resumo": "Nova versão da publicação incorpora novos esclarecimentos sobre a aplicação da Lei nº 15.079, de 2024, e da Instrução Normativa RFB nº 2.228, de 2024 A Receita Federal disponibilizou versão atualizada do Perguntas e Respostas do Adicional da Contribuição Social sobre o Lucro Líquido (AdCSLL), publicação elaborada pela Coordenação-Geral de Tributação (Cosit) com o objetivo […]",
+      "novo": true
+    },
+    {
+      "data": "08/12/2026",
+      "titulo": "Instrução normativa reúne regras para pedidos de benefícios fiscais e regimes especiais",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/instrucao-normativa-reune-regras-para-pedidos-de-beneficios-fiscais-e-regimes-especiais/",
+      "resumo": "Publicada pela Receita Federal, IN RFB nº 2.352/2026 define procedimentos digitais e critérios de análise para solicitações relacionadas a incentivos tributários e créditos financeiros Por Comunicação Fenacon A Receita Federal publicou, em 4 de dezembro de 2026, a Instrução Normativa RFB nº 2.352, de 23 de novembro de 2026. O ato estabelece diretrizes gerais para […]",
+      "novo": true
+    },
+    {
+      "data": "08/12/2026",
+      "titulo": "Nota fiscal de serviço nacional ganha novo modelo em dezembro com regras da reforma tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria/",
+      "resumo": "Novo modelo inclui aluguéis e condomínios, e a Calculadora oficial faz a conta dos novos tributos. O Serpro opera a plataforma nacional A nota fiscal de serviço eletrônica de padrão nacional (NFS-e) passa a seguir um novo modelo em 7 de dezembro. A mudança ajusta a nota às regras dos novos tributos da Reforma Tributária […]",
+      "novo": true
+    },
+    {
+      "data": "08/12/2026",
+      "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca/",
+      "resumo": "Decreto abrangerá novas aplicações e busca regular mercado de títulos O novo pacote de ajuste fiscal anunciado nesta segunda-feira (7) prevê a edição de um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA). A alíquota exata de IOF […]",
+      "novo": true
+    },
+    {
+      "data": "07/12/2026",
+      "titulo": "NFSe: releases 1, 2 e 3 da nota técnica 009 entram em produção nesta 2ª feira",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/nfse-releases-1-2-e-3-da-nota-tecnica-009-entram-em-producao-nesta-2a-feira/",
+      "resumo": "Por Redação Os releases 1, 2 e 3 da nota técnica 009 da NFSe (Nota Fiscal de Serviço eletrônica) entraram […] O post NFSe: releases 1, 2 e 3 da nota técnica 009 entram em produção nesta 2ª feira apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "07/12/2026",
+      "titulo": "NFe: nova nota técnica cria eventos de estorno de crédito, consórcios e desembaraço fiscal na reforma tributária",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/nfe-nova-nota-tecnica-cria-eventos-de-estorno-de-credito-consorcios-e-desembaraco-fiscal-na-reforma-tributaria/",
+      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou nesta 2ª feira (7.dez.2026) uma nota técnica (2026.011 – Eventos RTC – […] O post NFe: nova nota técnica cria eventos de estorno de crédito, consórcios e desembaraço fiscal na reforma tributária apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "07/12/2026",
+      "titulo": "Danfe: Fisco atualiza nota técnica e autoriza impressão de preço final com tributos da reforma tributária",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/documentos-fiscais/danfe-fisco-atualiza-nota-tecnica-e-autoriza-impressao-de-preco-final-com-tributos-da-reforma-tributaria/",
+      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou nesta 2ª feira (7.dez.2026) uma nova versão da nota técnica (2026.010 – […] O post Danfe: Fisco atualiza nota técnica e autoriza impressão de preço final com tributos da reforma tributária apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "07/12/2026",
+      "titulo": "Comissão do Senado votará alíquota da CBS nesta 3ª feira",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/iva/comissao-do-senado-votara-aliquota-da-cbs-nesta-3a-feira/",
+      "resumo": "Por Redação A CAE (Comissão de Assuntos Econômicos) do Senado pautou para a 3ª feira (8.dez.2026) a deliberação da proposta […] O post Comissão do Senado votará alíquota da CBS nesta 3ª feira apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "07/12/2026",
+      "titulo": "Receita e Comitê Gestor devem publicar 30 atos conjuntos sobre a reforma a partir desta semana",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/governo/receita-e-comite-gestor-devem-publicar-muitos-atos-conjuntos-sobre-a-reforma-a-partir-desta-semana/",
+      "resumo": "Por Gabriel Benevides, de Brasília Integrantes da Receita Federal disseram nesta 2ª feira (7.dez.2026) que o órgão deve publicar 30 atos […] O post Receita e Comitê Gestor devem publicar 30 atos conjuntos sobre a reforma a partir desta semana apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "07/12/2026",
+      "titulo": "Receita deve publicar ato que libera declarar crédito de CBS com ajuste bimestral",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/iva/receita-deve-publicar-ato-que-libera-declarar-credito-de-cbs-com-ajuste-bimestral/",
+      "resumo": "Por Gabriel Benevides, de Brasília O secretário especial da Receita Federal, Robinson Barreirinhas, disse nesta 2ª feira (7.dez.2026) que o órgão […] O post Receita deve publicar ato que libera declarar crédito de CBS com ajuste bimestral apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
       "data": "07/12/2026",
       "titulo": "BPe: nova nota técnica exige confirmação de embarque para consolidar imposto da reforma tributária",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/documentos-fiscais/bpe-nova-nota-tecnica-exige-confirmacao-de-embarque-para-consolidar-imposto-da-reforma-tributaria/",
-      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou na 6ª feira (4.dez.2026) uma nota técnica (2026.006 – Confirmação do Embarque […] O post BPe: nova nota técnica exige confirmação de embarque para consolidar imposto da reforma tributária apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Por Enzo Bernardes, de Brasília O Fisco publicou na 6ª feira (4.dez.2026) uma nota técnica (2026.006 – Confirmação do Embarque […] O post BPe: nova nota técnica exige confirmação de embarque para consolidar imposto da reforma tributária apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "07/12/2026",
       "titulo": "Nossa Reforma Tributária",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/opiniao/nossa-reforma-tributaria-filme/",
-      "resumo": "Eurico Santi conta como uma reunião de 15 minutos com produtores e publicitários virou o projeto pro bono Nossa Reforma Tributária e o filme que explica a transição para a CBS e o IBS. O post Nossa Reforma Tributária apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Eurico Santi conta como uma reunião de 15 minutos com produtores e publicitários virou o projeto pro bono Nossa Reforma Tributária e o filme que explica a transição para a CBS e o IBS. O post Nossa Reforma Tributária apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "07/12/2026",
       "titulo": "Reforma tributária: menos simples, mas muito mais neutra",
       "fonte": "Portal da Reforma Tributária",
       "url": "https://www.reformatributaria.com/neutralidade-tributaria-reforma/",
-      "resumo": "Para Luiz Roberto Peroba, os regimes específicos tornaram a reforma menos simples, mas preservam a neutralidade concorrencial dentro de cada mercado. O post Reforma tributária: menos simples, mas muito mais neutra apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "07/12/2026",
-      "titulo": "Na era da IA, Emitiva simplifica a emissão de NFS-e e chega a mais de 8 mil empresas",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/na-era-da-ia-emitiva-simplifica-a-emissao-de-nfs-e-e-chega-a-mais-de-8-mil-empresas/",
-      "resumo": "Plataforma nascida em Ribeirão Preto cobra R$ 15 por mês e entra em fase de expansão nacional com a reforma tributária O post Na era da IA, Emitiva simplifica a emissão de NFS-e e chega a mais de 8 mil empresas apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
+      "resumo": "Para Luiz Roberto Peroba, os regimes específicos tornaram a reforma menos simples, mas preservam a neutralidade concorrencial dentro de cada mercado. O post Reforma tributária: menos simples, mas muito mais neutra apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "07/12/2026",
       "titulo": "3ª edição do Exame de Suficiência: confira os locais de prova e as orientações para este domingo",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/3a-edicao-do-exame-de-suficiencia-confira-os-locais-de-prova-e-as-orientacoes-para-este-domingo/",
-      "resumo": "A Fundação Getulio Vargas (FGV), responsável pela aplicação do Exame de Suficiência do Conselho Federal de Contabilidade (CFC), divulga, nesta segunda-feira (7), os locais de prova da terceira edição do certame. Os locais, a data e o horário para a realização da prova objetiva foram divulgados no cartão de confirmação de inscrição do examinando, conforme edital, pelo site ofici",
-      "novo": true
+      "resumo": "A Fundação Getulio Vargas (FGV), responsável pela aplicação do Exame de Suficiência do Conselho Federal de Contabilidade (CFC), divulga, nesta segunda-feira (7), os locais de prova da terceira edição do certame. Os locais, a data e o horário para a realização da prova objetiva foram divulgados no cartão de confirmação de inscrição do examinando, conforme edital, pelo site ofici"
     },
     {
       "data": "07/12/2026",
       "titulo": "Reforma Tributária e protagonismo dos profissionais da contabilidade são destaques da RBC nº 281",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/reforma-tributaria-e-protagonismo-dos-profissionais-da-contabilidade-sao-destaques-da-rbc-no-281/",
-      "resumo": "A ampliação do papel estratégico dos profissionais da contabilidade na implementação da Reforma Tributária do Consumo é o principal destaque da edição nº 281 da Revista Brasileira de Contabilidade (RBC), publicação editada pelo Conselho Federal de Contabilidade (CFC). A revista, referente aos meses de setembro e outubro de 2026, também apresenta estudos sobre inteligência artif",
-      "novo": true
-    },
-    {
-      "data": "07/12/2026",
-      "titulo": "Nota Técnica da Receita amplia flexibilidade para implementação da Reforma Tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria/",
-      "resumo": "Atualização das regras da Nota Fiscal eletrônica visa permitir que sistemas se adaptem gradualmente antes da entrada em vigor das validações mais rigorosas A Secretaria da Receita Federal divulgou em seu site na sexta-feira, 4/12, Nota Técnica explicando que as medidas adotadas na Nota Fiscal eletrônica (NF-e) visam facilitar a implementação da Reforma Tributária. Segunda a […]"
-    },
-    {
-      "data": "07/12/2026",
-      "titulo": "Fenacon participa da última Reunião de Diretoria da CNC em 2026",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/fenacon-participa-da-ultima-reuniao-de-diretoria-da-cnc-em-2026/",
-      "resumo": "Presidente Reynaldo Lima Jr. esteve presente no encontro, que apresentou o balanço das ações realizadas ao longo do ano e as perspectivas estratégicas para 2027 A Fenacon participou, na quinta-feira (3), em São Paulo, da última Reunião de Diretoria de 2026 da Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC). O presidente da […]"
-    },
-    {
-      "data": "07/12/2026",
-      "titulo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae/",
-      "resumo": "A Comissão de Assuntos Econômicos (CAE) deve analisar na próxima terça-feira (8), a partir das 10h, o cálculo do Tribunal de Contas da União (TCU) para a alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027. O tribunal chegou a uma alíquota de 11,3%. O tema é o primeiro item da pauta […]"
+      "resumo": "A ampliação do papel estratégico dos profissionais da contabilidade na implementação da Reforma Tributária do Consumo é o principal destaque da edição nº 281 da Revista Brasileira de Contabilidade (RBC), publicação editada pelo Conselho Federal de Contabilidade (CFC). A revista, referente aos meses de setembro e outubro de 2026, também apresenta estudos sobre inteligência artif"
     },
     {
       "data": "07/12/2026",
       "titulo": "NF-e terá 14 novos eventos para IBS e CBS em 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/",
-      "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota Técnica 2026.011 separa eventos da reforma tributária e prevê liberações em janeiro e abril de 2027. Leia mais em https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/",
-      "novo": true
+      "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota Técnica 2026.011 separa eventos da reforma tributária e prevê liberações em janeiro e abril de 2027. Leia mais em https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
     },
     {
       "data": "07/12/2026",
       "titulo": "Reforma tributária: prazos importantes do IBS e CBS para empresas",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas/",
-      "resumo": "Novos regulamentos do IBS e da CBS alteram prazos, emissão de notas fiscais e procedimentos para empresas durante a transição da reforma tributária . Leia mais em https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas/",
-      "novo": true
+      "resumo": "Novos regulamentos do IBS e da CBS alteram prazos, emissão de notas fiscais e procedimentos para empresas durante a transição da reforma tributária . Leia mais em https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas/"
     },
     {
       "data": "07/12/2026",
       "titulo": "PLP esclarece alíquota zero de IBS e CBS para cooperativas de crédito",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81522/plp-esclarece-aliquota-zero-de-ibs-e-cbs-para-cooperativas-de-credito/",
-      "resumo": "Projeto quer garantir alíquota zero de IBS e CBS em serviços financeiros prestados por cooperativas aos associados, mesmo fora do regime regular. Leia mais em https://www.contabeis.com.br/noticias/81522/plp-esclarece-aliquota-zero-de-ibs-e-cbs-para-cooperativas-de-credito/",
-      "novo": true
+      "resumo": "Projeto quer garantir alíquota zero de IBS e CBS em serviços financeiros prestados por cooperativas aos associados, mesmo fora do regime regular. Leia mais em https://www.contabeis.com.br/noticias/81522/plp-esclarece-aliquota-zero-de-ibs-e-cbs-para-cooperativas-de-credito/"
     },
     {
       "data": "07/12/2026",
       "titulo": "Regulamento da CBS: mudanças em milhas, DeRE e créditos",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81521/regulamento-da-cbs-mudancas-em-milhas-dere-e-creditos/",
-      "resumo": "Decreto 13.194/2026 detalha a tributação de pontos e milhas, os eventos da DeRE e os controles para apropriação de créditos de CBS . Veja as regras. Leia mais em https://www.contabeis.com.br/noticias/81521/regulamento-da-cbs-mudancas-em-milhas-dere-e-creditos/",
-      "novo": true
+      "resumo": "Decreto 13.194/2026 detalha a tributação de pontos e milhas, os eventos da DeRE e os controles para apropriação de créditos de CBS . Veja as regras. Leia mais em https://www.contabeis.com.br/noticias/81521/regulamento-da-cbs-mudancas-em-milhas-dere-e-creditos/"
     },
     {
       "data": "07/12/2026",
       "titulo": "Moção reúne entidades em defesa do fortalecimento da perícia contábil",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81518/mocao-reune-entidades-em-defesa-do-fortalecimento-da-pericia-contabil/",
-      "resumo": "Documento assinado por cinco entidades destaca a atuação exclusiva do contador , a qualificação profissional e os limites do uso da inteligência artificial na perícia. Leia mais em https://www.contabeis.com.br/noticias/81518/mocao-reune-entidades-em-defesa-do-fortalecimento-da-pericia-contabil/",
-      "novo": true
+      "resumo": "Documento assinado por cinco entidades destaca a atuação exclusiva do contador , a qualificação profissional e os limites do uso da inteligência artificial na perícia. Leia mais em https://www.contabeis.com.br/noticias/81518/mocao-reune-entidades-em-defesa-do-fortalecimento-da-pericia-contabil/"
     },
     {
       "data": "07/12/2026",
       "titulo": "CFC prorroga prazo para recurso contra prova discursiva do EQT",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81516/cfc-prorroga-prazo-para-recurso-contra-prova-discursiva-do-eqt/",
-      "resumo": "Candidatos do Exame de Qualificação Técnica nº 2/2026 têm até 8 de dezembro para contestar o resultado preliminar. Leia mais em https://www.contabeis.com.br/noticias/81516/cfc-prorroga-prazo-para-recurso-contra-prova-discursiva-do-eqt/",
-      "novo": true
+      "resumo": "Candidatos do Exame de Qualificação Técnica nº 2/2026 têm até 8 de dezembro para contestar o resultado preliminar. Leia mais em https://www.contabeis.com.br/noticias/81516/cfc-prorroga-prazo-para-recurso-contra-prova-discursiva-do-eqt/"
     },
     {
       "data": "07/12/2026",
       "titulo": "DANFE: preço com IBS e CBS poderá diferir do XML",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81515/danfe-preco-com-ibs-e-cbs-podera-diferir-do-xml/",
-      "resumo": "Nova versão da NT 2026.010 define preço comercial no DANFE , limita diferenças com o XML e prevê implantação em produção até janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81515/danfe-preco-com-ibs-e-cbs-podera-diferir-do-xml/",
-      "novo": true
+      "resumo": "Nova versão da NT 2026.010 define preço comercial no DANFE , limita diferenças com o XML e prevê implantação em produção até janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81515/danfe-preco-com-ibs-e-cbs-podera-diferir-do-xml/"
     },
     {
       "data": "07/12/2026",
       "titulo": "BP-e terá confirmação de embarque a partir de março de 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81514/bp-e-tera-confirmacao-de-embarque-a-partir-de-marco-de-2027/",
-      "resumo": "Nota Técnica cria eventos de confirmação e cancelamento do embarque, com mudanças relacionadas à apuração do IBS e da CBS . Leia mais em https://www.contabeis.com.br/noticias/81514/bp-e-tera-confirmacao-de-embarque-a-partir-de-marco-de-2027/",
-      "novo": true
-    },
-    {
-      "data": "07/12/2026",
-      "titulo": "CBS pode elevar IRPJ e CSLL no Lucro Real em 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81510/cbs-pode-elevar-irpj-e-csll-no-lucro-real-em-2027/",
-      "resumo": "Novos créditos de CBS podem reduzir despesas e aumentar o lucro tributável em 2027. Veja o efeito no IRPJ , na CSLL e no caixa das empresas. Leia mais em https://www.contabeis.com.br/noticias/81510/cbs-pode-elevar-irpj-e-csll-no-lucro-real-em-2027/",
-      "novo": true
-    },
-    {
-      "data": "07/12/2026",
-      "titulo": "CBS 2027: CAE analisa cálculo da alíquota de 11,3%",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81506/cbs-2027-cae-analisa-calculo-da-aliquota-de-11-3/",
-      "resumo": "CAE analisa nesta terça-feira (8) o cálculo da CBS para 2027. Pauta inclui empréstimos externos e incentivo à capacitação de jovens em tecnologia. Leia mais em https://www.contabeis.com.br/noticias/81506/cbs-2027-cae-analisa-calculo-da-aliquota-de-11-3/",
-      "novo": true
-    },
-    {
-      "data": "07/12/2026",
-      "titulo": "NFS-e ganha novos endpoints e funcionalidades",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/",
-      "resumo": "Foto: SumUp / Unsplash · Licença Unsplash Atualizações da Nota Técnica 009 entram em produção com novos serviços de consulta, regras de ISSQN, adequações da Reforma Tributária e convivência entre versões. Leia mais em https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/",
-      "novo": true
-    },
-    {
-      "data": "07/12/2026",
-      "titulo": "NF-e: versão 1.60 divide mudanças da reforma tributária entre dezembro, março e abril",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/",
-      "resumo": "Versão 1.60 da nota técnica altera NF-e e NFC-e para a reforma tributária , com novos campos e validações em etapas até abril de 2027. Leia mais em https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/",
-      "novo": true
-    },
-    {
-      "data": "06/12/2026",
-      "titulo": "Um balanço do ano de testes da reforma tributária",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/balanco-ano-de-testes-reforma-tributaria-cbs-2027/",
-      "resumo": "Advogados avaliam o que o ano de testes da reforma tributária mediu, o que ficou de fora e as posições sobre adiar, manter ou flexibilizar a CBS em 2027. O post Um balanço do ano de testes da reforma tributária apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "06/12/2026",
-      "titulo": "Comissão de vendas: cálculo e lançamento na folha",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81488/comissao-de-vendas-calculo-e-lancamento-na-folha/",
-      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Veja como calcular e pagar comissões de vendas, conferir o DSR e lançar as rubricas no eSocial , com atenção aos encargos e à transição de jornada. Leia mais em https://www.contabeis.com.br/noticias/81488/comissao-de-vendas-calculo-e-lancamento-na-folha/"
-    },
-    {
-      "data": "06/12/2026",
-      "titulo": "Férias coletivas: empresas devem cumprir prazos e regras da CLT no fim do ano",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81478/ferias-coletivas-empresas-devem-cumprir-prazos-e-regras-da-clt-no-fim-do-ano/",
-      "resumo": "Empresas que concederem férias coletivas no fim do ano devem observar prazos de comunicação, duração mínima dos períodos e regras de pagamento previstas na CLT . Leia mais em https://www.contabeis.com.br/noticias/81478/ferias-coletivas-empresas-devem-cumprir-prazos-e-regras-da-clt-no-fim-do-ano/"
-    },
-    {
-      "data": "06/12/2026",
-      "titulo": "Doações de Natal: recibo garante desconto no IRPF?",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81475/doacoes-de-natal-recibo-garante-desconto-no-irpf/",
-      "resumo": "Saiba quando doações de Natal podem reduzir o IRPF , por que o recibo não basta e o que conferir antes de contribuir para fundos incentivados. Leia mais em https://www.contabeis.com.br/noticias/81475/doacoes-de-natal-recibo-garante-desconto-no-irpf/"
+      "resumo": "Nota Técnica cria eventos de confirmação e cancelamento do embarque, com mudanças relacionadas à apuração do IBS e da CBS . Leia mais em https://www.contabeis.com.br/noticias/81514/bp-e-tera-confirmacao-de-embarque-a-partir-de-marco-de-2027/"
     }
   ],
   "nts_criticas_lucro_real": [
