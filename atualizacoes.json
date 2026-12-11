@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-10T10:47:35-03:00",
+  "gerado_em": "2026-12-11T04:01:21-03:00",
   "versao": "2.0",
-  "revisao_radar": "10 dez/2026",
+  "revisao_radar": "11 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-10T10:47:27-03:00"
+        "verificado_em": "2026-12-11T04:01:10-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-10T10:47:28-03:00"
+        "verificado_em": "2026-12-11T04:01:13-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-10T10:47:29-03:00"
+        "verificado_em": "2026-12-11T04:01:14-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-10T10:47:31-03:00"
+        "verificado_em": "2026-12-11T04:01:16-03:00"
       }
     ]
   },
@@ -92,51 +92,155 @@
   "novas_normas": [],
   "noticias": [
     {
-      "data": "10/12/2026",
-      "titulo": "Senado aprova alíquota de 10,5% para a CBS",
+      "data": "11/12/2026",
+      "titulo": "Fenacon participa de sessão especial no Senado em homenagem aos 55 anos do Ibracon e aos 80 anos do CFC",
       "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/senado-aprova-aliquota-de-105-da-cbs-para-2027/",
-      "resumo": "A alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027 será de 10,5%. O índice foi aprovado pelo Senado nesta quarta-feira (9) e fica 0,8 ponto percentual abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU) para preservar a carga tributária federal sobre o consumo. O texto segue para promulgação. […]",
+      "url": "https://fenacon.org.br/noticias/fenacon-participa-de-sessao-especial-no-senado-em-homenagem-aos-55-anos-do-ibracon-e-aos-80-anos-do-cfc/",
+      "resumo": "Presidente Reynaldo Lima Jr. destacou a importância da união entre as entidades contábeis diante dos desafios da Reforma Tributária, da inteligência artificial e das novas exigências do mercado A Fenacon participou, nesta quinta-feira (10), de sessão especial do Senado Federal em comemoração aos 55 anos do Instituto de Auditoria Independente do Brasil (Ibracon) e aos […]",
+      "novo": true
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "Presidente da Fenacon é eleito suplente do CGI.br na representação das empresas usuárias de Internet",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/presidente-da-fenacon-e-eleito-suplente-do-cgi-br-na-representacao-das-empresas-usuarias-de-internet/",
+      "resumo": "Reynaldo Lima Jr. ocupará a suplência ao lado do empresário contábil Nivaldo Cleto, reeleito como titular da cadeira do setor empresarial O presidente da Fenacon, Reynaldo Lima Jr., foi eleito suplente na cadeira destinada às empresas usuárias de Internet no Comitê Gestor da Internet no Brasil (CGI.br). O empresário contábil Nivaldo Cleto foi reeleito como […]",
+      "novo": true
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "CGIBS e Receita Federal disponibilizam nos ambientes da DeRE os códigos de tributação da versão 1.4.0",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/cgibs-e-receita-federal-disponibilizam-nos-ambientes-da-dere-os-codigos-de-tributacao-da-versao-1-4-0/",
+      "resumo": "Eventos de novembro de 2026 entregues com a versão 1.3.0 continuam válidos O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, a partir desta quinta-feira (10/12), os ambientes de Produção Restrita e de Produção da Declaração de Regimes Específicos (DeRE) passam a […]",
+      "novo": true
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "Câmara conclui votação de projeto do ajuste fiscal que taxa big techs; texto segue para sanção",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao/",
+      "resumo": "Deputados aprovaram emenda do Senado sobre tributação, em alguns casos, de Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas Agroindustriais (Fiagro) A Câmara dos Deputados concluiu a votação, na madrugada desta sexta-feira (11), do projeto de lei do ajuste fiscal que, entre outros pontos, taxa grandes empresas de tecnologia da informação ",
+      "novo": true
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "Reforma Tributária pelo Brasil realiza edição no Amapá",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-realiza-edicao-no-amapa/",
+      "resumo": "Encontro promovido pela Fenacon e pelo CFC levou capacitação técnica a profissionais da contabilidade, empresários e lideranças, com foco nos impactos práticos do novo sistema tributário O Amapá recebeu, na última sexta-feira (4), mais uma edição do Seminário Reforma Tributária pelo Brasil, iniciativa da Fenacon e do Conselho Federal de Contabilidade (CFC), realizada em parceri",
       "novo": true
     },
     {
       "data": "10/12/2026",
-      "titulo": "Sebrae se despede de Bruno Quick, protagonista de políticas públicas em prol dos empreendedores brasileiros",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/sebrae-se-despede-de-bruno-quick-protagonista-de-politicas-publicas-em-prol-dos-empreendedores-brasileiros/",
-      "resumo": "Diretor técnico do Sebrae faleceu nesta quarta-feira (9), em decorrência do agravamento de quadro de câncer. Informações sobre o sepultamento serão divulgadas em breve Por Décio Lima, presidente do Sebrae O Sebrae lamenta profundamente a morte, aos 65 anos, de Bruno Quick, diretor técnico da instituição e um dos mais importantes formuladores de políticas públicas […]",
+      "titulo": "Senado aprova Cide-Digital, IRRF sobre LCI e LCA e alta de CSLL para bancos; texto volta à Câmara",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/senado-aprova-cide-digital-irrf-sobre-lci-e-lca-e-alta-de-csll-para-bancos-texto-volta-a-camara/",
+      "resumo": "Por Enzo Bernardes, de Brasília O Senado aprovou nesta 5ª feira (10.dez.2026) o projeto de lei (PL 6.155 de 2026) […] O post Senado aprova Cide-Digital, IRRF sobre LCI e LCA e alta de CSLL para bancos; texto volta à Câmara apareceu primeiro em Portal Reforma Tributária .",
       "novo": true
     },
     {
       "data": "10/12/2026",
-      "titulo": "Rio de Janeiro recebe edição do Seminário Reforma Tributária pelo Brasil",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/rio-de-janeiro-recebe-edicao-do-circuito-reforma-tributaria-pelo-brasil/",
-      "resumo": "Encontro realizado em 8 de dezembro promoveu debates sobre os impactos das mudanças tributárias e orientações práticas para a adaptação de empresas e profissionais ao novo sistema O Rio de Janeiro recebeu, no dia 8 de dezembro, mais uma edição do circuito Reforma Tributária pelo Brasil, que reuniu contadores, empresários, gestores e profissionais de diferentes […]",
+      "titulo": "Empresas já renegociam contratos com a entrada da CBS",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/tax-capital/empresas-ja-renegociam-contratos-com-a-entrada-da-cbs/",
+      "resumo": "Por Leonardo Alexandre, de São Paulo Empresas já renegociam contratos com fornecedores por causa da entrada da CBS (Contribuição sobre […] O post Empresas já renegociam contratos com a entrada da CBS apareceu primeiro em Portal Reforma Tributária .",
       "novo": true
     },
     {
       "data": "10/12/2026",
-      "titulo": "Releases 1, 2 e 3 da Nota Técnica 009 são disponibilizadas em Ambiente de Produção",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/releases-1-2-e-3-da-nota-tecnica-009-sao-disponibilizadas-em-ambiente-de-producao/",
-      "resumo": "A Plataforma Nacional da NFS-e concluiu a implantação das Releases 1, 2 e 3 da Nota Técnica 009 nos ambientes de Produção Restrita e Produção, dando continuidade às adequações necessárias para suportar os novos fatos geradores relacionados à Reforma Tributária do Consumo. A Release 3 da NT 009 foi disponibilizada no ambiente de Produção Restrita […]",
+      "titulo": "Senado preserva utilização de créditos de PIS e Cofins para compensar débitos da CBS",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/iva/senado-preserva-utilizacao-de-creditos-de-pis-e-cofins-para-compensar-debitos-da-cbs/",
+      "resumo": "Por Enzo Bernardes, de Brasília A proposta de emenda à Constituição (PEC 26 de 2026) aprovada nesta 5ª feira (10.dez.2026) […] O post Senado preserva utilização de créditos de PIS e Cofins para compensar débitos da CBS apareceu primeiro em Portal Reforma Tributária .",
       "novo": true
     },
     {
       "data": "10/12/2026",
-      "titulo": "Proposta ameaça atendimentos do Sesc e do Senac e pode levar ao fechamento de unidades",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/proposta-ameaca-atendimentos-do-sesc-e-do-senac-e-pode-levar-ao-fechamento-de-unidades/",
-      "resumo": "A Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) manifesta oposição ao art. 35 do substitutivo ao Projeto de Lei nº 6.155/2026, que eleva de 3,5% para 7% a retribuição paga à Receita Federal pela arrecadação das contribuições destinadas ao Sistema S, a partir de 2027. As contribuições que financiam o Sesc e […]",
+      "titulo": "Karen Teruya é a nova sócia da área tributária do Demarest",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/karen-teruya-nova-socia-tributaria-demarest/",
+      "resumo": "Advogada começou como estagiária no escritório em 2011 e entra na sociedade em 1º.jan.2027. O Demarest promoveu outras 3 advogadas. O post Karen Teruya é a nova sócia da área tributária do Demarest apareceu primeiro em Portal Reforma Tributária .",
       "novo": true
     },
     {
       "data": "10/12/2026",
-      "titulo": "Reforma tributária compromete fluxo de caixa das importadoras",
+      "titulo": "Janaína Castro é promovida a sócia da área tributária do Machado Meyer",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/janaina-castro-socia-tributaria-machado-meyer/",
+      "resumo": "Advogada atua em casos estratégicos no STF e no STJ, em Brasília. O escritório anunciou outros 4 novos sócios. O post Janaína Castro é promovida a sócia da área tributária do Machado Meyer apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "10/12/2026",
+      "titulo": "Adiar a reforma tributária por 1 ano tira R$ 65,46 bilhões da União, diz Receita ao STF",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/justica/receita-stf-adiamento-reforma-tributaria-65-bilhoes/",
+      "resumo": "Em notas enviadas ao ministro Dias Toffoli, o Fisco rebate as 12 omissões apontadas por CNA, CNC e CNT e lista os atos que ainda serão publicados em dezembro. O post Adiar a reforma tributária por 1 ano tira R$ 65,46 bilhões da União, diz Receita ao STF apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "10/12/2026",
+      "titulo": "Senado aprova PEC que mantém IPI nos produtos do Imposto Seletivo no início de 2027",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/senado-aprova-pec-que-mantem-ipi-nos-produtos-do-imposto-seletivo-no-inicio-de-2027/",
+      "resumo": "Por Gabriel Benevides, de Brasília O Senado Federal aprovou nesta 5ª feira (10.dez.2026) uma proposta de emenda à Constituição (PEC […] O post Senado aprova PEC que mantém IPI nos produtos do Imposto Seletivo no início de 2027 apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "10/12/2026",
+      "titulo": "Receita amplia Perguntas e Respostas do Adicional da CSLL com novas explicações",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/governo/receita-amplia-perguntas-e-respostas-do-adicional-da-csll-com-novas-explicacoes/",
+      "resumo": "Por Leonardo Alexandre A Receita Federal atualizou o Perguntas e Respostas do Adicional da CSLL (Contribuição Social sobre o Lucro […] O post Receita amplia Perguntas e Respostas do Adicional da CSLL com novas explicações apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "10/12/2026",
+      "titulo": "Receita Federal e Comitê Gestor do IBS postergam pagamento de CBS e IBS sobre importações por remessas internacionais",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/iva/receita-federal-e-comite-gestor-do-ibs-postergam-pagamento-de-cbs-e-ibs-sobre-importacoes-por-remessas-internacionais/",
+      "resumo": "Por Enzo Bernardes, de Brasília A Receita Federal e o Comitê Gestor do IBS (Imposto sobre Bens e Serviços) publicaram […] O post Receita Federal e Comitê Gestor do IBS postergam pagamento de CBS e IBS sobre importações por remessas internacionais apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "10/12/2026",
+      "titulo": "IBS/CBS: 1º vice-presidente do Comitê Gestor do IBS debate contencioso em evento da Aconcarf",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/ibs-cbs-1o-vice-presidente-do-comite-gestor-do-ibs-debate-contencioso-em-evento-da-aconcarf/",
+      "resumo": "Por Redação O 1º vice-presidente do Comitê Gestor do IBS (Imposto sobre Bens e Serviços), Luis Felipe Vidal Arellano, participou […] O post IBS/CBS: 1º vice-presidente do Comitê Gestor do IBS debate contencioso em evento da Aconcarf apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "10/12/2026",
+      "titulo": "Presidente da Fenacon e comitiva prestigiam lançamento de obra sobre Auditoria Independente em Brasília",
       "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-compromete-fluxo-de-caixa-das-importadoras/",
-      "resumo": "Pelo novo modelo, o tributo será recolhido no despacho aduaneiro, antes mesmo de a mercadoria ser entregue, o que pode levar até 60 dias Adaptar os sistemas das empresas não será o único desafio dos empresários com a reforma tributária, que substituirá PIS/Cofins, IPI, ICMS e ISS pela CBS e pelo IBS. A mudança na […]",
+      "url": "https://fenacon.org.br/noticias/presidente-da-fenacon-e-comitiva-prestigiam-lancamento-de-obra-sobre-auditoria-independente-em-brasilia/",
+      "resumo": "Evento promovido pelo Ibracon reuniu autoridades e lideranças da profissão contábil para debater o papel da auditoria no fortalecimento da confiança e da transparência no ambiente de negócios O presidente da Fenacon, Reynaldo Lima Jr., acompanhado de uma comitiva da Federação, participou, nesta quarta-feira (9/12), do evento de apresentação do Volume 2 da obra “Auditoria […]",
+      "novo": true
+    },
+    {
+      "data": "10/12/2026",
+      "titulo": "Reforma Tributária: veja quem terá alíquotas reduzidas em 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81696/reforma-tributaria-veja-quem-tera-aliquotas-reduzidas-em-2027/",
+      "resumo": "Advogados, contabilistas, serviços de saúde, educação e produtos da cesta básica terão descontos na CBS ; veja as regras e os percentuais. Leia mais em https://www.contabeis.com.br/noticias/81696/reforma-tributaria-veja-quem-tera-aliquotas-reduzidas-em-2027/",
+      "novo": true
+    },
+    {
+      "data": "10/12/2026",
+      "titulo": "Confaz altera regras do Convênio ICMS 132/2026",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81687/confaz-altera-regras-do-convenio-icms-132-2026/",
+      "resumo": "Norma inclui dois convênios nas condicionantes relativas ao PIS /Pasep, Cofins e IPI. Leia mais em https://www.contabeis.com.br/noticias/81687/confaz-altera-regras-do-convenio-icms-132-2026/",
+      "novo": true
+    },
+    {
+      "data": "10/12/2026",
+      "titulo": "Câmara aprova crédito de PIS/Cofins para estoque de bebidas",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81684/camara-aprova-credito-de-pis-cofins-para-estoque-de-bebidas/",
+      "resumo": "Projeto aprovado pela Câmara permite aproveitar créditos de PIS / Cofins sobre bebidas adquiridas até dezembro de 2026 e revendidas a partir de janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81684/camara-aprova-credito-de-pis-cofins-para-estoque-de-bebidas/",
       "novo": true
     },
     {
@@ -144,138 +248,42 @@
       "titulo": "CBS: nove decisões do STF ajudam a entender debate sobre meta de arrecadação",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81677/cbs-nove-decisoes-do-stf-ajudam-a-entender-debate-sobre-meta-de-arrecadacao/",
-      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Entenda como decisões do STF sobre PIS / Cofins entram no debate sobre a meta de arrecadação da CBS e o que mudou na votação do Senado. Leia mais em https://www.contabeis.com.br/noticias/81677/cbs-nove-decisoes-do-stf-ajudam-a-entender-debate-sobre-meta-de-arrecadacao/",
-      "novo": true
+      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Entenda como decisões do STF sobre PIS / Cofins entram no debate sobre a meta de arrecadação da CBS e o que mudou na votação do Senado. Leia mais em https://www.contabeis.com.br/noticias/81677/cbs-nove-decisoes-do-stf-ajudam-a-entender-debate-sobre-meta-de-arrecadacao/"
     },
     {
       "data": "10/12/2026",
       "titulo": "Imposto Seletivo: Câmara incorpora regras para 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81678/imposto-seletivo-camara-incorpora-regras-para-2027/",
-      "resumo": "Projeto inclui alíquotas e regras do Imposto Seletivo previstas na MP 1.399/2026. Leia mais em https://www.contabeis.com.br/noticias/81678/imposto-seletivo-camara-incorpora-regras-para-2027/",
-      "novo": true
+      "resumo": "Projeto inclui alíquotas e regras do Imposto Seletivo previstas na MP 1.399/2026. Leia mais em https://www.contabeis.com.br/noticias/81678/imposto-seletivo-camara-incorpora-regras-para-2027/"
     },
     {
       "data": "10/12/2026",
       "titulo": "NF-e: versão 1.61 altera 11 regras de validação",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81676/nf-e-versao-1-61-altera-11-regras-de-validacao/",
-      "resumo": "A versão 1.61 da Nota Técnica 2025.002 altera 11 regras de validação da NF-e, com mudanças em ICMS , CBS , crédito presumido e combustíveis. Leia mais em https://www.contabeis.com.br/noticias/81676/nf-e-versao-1-61-altera-11-regras-de-validacao/",
-      "novo": true
+      "resumo": "A versão 1.61 da Nota Técnica 2025.002 altera 11 regras de validação da NF-e, com mudanças em ICMS , CBS , crédito presumido e combustíveis. Leia mais em https://www.contabeis.com.br/noticias/81676/nf-e-versao-1-61-altera-11-regras-de-validacao/"
     },
     {
       "data": "10/12/2026",
       "titulo": "CBS terá referência de 10,5% e alíquota-padrão de 10,4% em 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81673/cbs-tera-referencia-de-10-5-e-aliquota-padrao-de-10-4-em-2027/",
-      "resumo": "Senado aprovou resolução que fixa a alíquota de referência da CBS . Percentual efetivo será reduzido em 0,1 ponto para compensar o início do IBS . Leia mais em https://www.contabeis.com.br/noticias/81673/cbs-tera-referencia-de-10-5-e-aliquota-padrao-de-10-4-em-2027/",
-      "novo": true
+      "resumo": "Senado aprovou resolução que fixa a alíquota de referência da CBS . Percentual efetivo será reduzido em 0,1 ponto para compensar o início do IBS . Leia mais em https://www.contabeis.com.br/noticias/81673/cbs-tera-referencia-de-10-5-e-aliquota-padrao-de-10-4-em-2027/"
     },
     {
-      "data": "09/12/2026",
-      "titulo": "CFC Inspira 2026: sete projetos são premiados por transformar ideias em soluções institucionais",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/cfc-inspira-2026-sete-projetos-sao-premiados-por-transformar-ideias-em-solucoes-institucionais/",
-      "resumo": "A criatividade, o talento e o compromisso dos empregados com a inovação institucional estiveram em destaque na cerimônia de entrega do Prêmio CFC Inspira 2026, realizada na tarde desta quarta-feira (9), no Plenário do Conselho Federal de Contabilidade (CFC), em Brasília (DF). A iniciativa reconheceu projetos desenvolvidos por empregados da entidade que contribuem para a moderni"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "Joaquim Bezerra destaca desafios da Reforma Tributária em entrevista à Record",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/joaquim-bezerra-destaca-desafios-da-reforma-tributaria-em-entrevista-a-record/",
-      "resumo": "O presidente do Conselho Federal de Contabilidade (CFC), Joaquim Bezerra, participou do podcast Mercado em Movimento, da Record, em entrevista dedicada aos impactos da Reforma Tributária na economia brasileira, nos preços e no poder de compra da população. Durante a conversa, o presidente destacou a dimensão histórica da mudança, os desafios para sua implementação, a importânci"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "Relatório aprovado no Senado reduz alíquota da CBS e contempla contribuições do CFC",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/relatorio-aprovado-no-senado-reduz-aliquota-da-cbs-e-contempla-contribuicoes-do-cfc/",
-      "resumo": "Parecer estabelece alíquota de referência de 10,5% para 2027 e acolhe demandas relacionadas à transparência dos cálculos e ao acompanhamento da arrecadação As contribuições técnicas do Conselho Federal de Contabilidade (CFC) para a definição da alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) encontram respaldo no relatório do senador Eduardo Braga (MDB"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "Prêmio CFC Inspira reconhece talentos e valoriza iniciativas que transformam a gestão institucional",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/premio-cfc-inspira-reconhece-talentos-e-valoriza-iniciativas-que-transformam-a-gestao-institucional/",
-      "resumo": "Com oito projetos inscritos e sete finalistas, iniciativa estimula a inovação, a eficiência operacional e o compartilhamento de boas práticas no Sistema CFC/CRCs A capacidade de identificar desafios, desenvolver soluções e transformar rotinas de trabalho em oportunidades de inovação está no centro do Prêmio CFC Inspira 2026. Hoje (9), o CFC realiza a cerimônia de premiação das "
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "Lei altera cálculo do ITR para imóveis rurais atingidos por calamidade pública",
+      "data": "10/12/2026",
+      "titulo": "Senado aprova alíquota de 10,5% para a CBS",
       "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica/",
-      "resumo": "Imóveis rurais localizados em áreas atingidas por calamidade pública que frustre safras ou destrua pastagens poderão ter essas áreas consideradas efetivamente utilizadas para efeitos de cálculo do Imposto sobre a Propriedade Territorial Rural (ITR). A medida está na Lei 15.574/26, sancionada pelo presidente Luiz Inácio Lula da Silva e publicada no Diário Oficial da União […]",
-      "novo": true
+      "url": "https://fenacon.org.br/noticias/senado-aprova-aliquota-de-105-da-cbs-para-2027/",
+      "resumo": "A alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 2027 será de 10,5%. O índice foi aprovado pelo Senado nesta quarta-feira (9) e fica 0,8 ponto percentual abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU) para preservar a carga tributária federal sobre o consumo. O texto segue para promulgação. […]"
     },
     {
-      "data": "09/12/2026",
-      "titulo": "Governança corporativa: 7 práticas para preparar empresas",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81643/governanca-corporativa-7-praticas-para-preparar-empresas/",
-      "resumo": "Foto: Vitaly Gariev / Unsplash · Licença Unsplash Veja como a governança corporativa pode organizar a gestão, reduzir riscos e preparar empresas para crescer, atrair investimentos ou negociar um MA. Leia mais em https://www.contabeis.com.br/noticias/81643/governanca-corporativa-7-praticas-para-preparar-empresas/"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "Reforma tributária pode reduzir crimes ligados ao ICMS",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81639/reforma-tributaria-pode-reduzir-crimes-ligados-ao-icms/",
-      "resumo": "Foto: Bermix Studio / Unsplash · Licença Unsplash Casos de suspeita de crimes tributários em Mato Grosso levantam dúvidas sobre o não recolhimento do ICMS e os efeitos da reforma tributária . Leia mais em https://www.contabeis.com.br/noticias/81639/reforma-tributaria-pode-reduzir-crimes-ligados-ao-icms/"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "NF-e na Reforma Tributária: mudanças em 3 etapas",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81652/nf-e-na-reforma-tributaria-mudancas-em-3-etapas/",
-      "resumo": "Validações da NF-e na Reforma Tributária serão atualizadas a partir de dezembro de 2026. Veja as etapas e os testes recomendados para empresas. Leia mais em https://www.contabeis.com.br/noticias/81652/nf-e-na-reforma-tributaria-mudancas-em-3-etapas/"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "Assédio nas empresas exige investigação e preparo",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81641/assedio-nas-empresas-exige-investigacao-e-preparo/",
-      "resumo": "Levantamentos mostram lacunas na investigação de assédio nas empresas e destacam a importância de canais seguros, capacitação e medidas preventivas. Leia mais em https://www.contabeis.com.br/noticias/81641/assedio-nas-empresas-exige-investigacao-e-preparo/"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "Recesso de fim de ano pode ser descontado das férias?",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81656/recesso-de-fim-de-ano-pode-ser-descontado-das-ferias/",
-      "resumo": "Entenda quando a empresa pode descontar dias de descanso do saldo de férias e quais regras se aplicam ao recesso e às férias coletivas. Leia mais em https://www.contabeis.com.br/noticias/81656/recesso-de-fim-de-ano-pode-ser-descontado-das-ferias/"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "Congresso negocia corte de R$ 10,8 bi em emendas para 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81634/congresso-negocia-corte-de-r-10-8-bi-em-emendas-para-2027/",
-      "resumo": "Pacote de ajuste fiscal também prevê limite de despesas para os três Poderes e mudanças na tributação de bancos, big techs e pessoas físicas de alta renda. Leia mais em https://www.contabeis.com.br/noticias/81634/congresso-negocia-corte-de-r-10-8-bi-em-emendas-para-2027/"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "Empresas poderão deduzir até 5% do IR ao capacitar jovens",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81631/empresas-poderao-deduzir-ate-5-do-ir-ao-capacitar-jovens/",
-      "resumo": "Projeto aprovado no Senado prevê incentivo fiscal para empresas do lucro real que oferecerem cursos de tecnologia a empregados de 18 a 29 anos. Leia mais em https://www.contabeis.com.br/noticias/81631/empresas-poderao-deduzir-ate-5-do-ir-ao-capacitar-jovens/"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "Relator da CBS propõe alíquota de 10,5% ao Senado",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81651/relator-da-cbs-propoe-aliquota-de-10-5-ao-senado/",
-      "resumo": "Relator da CBS no Senado vai propor alíquota de 10,5%. Congresso tem até 15 de dezembro para definir o percentual, ou valerá o cálculo de 11,3% do TCU. Leia mais em https://www.contabeis.com.br/noticias/81651/relator-da-cbs-propoe-aliquota-de-10-5-ao-senado/"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "Receita prepara ato sobre créditos de PIS e Cofins na CBS",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81629/receita-prepara-ato-sobre-creditos-de-pis-e-cofins-na-cbs/",
-      "resumo": "Medida deve disciplinar a migração dos créditos acumulados para a CBS e reduzir impactos no caixa das empresas durante a transição tributária. Leia mais em https://www.contabeis.com.br/noticias/81629/receita-prepara-ato-sobre-creditos-de-pis-e-cofins-na-cbs/"
-    },
-    {
-      "data": "09/12/2026",
-      "titulo": "NFS-e: tomador pode emitir nota de serviço importado em ambiente nacional",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81626/nfs-e-tomador-pode-emitir-nota-de-servico-importado-em-ambiente-nacional/",
-      "resumo": "Emissão de NFS-e pelo tomador ou intermediário na importação de serviços já está disponível; confira regras municipais e cuidados no preenchimento. Leia mais em https://www.contabeis.com.br/noticias/81626/nfs-e-tomador-pode-emitir-nota-de-servico-importado-em-ambiente-nacional/"
+      "data": "10/12/2026",
+      "titulo": "Sebrae se despede de Bruno Quick, protagonista de políticas públicas em prol dos empreendedores brasileiros",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/sebrae-se-despede-de-bruno-quick-protagonista-de-politicas-publicas-em-prol-dos-empreendedores-brasileiros/",
+      "resumo": "Diretor técnico do Sebrae faleceu nesta quarta-feira (9), em decorrência do agravamento de quadro de câncer. Informações sobre o sepultamento serão divulgadas em breve Por Décio Lima, presidente do Sebrae O Sebrae lamenta profundamente a morte, aos 65 anos, de Bruno Quick, diretor técnico da instituição e um dos mais importantes formuladores de políticas públicas […]"
     }
   ],
   "nts_criticas_lucro_real": [
