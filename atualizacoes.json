@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-11T22:18:27-03:00",
+  "gerado_em": "2026-12-14T10:15:02-03:00",
   "versao": "2.0",
-  "revisao_radar": "11 dez/2026",
+  "revisao_radar": "14 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-11T22:18:19-03:00"
+        "verificado_em": "2026-12-14T10:14:55-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-11T22:18:20-03:00"
+        "verificado_em": "2026-12-14T10:14:56-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-11T22:18:21-03:00"
+        "verificado_em": "2026-12-14T10:14:56-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-11T22:18:23-03:00"
+        "verificado_em": "2026-12-14T10:14:58-03:00"
       }
     ]
   },
@@ -92,12 +92,163 @@
   "novas_normas": [],
   "noticias": [
     {
+      "data": "14/12/2026",
+      "titulo": "Cruzeiro da Reforma Tributária do Sescon GF reúne profissionais de todo o Brasil em imersão de conhecimento e networking",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/cruzeiro-da-reforma-tributaria-do-sescon-gf-reune-profissionais-de-todo-o-brasil-em-imersao-de-conhecimento-e-networking/",
+      "resumo": "Realizado a bordo do Navio Costa Diadema, encontro reuniu empresários contábeis, especialistas e representantes de entidades de diferentes estados para discutir os impactos da Reforma Tributária e os caminhos para preparar o setor Entre os dias 5 e 9 de dezembro de 2026, o SESCON Grande Florianópolis promoveu uma experiência diferente para discutir uma das […]",
+      "novo": true
+    },
+    {
+      "data": "14/12/2026",
+      "titulo": "Receita Federal fecha Ambiente Beta da CBS a partir desta segunda-feira (14)",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-fecha-ambiente-beta-da-cbs-a-partir-desta-segunda-feira-14/",
+      "resumo": "Medida prepara os sistemas da Reforma Tributária do Consumo para a entrada em operação em 2027; Ambiente de Produção Restrita – Piloto continua disponível para testes Por Comunicação Fenacon A Receita Federal inicia nesta segunda-feira, 14 de dezembro de 2026, o fechamento do Ambiente de Produção Beta da Contribuição sobre Bens e Serviços (CBS). A […]",
+      "novo": true
+    },
+    {
+      "data": "14/12/2026",
+      "titulo": "Liberadas novas APIs para Apuração de CBS",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/liberadas-novas-apis-para-apuracao-de-cbs/",
+      "resumo": "Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas A Receita Federal liberou o acesso às novas APIs da apuração assistida da Contribuição de Bens e Serviços (CBS). As soluções de interoperabilidade estão disponíveis para interação com dados dos ambientes de produção restrita e produção beta […]",
+      "novo": true
+    },
+    {
+      "data": "14/12/2026",
+      "titulo": "EFD ICMS/IPI: versão 3.2.5 atualiza regras de escrituração",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/",
+      "resumo": "Nova versão do Guia Prático altera orientações sobre a Reforma Tributária e atualiza o preenchimento e a validação dos registros C100, C190 e E310. Leia mais em https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/",
+      "novo": true
+    },
+    {
+      "data": "14/12/2026",
+      "titulo": "IPI continua em produtos do Seletivo até fevereiro",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81762/ipi-continua-em-produtos-do-seletivo-ate-fevereiro/",
+      "resumo": "Câmara aprova PEC que mantém o IPI até 2 de fevereiro de 2027, quando começa a cobrança do Seletivo. Leia mais em https://www.contabeis.com.br/noticias/81762/ipi-continua-em-produtos-do-seletivo-ate-fevereiro/",
+      "novo": true
+    },
+    {
+      "data": "14/12/2026",
+      "titulo": "CBS: Receita libera APIs para emitir DARF e consultar dados",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81756/cbs-receita-libera-apis-para-emitir-darf-e-consultar-dados/",
+      "resumo": "Receita libera APIs da CBS para emitir DARF e consultar débitos, créditos, pagamentos e recolhimentos. Veja os serviços disponíveis para testes. Leia mais em https://www.contabeis.com.br/noticias/81756/cbs-receita-libera-apis-para-emitir-darf-e-consultar-dados/",
+      "novo": true
+    },
+    {
+      "data": "14/12/2026",
+      "titulo": "Receita desativa Ambiente Beta da CBS a partir de hoje (14)",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81755/receita-desativa-ambiente-beta-da-cbs-a-partir-de-hoje-14/",
+      "resumo": "Foto: Vitaly Gariev / Unsplash · Licença Unsplash A Receita Federal desativa o Ambiente Beta da CBS a partir desta segunda-feira (14) para preparar os sistemas da Reforma Tributária para 2027. Leia mais em https://www.contabeis.com.br/noticias/81755/receita-desativa-ambiente-beta-da-cbs-a-partir-de-hoje-14/",
+      "novo": true
+    },
+    {
+      "data": "14/12/2026",
+      "titulo": "A Receita vai calcular a CBS da sua empresa",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81697/a-receita-vai-calcular-a-cbs-da-sua-empresa/",
+      "resumo": "Veja como baixar a apuração da CBS em Excel, conferir dados com o ERP e identificar divergências antes do prazo de ajuste. Leia mais em https://www.contabeis.com.br/noticias/81697/a-receita-vai-calcular-a-cbs-da-sua-empresa/",
+      "novo": true
+    },
+    {
+      "data": "13/12/2026",
+      "titulo": "CTPP aprova mudanças em normas de segurança e saúde no trabalho",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/ctpp-aprova-mudancas-em-normas-de-seguranca-e-saude-no-trabalho/",
+      "resumo": "Alterações abrangem atividades de limpeza urbana e construção civil, ampliam prazo para adequação de máquinas e definem prioridades normativas para 2027 e 2028 A Comissão Tripartite Paritária Permanente (CTPP), fórum do Governo Federal vinculado ao Ministério do Trabalho e Emprego (MTE), aprovou, na quarta-feira (9), alterações técnicas nas Normas Regulamentadoras (NRs) nº 18 e",
+      "novo": true
+    },
+    {
+      "data": "12/12/2026",
+      "titulo": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/",
+      "resumo": "Foto: FIN / Unsplash · Licença Unsplash Veja como conferir a nota fiscal , identificar retenções, calcular o valor líquido e organizar os prazos de pagamento de prestadores de serviços PJ. Leia mais em https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/",
+      "novo": true
+    },
+    {
+      "data": "12/12/2026",
+      "titulo": "Reforma tributária: menos de 12% das empresas concluíram a análise de impacto financeiro",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
+      "resumo": "Estudos apontam avanços e desafios na preparação para a Reforma Tributária , com contratos, créditos e sistemas entre as prioridades. Leia mais em https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/",
+      "novo": true
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "Celebração dos 80 anos do Sistema CFC/CRCs reúne lideranças e homenageia personalidades da contabilidade brasileira",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/celebracao-dos-80-anos-do-sistema-cfc-crcs-reune-liderancas-e-homenageia-personalidades-da-contabilidade-brasileira/",
+      "resumo": "O reconhecimento de personalidades que contribuíram para o fortalecimento da contabilidade brasileira e a valorização da trajetória das entidades contábeis nacionais marcaram a cerimônia comemorativa dos 80 anos do Sistema CFC/CRCs, realizada na noite desta quinta-feira (10), em Brasília (DF). Promovida pelo Conselho Federal de Contabilidade (CFC), a celebração reuniu autoridad",
+      "novo": true
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "Split payment: prepare sistemas e capital de giro",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro/",
+      "resumo": "O split payment poderá ser usado de forma opcional em 2027. Veja como antecipar ajustes de sistemas, simulações e decisões sobre capital de giro. Leia mais em https://www.contabeis.com.br/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro/"
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "Dirbi 2027 terá 38 novos itens a partir de janeiro",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
+      "resumo": "Dirbi 2027 terá 38 novos itens obrigatórios, incluindo incentivos regionais, benefícios à inovação e regimes especiais adaptados à CBS . Leia mais em https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/"
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "MS dispensa multa por EFD atrasada entregue até 15 de dezembro",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81733/ms-dispensa-multa-por-efd-atrasada-entregue-ate-15-de-dezembro/",
+      "resumo": "Refis 2026 de Mato Grosso do Sul permite regularizar EFD e outras obrigações fiscais sem multa por atraso, conforme condições do decreto. Leia mais em https://www.contabeis.com.br/noticias/81733/ms-dispensa-multa-por-efd-atrasada-entregue-ate-15-de-dezembro/"
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "SEFAZ/SP faz manutenção na NF-e nesta sexta (11)",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81727/sefaz-sp-faz-manutencao-na-nf-e-nesta-sexta-11/",
+      "resumo": "Parada pode causar instabilidades na emissão de NF-e; SVC-AN será alternativa durante a indisponibilidade. Leia mais em https://www.contabeis.com.br/noticias/81727/sefaz-sp-faz-manutencao-na-nf-e-nesta-sexta-11/"
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "NF-e: Confaz atualiza regra para corrigir erros na entrega",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81730/nf-e-confaz-atualiza-regra-para-corrigir-erros-na-entrega/",
+      "resumo": "Ajuste SINIEF 42/2026 altera procedimento de correção de NF-e identificada na entrega e mantém prazo de 168 horas. Leia mais em https://www.contabeis.com.br/noticias/81730/nf-e-confaz-atualiza-regra-para-corrigir-erros-na-entrega/"
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "NF-e no lugar da NFC-e terá limite de R$ 200 mil",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
+      "resumo": "Ajuste SINIEF 41/2026 regulamenta o DANFE Simplificado Tipo 2 para operações abaixo de R$ 200 mil e prevê cancelamento por substituição. Leia mais em https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/"
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "CBS em 2027: CNS pede ao STF respeito à noventena",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
+      "resumo": "CNS pede prazo de 90 dias após a publicação da norma que fixa a alíquota da CBS . Entenda a discussão constitucional e o que depende de decisão do STF. Leia mais em https://www.contabeis.com.br/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/"
+    },
+    {
+      "data": "11/12/2026",
+      "titulo": "ANP terá acesso a notas fiscais de empresas reguladas",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/",
+      "resumo": "Lei Complementar 241/2026 condiciona autorizações ao compartilhamento de NF-e, NFC-e e CT-e e prevê cruzamento de dados fiscais. Leia mais em https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/"
+    },
+    {
       "data": "11/12/2026",
       "titulo": "Fenacon acompanha mobilização no Senado pela votação do PLP 45/2026",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/fenacon-acompanha-mobilizacao-no-senado-pela-votacao-do-plp-45-2026/",
-      "resumo": "O vice-presidente da Região Sudeste da Fenacon, Ricardo Monello, participou, na última quarta-feira (9), de agenda do Fórum Nacional de Instituições Filantrópicas (FONIF) no Senado Federal, em Brasília. A comitiva, liderada pelo presidente do Fórum, Custódio Pereira, esteve com o senador Izalci Lucas, autor do projeto, para levar ao presidente da Casa, senador Davi Alcolumbre, ",
-      "novo": true
+      "resumo": "O vice-presidente da Região Sudeste da Fenacon, Ricardo Monello, participou, na última quarta-feira (9), de agenda do Fórum Nacional de Instituições Filantrópicas (FONIF) no Senado Federal, em Brasília. A comitiva, liderada pelo presidente do Fórum, Custódio Pereira, esteve com o senador Izalci Lucas, autor do projeto, para levar ao presidente da Casa, senador Davi Alcolumbre, "
     },
     {
       "data": "11/12/2026",
@@ -126,157 +277,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao/",
       "resumo": "Deputados aprovaram emenda do Senado sobre tributação, em alguns casos, de Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas Agroindustriais (Fiagro) A Câmara dos Deputados concluiu a votação, na madrugada desta sexta-feira (11), do projeto de lei do ajuste fiscal que, entre outros pontos, taxa grandes empresas de tecnologia da informação "
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "Reforma Tributária pelo Brasil realiza edição no Amapá",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/reforma-tributaria-pelo-brasil-realiza-edicao-no-amapa/",
-      "resumo": "Encontro promovido pela Fenacon e pelo CFC levou capacitação técnica a profissionais da contabilidade, empresários e lideranças, com foco nos impactos práticos do novo sistema tributário O Amapá recebeu, na última sexta-feira (4), mais uma edição do Seminário Reforma Tributária pelo Brasil, iniciativa da Fenacon e do Conselho Federal de Contabilidade (CFC), realizada em parceri"
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "Split payment: prepare sistemas e capital de giro",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro/",
-      "resumo": "O split payment poderá ser usado de forma opcional em 2027. Veja como antecipar ajustes de sistemas, simulações e decisões sobre capital de giro. Leia mais em https://www.contabeis.com.br/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro/",
-      "novo": true
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "Dirbi 2027 terá 38 novos itens a partir de janeiro",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
-      "resumo": "Dirbi 2027 terá 38 novos itens obrigatórios, incluindo incentivos regionais, benefícios à inovação e regimes especiais adaptados à CBS . Leia mais em https://www.contabeis.com.br/noticias/81735/dirbi-2027-tera-38-novos-itens-a-partir-de-janeiro/",
-      "novo": true
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "MS dispensa multa por EFD atrasada entregue até 15 de dezembro",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81733/ms-dispensa-multa-por-efd-atrasada-entregue-ate-15-de-dezembro/",
-      "resumo": "Refis 2026 de Mato Grosso do Sul permite regularizar EFD e outras obrigações fiscais sem multa por atraso, conforme condições do decreto. Leia mais em https://www.contabeis.com.br/noticias/81733/ms-dispensa-multa-por-efd-atrasada-entregue-ate-15-de-dezembro/",
-      "novo": true
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "SEFAZ/SP faz manutenção na NF-e nesta sexta (11)",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81727/sefaz-sp-faz-manutencao-na-nf-e-nesta-sexta-11/",
-      "resumo": "Parada pode causar instabilidades na emissão de NF-e; SVC-AN será alternativa durante a indisponibilidade. Leia mais em https://www.contabeis.com.br/noticias/81727/sefaz-sp-faz-manutencao-na-nf-e-nesta-sexta-11/",
-      "novo": true
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "NF-e: Confaz atualiza regra para corrigir erros na entrega",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81730/nf-e-confaz-atualiza-regra-para-corrigir-erros-na-entrega/",
-      "resumo": "Ajuste SINIEF 42/2026 altera procedimento de correção de NF-e identificada na entrega e mantém prazo de 168 horas. Leia mais em https://www.contabeis.com.br/noticias/81730/nf-e-confaz-atualiza-regra-para-corrigir-erros-na-entrega/",
-      "novo": true
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "NF-e no lugar da NFC-e terá limite de R$ 200 mil",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
-      "resumo": "Ajuste SINIEF 41/2026 regulamenta o DANFE Simplificado Tipo 2 para operações abaixo de R$ 200 mil e prevê cancelamento por substituição. Leia mais em https://www.contabeis.com.br/noticias/81723/nf-e-no-lugar-da-nfc-e-tera-limite-de-r-200-mil/",
-      "novo": true
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "CBS em 2027: CNS pede ao STF respeito à noventena",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
-      "resumo": "CNS pede prazo de 90 dias após a publicação da norma que fixa a alíquota da CBS . Entenda a discussão constitucional e o que depende de decisão do STF. Leia mais em https://www.contabeis.com.br/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
-      "novo": true
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "ANP terá acesso a notas fiscais de empresas reguladas",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/",
-      "resumo": "Lei Complementar 241/2026 condiciona autorizações ao compartilhamento de NF-e, NFC-e e CT-e e prevê cruzamento de dados fiscais. Leia mais em https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/",
-      "novo": true
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "CBS em 2028: TCU homologa metodologia da alíquota",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81715/cbs-em-2028-tcu-homologa-metodologia-da-aliquota/",
-      "resumo": "TCU homologa metodologia da CBS para 2028 e do redutor de compras públicas. Cálculo será realizado em 2027; percentual será fixado pelo Senado. Leia mais em https://www.contabeis.com.br/noticias/81715/cbs-em-2028-tcu-homologa-metodologia-da-aliquota/",
-      "novo": true
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "NFS-e: nova versão da NT 008 prevê DANFSe especial",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81714/nfs-e-nova-versao-da-nt-008-preve-danfse-especial/",
-      "resumo": "Atualização técnica deve disciplinar o DANFSe para novos fatos geradores da NFS-e, incluindo operações de locação e condomínio. Leia mais em https://www.contabeis.com.br/noticias/81714/nfs-e-nova-versao-da-nt-008-preve-danfse-especial/",
-      "novo": true
-    },
-    {
-      "data": "11/12/2026",
-      "titulo": "DeRE aceita novos códigos de tributação da Tabela 11",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81713/dere-aceita-novos-codigos-de-tributacao-da-tabela-11/",
-      "resumo": "DeRE passa a aceitar códigos das versões 1.3.0 e 1.4.0; veja os prazos e cuidados na migração. Leia mais em https://www.contabeis.com.br/noticias/81713/dere-aceita-novos-codigos-de-tributacao-da-tabela-11/",
-      "novo": true
-    },
-    {
-      "data": "10/12/2026",
-      "titulo": "Senado aprova Cide-Digital, IRRF sobre LCI e LCA e alta de CSLL para bancos; texto volta à Câmara",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/senado-aprova-cide-digital-irrf-sobre-lci-e-lca-e-alta-de-csll-para-bancos-texto-volta-a-camara/",
-      "resumo": "Por Enzo Bernardes, de Brasília O Senado aprovou nesta 5ª feira (10.dez.2026) o projeto de lei (PL 6.155 de 2026) […] O post Senado aprova Cide-Digital, IRRF sobre LCI e LCA e alta de CSLL para bancos; texto volta à Câmara apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "10/12/2026",
-      "titulo": "Empresas já renegociam contratos com a entrada da CBS",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/tax-capital/empresas-ja-renegociam-contratos-com-a-entrada-da-cbs/",
-      "resumo": "Por Leonardo Alexandre, de São Paulo Empresas já renegociam contratos com fornecedores por causa da entrada da CBS (Contribuição sobre […] O post Empresas já renegociam contratos com a entrada da CBS apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "10/12/2026",
-      "titulo": "Senado preserva utilização de créditos de PIS e Cofins para compensar débitos da CBS",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/iva/senado-preserva-utilizacao-de-creditos-de-pis-e-cofins-para-compensar-debitos-da-cbs/",
-      "resumo": "Por Enzo Bernardes, de Brasília A proposta de emenda à Constituição (PEC 26 de 2026) aprovada nesta 5ª feira (10.dez.2026) […] O post Senado preserva utilização de créditos de PIS e Cofins para compensar débitos da CBS apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "10/12/2026",
-      "titulo": "Karen Teruya é a nova sócia da área tributária do Demarest",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/karen-teruya-nova-socia-tributaria-demarest/",
-      "resumo": "Advogada começou como estagiária no escritório em 2011 e entra na sociedade em 1º.jan.2027. O Demarest promoveu outras 3 advogadas. O post Karen Teruya é a nova sócia da área tributária do Demarest apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "10/12/2026",
-      "titulo": "Janaína Castro é promovida a sócia da área tributária do Machado Meyer",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/janaina-castro-socia-tributaria-machado-meyer/",
-      "resumo": "Advogada atua em casos estratégicos no STF e no STJ, em Brasília. O escritório anunciou outros 4 novos sócios. O post Janaína Castro é promovida a sócia da área tributária do Machado Meyer apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "10/12/2026",
-      "titulo": "Adiar a reforma tributária por 1 ano tira R$ 65,46 bilhões da União, diz Receita ao STF",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/justica/receita-stf-adiamento-reforma-tributaria-65-bilhoes/",
-      "resumo": "Em notas enviadas ao ministro Dias Toffoli, o Fisco rebate as 12 omissões apontadas por CNA, CNC e CNT e lista os atos que ainda serão publicados em dezembro. O post Adiar a reforma tributária por 1 ano tira R$ 65,46 bilhões da União, diz Receita ao STF apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "10/12/2026",
-      "titulo": "Senado aprova PEC que mantém IPI nos produtos do Imposto Seletivo no início de 2027",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/senado-aprova-pec-que-mantem-ipi-nos-produtos-do-imposto-seletivo-no-inicio-de-2027/",
-      "resumo": "Por Gabriel Benevides, de Brasília O Senado Federal aprovou nesta 5ª feira (10.dez.2026) uma proposta de emenda à Constituição (PEC […] O post Senado aprova PEC que mantém IPI nos produtos do Imposto Seletivo no início de 2027 apareceu primeiro em Portal Reforma Tributária ."
-    },
-    {
-      "data": "10/12/2026",
-      "titulo": "Receita amplia Perguntas e Respostas do Adicional da CSLL com novas explicações",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/governo/receita-amplia-perguntas-e-respostas-do-adicional-da-csll-com-novas-explicacoes/",
-      "resumo": "Por Leonardo Alexandre A Receita Federal atualizou o Perguntas e Respostas do Adicional da CSLL (Contribuição Social sobre o Lucro […] O post Receita amplia Perguntas e Respostas do Adicional da CSLL com novas explicações apareceu primeiro em Portal Reforma Tributária ."
     }
   ],
   "nts_criticas_lucro_real": [
