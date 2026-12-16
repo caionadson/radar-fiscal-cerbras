@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-15T08:15:34-03:00",
+  "gerado_em": "2026-12-16T02:44:42-03:00",
   "versao": "2.0",
-  "revisao_radar": "15 dez/2026",
+  "revisao_radar": "16 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
-    "fontes_ok": 3,
+    "fontes_ok": 2,
     "fontes_total": 4,
     "monitoramento": [
       {
@@ -15,16 +15,16 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-15T08:15:27-03:00"
+        "verificado_em": "2026-12-16T02:43:39-03:00"
       },
       {
         "id": "rfb",
         "label": "Receita Federal — RTC",
         "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
-        "ok": true,
-        "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
-        "erro": null,
-        "verificado_em": "2026-12-15T08:15:28-03:00"
+        "ok": false,
+        "titulo_pagina": null,
+        "erro": "<urlopen error [Errno 101] Network is unreachable>",
+        "verificado_em": "2026-12-16T02:43:59-03:00"
       },
       {
         "id": "nfe",
@@ -32,8 +32,8 @@
         "url": "https://www.nfe.fazenda.gov.br",
         "ok": false,
         "titulo_pagina": null,
-        "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-15T08:15:29-03:00"
+        "erro": "<urlopen error timed out>",
+        "verificado_em": "2026-12-16T02:44:19-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-15T08:15:31-03:00"
+        "verificado_em": "2026-12-16T02:44:22-03:00"
       }
     ]
   },
@@ -92,44 +92,134 @@
   "novas_normas": [],
   "noticias": [
     {
+      "data": "16/12/2026",
+      "titulo": "Receita divulga documentação da nova API do PGDAS-D",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/receita-divulga-documentacao-da-nova-api-do-pgdas-d/",
+      "resumo": "Serviço estará disponível em 1º de fevereiro de 2027 para a entrega das declarações referentes a janeiro de 2027. Iniciativa contribui para a adaptação dos sistemas às mudanças introduzidas pela Reforma Tributária sobre o Consumo. A Receita Federal publicou, no portal Receita Integra, a documentação técnica da nova API do Programa Gerador do Documento de […]",
+      "novo": true
+    },
+    {
+      "data": "16/12/2026",
+      "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/",
+      "resumo": "O aviso MS1271 não afeta o cumprimento da obrigação, e a entrega dos eventos de novembro de 2026 segue no prazo, até 15/12/2026 O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, desde esta terça-feira (15/12), o retorno do Fechamento Mensal (D-9199) […]",
+      "novo": true
+    },
+    {
+      "data": "16/12/2026",
+      "titulo": "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai/",
+      "resumo": "CNI prevê cortes após aumento da retenção de recursos do Sistema S Uma mudança aprovada pelo Congresso Nacional no pacote de ajuste fiscal poderá eliminar 300 mil vagas gratuitas em cursos de curta duração do Serviço Nacional de Aprendizagem Industrial (Senai) a partir de 2027, informou nesta terça-feira (15) a Confederação Nacional da Indústria (CNI). […]",
+      "novo": true
+    },
+    {
+      "data": "15/12/2026",
+      "titulo": "Prazo para recursos contra o gabarito preliminar do 3º Exame de Suficiência de 2026 segue até quinta-feira (17)",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
+      "resumo": "Teve início, às 12h desta terça-feira (15), o período para interposição de recursos contra o gabarito preliminar da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de Contabilidade (CFC). Os candidatos que desejarem contestar as respostas das provas objetivas, aplicadas no último domingo (13), têm até as 12h desta quinta-feira (17), conforme o horário oficia",
+      "novo": true
+    },
+    {
+      "data": "15/12/2026",
+      "titulo": "SC divulga índices municipais do IBS para 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81826/sc-divulga-indices-municipais-do-ibs-para-2027/",
+      "resumo": "Portaria publica índices de participação dos municípios catarinenses na arrecadação do IBS . Leia mais em https://www.contabeis.com.br/noticias/81826/sc-divulga-indices-municipais-do-ibs-para-2027/",
+      "novo": true
+    },
+    {
+      "data": "15/12/2026",
+      "titulo": "CBS no delivery: taxa de aplicativo e gorjeta entram no cálculo?",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81805/cbs-no-delivery-taxa-de-aplicativo-e-gorjeta-entram-no-calculo/",
+      "resumo": "Veja quando a comissão do aplicativo e a gorjeta ficam fora da base da CBS e como tratar pedidos que incluem itens de regimes diferentes. Leia mais em https://www.contabeis.com.br/noticias/81805/cbs-no-delivery-taxa-de-aplicativo-e-gorjeta-entram-no-calculo/",
+      "novo": true
+    },
+    {
+      "data": "15/12/2026",
+      "titulo": "Receita regulamenta emissão da NFS-e e DPS por prestadores de serviço",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81803/receita-regulamenta-emissao-da-nfs-e-e-dps-por-prestadores-de-servico/",
+      "resumo": "Ato Conjunto nº 12/2026 estabelece regras para emissão da NFS-e, envio da DPS, uso do emissor nacional e cancelamento de notas. Leia mais em https://www.contabeis.com.br/noticias/81803/receita-regulamenta-emissao-da-nfs-e-e-dps-por-prestadores-de-servico/",
+      "novo": true
+    },
+    {
+      "data": "15/12/2026",
+      "titulo": "IBS e CBS: quando retificar ou cancelar a Duimp",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81799/ibs-e-cbs-quando-retificar-ou-cancelar-a-duimp/",
+      "resumo": "Ato da Receita Federal e do CGIBS define quais dados da Duimp podem ser corrigidos e quando o cancelamento é obrigatório ou vedado. Leia mais em https://www.contabeis.com.br/noticias/81799/ibs-e-cbs-quando-retificar-ou-cancelar-a-duimp/",
+      "novo": true
+    },
+    {
+      "data": "15/12/2026",
+      "titulo": "Reforma Tributária: ato reúne regras de 18 documentos fiscais",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81800/reforma-tributaria-ato-reune-regras-de-18-documentos-fiscais/",
+      "resumo": "Ato Conjunto RFB/CGIBS nº 12 detalha emissão, eventos e procedimentos de documentos fiscais eletrônicos e prevê transição para cancelamentos até 2028. Leia mais em https://www.contabeis.com.br/noticias/81800/reforma-tributaria-ato-reune-regras-de-18-documentos-fiscais/",
+      "novo": true
+    },
+    {
+      "data": "15/12/2026",
+      "titulo": "CBS: empresas poderão usar créditos de PIS e Cofins",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/",
+      "resumo": "Receita Federal regulamenta uso de saldos credores de PIS e Cofins para compensar débitos da CBS . Leia mais em https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/",
+      "novo": true
+    },
+    {
+      "data": "15/12/2026",
+      "titulo": "Cashback da CBS: Receita fixa teto de R$ 37 por documento",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81796/cashback-da-cbs-receita-fixa-teto-de-r-37-por-documento/",
+      "resumo": "Cashback da CBS começa em 2027 para famílias de baixa renda. Veja quem tem direito e como funciona a devolução nas contas de serviços essenciais. Leia mais em https://www.contabeis.com.br/noticias/81796/cashback-da-cbs-receita-fixa-teto-de-r-37-por-documento/",
+      "novo": true
+    },
+    {
       "data": "15/12/2026",
       "titulo": "Novas regras do IBS e da CBS ameaçam avanço de pequenas empresas no comércio exterior",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/novas-regras-do-ibs-e-da-cbs-ameacam-avanco-de-pequenas-empresas-no-comercio-exterior/",
-      "resumo": "Especialistas alertam para o aumento de multas, o fim da simplicidade nas exportações indiretas e a burocratização do drawback Por Silvia Pimentel A reforma tributária promete reestruturar as operações de comércio exterior no Brasil. Com a chegada do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS), empresas importadoras […]",
-      "novo": true
+      "resumo": "Especialistas alertam para o aumento de multas, o fim da simplicidade nas exportações indiretas e a burocratização do drawback Por Silvia Pimentel A reforma tributária promete reestruturar as operações de comércio exterior no Brasil. Com a chegada do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS), empresas importadoras […]"
     },
     {
       "data": "15/12/2026",
       "titulo": "Reforma Tributária: publicação detalha emissão e procedimentos de documentos fiscais eletrônicos",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/reforma-tributaria-publicacao-detalha-emissao-e-procedimentos-de-documentos-fiscais-eletronicos/",
-      "resumo": "Normativo consolida regras para 18 documentos, incluindo NF-e, NFC-e, NFS-e e CT-e, e prevê que novos prazos de cancelamento para nove modelos passem a valer em 2028 Por Comunicação Fenacon A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram o Ato Conjunto RFB/CGIBS nº 12, de 9 […]",
-      "novo": true
+      "resumo": "Normativo consolida regras para 18 documentos, incluindo NF-e, NFC-e, NFS-e e CT-e, e prevê que novos prazos de cancelamento para nove modelos passem a valer em 2028 Por Comunicação Fenacon A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram o Ato Conjunto RFB/CGIBS nº 12, de 9 […]"
     },
     {
       "data": "15/12/2026",
       "titulo": "Receita orienta sobre cashback para contas de luz, água, gás canalizado e telefonia",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/receita-orienta-sobre-cashback-para-contas-de-luz-agua-gas-canalizado-e-telefonia/",
-      "resumo": "Órgão divulga nota com orientações sobre incidência do cashback (devolução) de parte da Contribuição sobre Bens e Serviços (CBS) na forma de desconto sobre tarifas, em benefício do consumidor A Receita Federal divulgou nesta segunda-feira (14/12) um comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS). Confira abaixo: 1. ESCOPO 1.1. Este comunicado […]",
-      "novo": true
+      "resumo": "Órgão divulga nota com orientações sobre incidência do cashback (devolução) de parte da Contribuição sobre Bens e Serviços (CBS) na forma de desconto sobre tarifas, em benefício do consumidor A Receita Federal divulgou nesta segunda-feira (14/12) um comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS). Confira abaixo: 1. ESCOPO 1.1. Este comunicado […]"
     },
     {
       "data": "15/12/2026",
       "titulo": "Receita regulamenta uso de créditos de PIS e Cofins para compensar CBS",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/receita-regulamenta-uso-de-creditos-de-pis-e-cofins-para-compensar-cbs/",
-      "resumo": "Instrução normativa estabelece requisitos, prazos e procedimentos para o aproveitamento dos saldos credores remanescentes na transição para o novo modelo tributário A Receita Federal regulamentou a utilização de créditos remanescentes de PIS/Pasep e Cofins para compensação de débitos próprios da CBS – Contribuição Social sobre Bens e Serviços. A medida, prevista na IN RFB 2.355",
-      "novo": true
+      "resumo": "Instrução normativa estabelece requisitos, prazos e procedimentos para o aproveitamento dos saldos credores remanescentes na transição para o novo modelo tributário A Receita Federal regulamentou a utilização de créditos remanescentes de PIS/Pasep e Cofins para compensação de débitos próprios da CBS – Contribuição Social sobre Bens e Serviços. A medida, prevista na IN RFB 2.355"
     },
     {
       "data": "14/12/2026",
       "titulo": "Gabarito preliminar do 3º Exame de Suficiência de 2026 já está disponível",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-ja-esta-disponivel/",
-      "resumo": "Já estão disponíveis para consulta o gabarito preliminar e os cadernos de provas objetivas da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de Contabilidade (CFC). Os documentos foram publicados nesta segunda-feira (14) na página do exame no portal da Fundação Getulio Vargas (FGV), banca organizadora do certame. As provas foram aplicadas neste domingo (13)",
-      "novo": true
+      "resumo": "Já estão disponíveis para consulta o gabarito preliminar e os cadernos de provas objetivas da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de Contabilidade (CFC). Os documentos foram publicados nesta segunda-feira (14) na página do exame no portal da Fundação Getulio Vargas (FGV), banca organizadora do certame. As provas foram aplicadas neste domingo (13)"
+    },
+    {
+      "data": "14/12/2026",
+      "titulo": "Reforma Tributária exige modernização dos sistemas",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/",
+      "resumo": "A Reforma Tributária exige que empresas modernizem sistemas, integrem dados e automatizem processos para se preparar para a transição prevista para 2027. Leia mais em https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/"
     },
     {
       "data": "14/12/2026",
@@ -147,139 +237,45 @@
     },
     {
       "data": "14/12/2026",
-      "titulo": "Reforma Tributária exige modernização dos sistemas",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/",
-      "resumo": "A Reforma Tributária exige que empresas modernizem sistemas, integrem dados e automatizem processos para se preparar para a transição prevista para 2027. Leia mais em https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/",
-      "novo": true
-    },
-    {
-      "data": "14/12/2026",
       "titulo": "STJ afasta créditos de PIS/Cofins sobre insumos com alíquota zero",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81782/stj-afasta-creditos-de-pis-cofins-sobre-insumos-com-aliquota-zero/",
-      "resumo": "Primeira Seção decidiu que empresas não podem aproveitar créditos sobre insumos adquiridos sem incidência das contribuições, mesmo com saída tributada. Leia mais em https://www.contabeis.com.br/noticias/81782/stj-afasta-creditos-de-pis-cofins-sobre-insumos-com-aliquota-zero/",
-      "novo": true
+      "resumo": "Primeira Seção decidiu que empresas não podem aproveitar créditos sobre insumos adquiridos sem incidência das contribuições, mesmo com saída tributada. Leia mais em https://www.contabeis.com.br/noticias/81782/stj-afasta-creditos-de-pis-cofins-sobre-insumos-com-aliquota-zero/"
     },
     {
       "data": "14/12/2026",
       "titulo": "NF-e de crédito: quando o adquirente precisa registrar o aceite",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81779/nf-e-de-credito-quando-o-adquirente-precisa-registrar-o-aceite/",
-      "resumo": "Evento 211128 condiciona o crédito do fornecedor quando a correção reduz IBS e CBS de operação que gerou crédito ao adquirente. Leia mais em https://www.contabeis.com.br/noticias/81779/nf-e-de-credito-quando-o-adquirente-precisa-registrar-o-aceite/",
-      "novo": true
+      "resumo": "Evento 211128 condiciona o crédito do fornecedor quando a correção reduz IBS e CBS de operação que gerou crédito ao adquirente. Leia mais em https://www.contabeis.com.br/noticias/81779/nf-e-de-credito-quando-o-adquirente-precisa-registrar-o-aceite/"
     },
     {
       "data": "14/12/2026",
       "titulo": "Nota do produtor rural terá regras de transição até 2027 e 2028",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
-      "resumo": "Ato Conjunto RFB/CGIBS 12/2026 prevê prazo para emissão consolidada de notas e dispensas específicas de NF-e até 2028. Leia mais em https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/",
-      "novo": true
+      "resumo": "Ato Conjunto RFB/CGIBS 12/2026 prevê prazo para emissão consolidada de notas e dispensas específicas de NF-e até 2028. Leia mais em https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/"
     },
     {
       "data": "14/12/2026",
       "titulo": "ICMS: veja o que muda com os Ajustes SINIEF",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81772/icms-veja-o-que-muda-com-os-ajustes-sinief/",
-      "resumo": "CONFAZ publica seis Ajustes SINIEF com mudanças em NF-e, NFC-e, NFCom e EFD- ICMS /IPI. Leia mais em https://www.contabeis.com.br/noticias/81772/icms-veja-o-que-muda-com-os-ajustes-sinief/",
-      "novo": true
+      "resumo": "CONFAZ publica seis Ajustes SINIEF com mudanças em NF-e, NFC-e, NFCom e EFD- ICMS /IPI. Leia mais em https://www.contabeis.com.br/noticias/81772/icms-veja-o-que-muda-com-os-ajustes-sinief/"
     },
     {
       "data": "14/12/2026",
       "titulo": "EFD ICMS IPI: PVA 6.2.1 corrige falhas",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81771/efd-icms-ipi-pva-6-2-1-corrige-falhas/",
-      "resumo": "A Receita Federal disponibilizou o PVA 6.2.1 da EFD ICMS IPI, com correções na validação do IND_BENEFICIO e na visualização da NFGás. Leia mais em https://www.contabeis.com.br/noticias/81771/efd-icms-ipi-pva-6-2-1-corrige-falhas/",
-      "novo": true
+      "resumo": "A Receita Federal disponibilizou o PVA 6.2.1 da EFD ICMS IPI, com correções na validação do IND_BENEFICIO e na visualização da NFGás. Leia mais em https://www.contabeis.com.br/noticias/81771/efd-icms-ipi-pva-6-2-1-corrige-falhas/"
     },
     {
       "data": "14/12/2026",
       "titulo": "IBS e CBS: cancelamentos mudam só em 2028",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81768/ibs-e-cbs-cancelamentos-mudam-so-em-2028/",
-      "resumo": "Ato conjunto uniformiza regras fiscais, mas nove prazos de cancelamento só terão efeitos em 2028. Leia mais em https://www.contabeis.com.br/noticias/81768/ibs-e-cbs-cancelamentos-mudam-so-em-2028/",
-      "novo": true
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "NFC-e: quando informar CPF, CNPJ e endereço",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/",
-      "resumo": "Nova regra da NFC-e define quando informar CPF ou CNPJ do adquirente e o endereço do destinatário nas operações com IBS e CBS . Veja os casos. Leia mais em https://www.contabeis.com.br/noticias/81769/nfc-e-quando-informar-cpf-cnpj-e-endereco/",
-      "novo": true
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "EC 143 mantém créditos de PIS/Cofins para compensar CBS",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81765/ec-143-mantem-creditos-de-pis-cofins-para-compensar-cbs/",
-      "resumo": "Foto: Alan Martins / Unsplash · Licença Unsplash Emenda Constitucional 143 preserva compensação de créditos antigos com a CBS , mas prevê restrição a outras compensações cruzadas se houver gatilho fiscal. Leia mais em https://www.contabeis.com.br/noticias/81765/ec-143-mantem-creditos-de-pis-cofins-para-compensar-cbs/",
-      "novo": true
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "Créditos de PIS/Cofins poderão quitar CBS em 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
-      "resumo": "Receita cria pedido para empresas usarem créditos remanescentes de PIS / Cofins na compensação da CBS em 2027. Veja requisitos, prazo e procedimento. Leia mais em https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/",
-      "novo": true
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "EFD ICMS/IPI: versão 3.2.5 atualiza regras de escrituração",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/",
-      "resumo": "Nova versão do Guia Prático altera orientações sobre a Reforma Tributária e atualiza o preenchimento e a validação dos registros C100, C190 e E310. Leia mais em https://www.contabeis.com.br/noticias/81761/efd-icms-ipi-versao-3-2-5-atualiza-regras-de-escrituracao/"
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "IPI continua em produtos do Seletivo até fevereiro",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81762/ipi-continua-em-produtos-do-seletivo-ate-fevereiro/",
-      "resumo": "Câmara aprova PEC que mantém o IPI até 2 de fevereiro de 2027, quando começa a cobrança do Seletivo. Leia mais em https://www.contabeis.com.br/noticias/81762/ipi-continua-em-produtos-do-seletivo-ate-fevereiro/"
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "CBS: Receita libera APIs para emitir DARF e consultar dados",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81756/cbs-receita-libera-apis-para-emitir-darf-e-consultar-dados/",
-      "resumo": "Receita libera APIs da CBS para emitir DARF e consultar débitos, créditos, pagamentos e recolhimentos. Veja os serviços disponíveis para testes. Leia mais em https://www.contabeis.com.br/noticias/81756/cbs-receita-libera-apis-para-emitir-darf-e-consultar-dados/"
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "Receita desativa Ambiente Beta da CBS a partir de hoje (14)",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81755/receita-desativa-ambiente-beta-da-cbs-a-partir-de-hoje-14/",
-      "resumo": "Foto: Vitaly Gariev / Unsplash · Licença Unsplash A Receita Federal desativa o Ambiente Beta da CBS a partir desta segunda-feira (14) para preparar os sistemas da Reforma Tributária para 2027. Leia mais em https://www.contabeis.com.br/noticias/81755/receita-desativa-ambiente-beta-da-cbs-a-partir-de-hoje-14/"
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "Liberadas novas APIs para Apuração de CBS",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/liberadas-novas-apis-para-apuracao-de-cbs/",
-      "resumo": "Soluções para consulta de dados e emissão de DARF relativas a apuração de CBS já podem ser acessadas A Receita Federal liberou o acesso às novas APIs da apuração assistida da Contribuição de Bens e Serviços (CBS). As soluções de interoperabilidade estão disponíveis para interação com dados dos ambientes de produção restrita e produção beta […]"
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "A Receita vai calcular a CBS da sua empresa",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81697/a-receita-vai-calcular-a-cbs-da-sua-empresa/",
-      "resumo": "Veja como baixar a apuração da CBS em Excel, conferir dados com o ERP e identificar divergências antes do prazo de ajuste. Leia mais em https://www.contabeis.com.br/noticias/81697/a-receita-vai-calcular-a-cbs-da-sua-empresa/"
-    },
-    {
-      "data": "13/12/2026",
-      "titulo": "CTPP aprova mudanças em normas de segurança e saúde no trabalho",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/ctpp-aprova-mudancas-em-normas-de-seguranca-e-saude-no-trabalho/",
-      "resumo": "Alterações abrangem atividades de limpeza urbana e construção civil, ampliam prazo para adequação de máquinas e definem prioridades normativas para 2027 e 2028 A Comissão Tripartite Paritária Permanente (CTPP), fórum do Governo Federal vinculado ao Ministério do Trabalho e Emprego (MTE), aprovou, na quarta-feira (9), alterações técnicas nas Normas Regulamentadoras (NRs) nº 18 e"
-    },
-    {
-      "data": "12/12/2026",
-      "titulo": "Como pagar prestadores PJ: nota fiscal, impostos e prazos",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/",
-      "resumo": "Foto: FIN / Unsplash · Licença Unsplash Veja como conferir a nota fiscal , identificar retenções, calcular o valor líquido e organizar os prazos de pagamento de prestadores de serviços PJ. Leia mais em https://www.contabeis.com.br/noticias/81724/como-pagar-prestadores-pj-nota-fiscal-impostos-e-prazos/"
+      "resumo": "Ato conjunto uniformiza regras fiscais, mas nove prazos de cancelamento só terão efeitos em 2028. Leia mais em https://www.contabeis.com.br/noticias/81768/ibs-e-cbs-cancelamentos-mudam-so-em-2028/"
     }
   ],
   "nts_criticas_lucro_real": [
