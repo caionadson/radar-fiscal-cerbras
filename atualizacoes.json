@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T13:53:26-03:00",
+  "gerado_em": "2026-12-16T20:52:10-03:00",
   "versao": "2.0",
   "revisao_radar": "16 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-16T13:53:16-03:00"
+        "verificado_em": "2026-12-16T20:52:03-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-16T13:53:18-03:00"
+        "verificado_em": "2026-12-16T20:52:04-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-16T13:53:19-03:00"
+        "verificado_em": "2026-12-16T20:52:05-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-16T13:53:22-03:00"
+        "verificado_em": "2026-12-16T20:52:07-03:00"
       }
     ]
   },
@@ -96,8 +96,7 @@
       "titulo": "Redução da jornada de trabalho: Fenacon orienta sindicatos a iniciarem imediatamente negociações coletivas",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/reducao-da-jornada-de-trabalho-fenacon-orienta-sindicatos-a-iniciarem-imediatamente-negociacoes-coletivas/",
-      "resumo": "Com a redução da jornada semanal para 42 horas a partir de 16 de dezembro, Federação alerta para a necessidade de adequação das Convenções Coletivas de Trabalho e os riscos da omissão para a categoria empresarial A Fenacon encaminhou, nesta terça-feira (15/12), ofício aos sindicatos filiados ao Sistema Fenacon SESCAP/SESCON e Sinescontábil, orientando o início […]",
-      "novo": true
+      "resumo": "Com a redução da jornada semanal para 42 horas a partir de 16 de dezembro, Federação alerta para a necessidade de adequação das Convenções Coletivas de Trabalho e os riscos da omissão para a categoria empresarial A Fenacon encaminhou, nesta terça-feira (15/12), ofício aos sindicatos filiados ao Sistema Fenacon SESCAP/SESCON e Sinescontábil, orientando o início […]"
     },
     {
       "data": "16/12/2026",
@@ -115,35 +114,39 @@
     },
     {
       "data": "16/12/2026",
+      "titulo": "Passagens aéreas terão regra para IBS e CBS",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
+      "resumo": "Projeto define que alíquotas serão as da data de emissão do bilhete aéreo. Leia mais em https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
+      "novo": true
+    },
+    {
+      "data": "16/12/2026",
       "titulo": "DeRE: o que significam os zeros no retorno do fechamento",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/",
-      "resumo": "Aviso MS1271 e campos zerados no D-9199 da DeRE não indicam rejeição nem imposto zero. Veja como confirmar o fechamento pelo recibo. Leia mais em https://www.contabeis.com.br/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/",
-      "novo": true
+      "resumo": "Aviso MS1271 e campos zerados no D-9199 da DeRE não indicam rejeição nem imposto zero. Veja como confirmar o fechamento pelo recibo. Leia mais em https://www.contabeis.com.br/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/"
     },
     {
       "data": "16/12/2026",
       "titulo": "IBS e CBS: veja calendário de pagamento de 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81846/ibs-e-cbs-veja-calendario-de-pagamento-de-2027/",
-      "resumo": "Ato conjunto define prazos de recolhimento e pagamento estimado de IBS e CBS entre janeiro e outubro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81846/ibs-e-cbs-veja-calendario-de-pagamento-de-2027/",
-      "novo": true
+      "resumo": "Ato conjunto define prazos de recolhimento e pagamento estimado de IBS e CBS entre janeiro e outubro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81846/ibs-e-cbs-veja-calendario-de-pagamento-de-2027/"
     },
     {
       "data": "16/12/2026",
       "titulo": "IBS/CBS: índice provisório pode exigir ajuste em até 30 dias",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81842/ibs-cbs-indice-provisorio-pode-exigir-ajuste-em-ate-30-dias/",
-      "resumo": "Ato prevê documento fiscal de ajuste quando o IPCA oficial difere do índice provisório usado no IBS e na CBS . Prazo conta da divulgação pelo IBGE. Leia mais em https://www.contabeis.com.br/noticias/81842/ibs-cbs-indice-provisorio-pode-exigir-ajuste-em-ate-30-dias/",
-      "novo": true
+      "resumo": "Ato prevê documento fiscal de ajuste quando o IPCA oficial difere do índice provisório usado no IBS e na CBS . Prazo conta da divulgação pelo IBGE. Leia mais em https://www.contabeis.com.br/noticias/81842/ibs-cbs-indice-provisorio-pode-exigir-ajuste-em-ate-30-dias/"
     },
     {
       "data": "16/12/2026",
       "titulo": "DeRE: retorno do fechamento mensal passa por ajuste temporário",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/",
-      "resumo": "Receita Federal e CGIBS retiram temporariamente os totalizadores do retorno D-9199, mas mantêm o prazo de entrega dos eventos de novembro até 15 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/",
-      "novo": true
+      "resumo": "Receita Federal e CGIBS retiram temporariamente os totalizadores do retorno D-9199, mas mantêm o prazo de entrega dos eventos de novembro até 15 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/"
     },
     {
       "data": "16/12/2026",
@@ -263,13 +266,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-fecha-ambiente-beta-da-cbs-a-partir-desta-segunda-feira-14/",
       "resumo": "Medida prepara os sistemas da Reforma Tributária do Consumo para a entrada em operação em 2027; Ambiente de Produção Restrita – Piloto continua disponível para testes Por Comunicação Fenacon A Receita Federal inicia nesta segunda-feira, 14 de dezembro de 2026, o fechamento do Ambiente de Produção Beta da Contribuição sobre Bens e Serviços (CBS). A […]"
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "STJ afasta créditos de PIS/Cofins sobre insumos com alíquota zero",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81782/stj-afasta-creditos-de-pis-cofins-sobre-insumos-com-aliquota-zero/",
-      "resumo": "Primeira Seção decidiu que empresas não podem aproveitar créditos sobre insumos adquiridos sem incidência das contribuições, mesmo com saída tributada. Leia mais em https://www.contabeis.com.br/noticias/81782/stj-afasta-creditos-de-pis-cofins-sobre-insumos-com-aliquota-zero/"
     }
   ],
   "nts_criticas_lucro_real": [
