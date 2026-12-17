@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T09:40:09-03:00",
+  "gerado_em": "2026-12-17T15:52:42-03:00",
   "versao": "2.0",
   "revisao_radar": "17 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-17T09:40:02-03:00"
+        "verificado_em": "2026-12-17T15:52:33-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-17T09:40:03-03:00"
+        "verificado_em": "2026-12-17T15:52:34-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-17T09:40:04-03:00"
+        "verificado_em": "2026-12-17T15:52:35-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-17T09:40:06-03:00"
+        "verificado_em": "2026-12-17T15:52:38-03:00"
       }
     ]
   },
@@ -93,19 +93,25 @@
   "noticias": [
     {
       "data": "17/12/2026",
+      "titulo": "Destinação do Imposto de Renda pode transformar vidas sem custos adicionais para empresas",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
+      "resumo": "Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, contribuindo diretamente para projetos sociais se",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
       "titulo": "Ampliado o prazo para pagar CBS e IBS de janeiro a outubro de 2027",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/ampliado-o-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027/",
-      "resumo": "Regime transitório dá mais tempo para quitar o saldo definitivo dos novos tributos, e o contribuinte deve recolher um valor estimado no mês seguinte ao de cada apuração A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) criaram um regime transitório para o pagamento da Contribuição Social sobre Bens e […]",
-      "novo": true
+      "resumo": "Regime transitório dá mais tempo para quitar o saldo definitivo dos novos tributos, e o contribuinte deve recolher um valor estimado no mês seguinte ao de cada apuração A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) criaram um regime transitório para o pagamento da Contribuição Social sobre Bens e […]"
     },
     {
       "data": "17/12/2026",
       "titulo": "Senado aprova mudanças na regulamentação da Reforma Tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
-      "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas Por Comunicação Fenacon O Senado Federal aprovou, nesta quarta-feira (16), um conjunto de propostas que altera pontos da regulamentação da Reforma Tributária. As medidas a",
-      "novo": true
+      "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas Por Comunicação Fenacon O Senado Federal aprovou, nesta quarta-feira (16), um conjunto de propostas que altera pontos da regulamentação da Reforma Tributária. As medidas a"
     },
     {
       "data": "17/12/2026",
@@ -123,11 +129,50 @@
     },
     {
       "data": "17/12/2026",
+      "titulo": "Senado aprova direitos para trabalhadores de cozinhas industriais",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/",
+      "resumo": "Projeto prevê piso salarial, jornada e proteção à saúde para profissionais de refeições coletivas. Leia mais em https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "EFD-Contribuições: versão 6.2.1 do PGE corrige erro em SCP",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81894/efd-contribuicoes-versao-6-2-1-do-pge-corrige-erro-em-scp/",
+      "resumo": "A Receita Federal liberou o PGE 6.2.1 da EFD-Contribuições para corrigir falha na apuração de SCP. A versão anterior pode ser usada até 27 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81894/efd-contribuicoes-versao-6-2-1-do-pge-corrige-erro-em-scp/",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "Escala 5x2 pode mudar valores de VR, VA e VT?",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/",
+      "resumo": "Mudança na jornada não autoriza corte automático de benefícios; regras dependem da forma de concessão e de negociação coletiva. Leia mais em https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "STJ discute hoje (17) competência judicial para ações de IBS e CBS",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/",
+      "resumo": "Observatório do STJ se reúne nesta quinta (17), às 16h, para discutir competência judicial e prevenção de litígios sobre IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "Imposto Seletivo terá regras transitórias em fevereiro",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
+      "resumo": "Lei 15.588 define 2 de fevereiro de 2027 como início do regime gradual do Imposto Seletivo. Leia mais em https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
       "titulo": "CBS e IBS 2027: ato adia pagamento e exige antecipação",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/",
-      "resumo": "Ato Conjunto RFB/CGIBS nº 15/2026 amplia prazos da CBS e do IBS em 2027, mas exige antecipação de saldo estimado. Veja calendário e regras. Leia mais em https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/",
-      "novo": true
+      "resumo": "Ato Conjunto RFB/CGIBS nº 15/2026 amplia prazos da CBS e do IBS em 2027, mas exige antecipação de saldo estimado. Veja calendário e regras. Leia mais em https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/"
     },
     {
       "data": "16/12/2026",
@@ -226,48 +271,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81799/ibs-e-cbs-quando-retificar-ou-cancelar-a-duimp/",
       "resumo": "Ato da Receita Federal e do CGIBS define quais dados da Duimp podem ser corrigidos e quando o cancelamento é obrigatório ou vedado. Leia mais em https://www.contabeis.com.br/noticias/81799/ibs-e-cbs-quando-retificar-ou-cancelar-a-duimp/"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "Reforma Tributária: ato reúne regras de 18 documentos fiscais",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81800/reforma-tributaria-ato-reune-regras-de-18-documentos-fiscais/",
-      "resumo": "Ato Conjunto RFB/CGIBS nº 12 detalha emissão, eventos e procedimentos de documentos fiscais eletrônicos e prevê transição para cancelamentos até 2028. Leia mais em https://www.contabeis.com.br/noticias/81800/reforma-tributaria-ato-reune-regras-de-18-documentos-fiscais/"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "CBS: empresas poderão usar créditos de PIS e Cofins",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/",
-      "resumo": "Receita Federal regulamenta uso de saldos credores de PIS e Cofins para compensar débitos da CBS . Leia mais em https://www.contabeis.com.br/noticias/81801/cbs-empresas-poderao-usar-creditos-de-pis-e-cofins/"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "Cashback da CBS: Receita fixa teto de R$ 37 por documento",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81796/cashback-da-cbs-receita-fixa-teto-de-r-37-por-documento/",
-      "resumo": "Cashback da CBS começa em 2027 para famílias de baixa renda. Veja quem tem direito e como funciona a devolução nas contas de serviços essenciais. Leia mais em https://www.contabeis.com.br/noticias/81796/cashback-da-cbs-receita-fixa-teto-de-r-37-por-documento/"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "Novas regras do IBS e da CBS ameaçam avanço de pequenas empresas no comércio exterior",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/novas-regras-do-ibs-e-da-cbs-ameacam-avanco-de-pequenas-empresas-no-comercio-exterior/",
-      "resumo": "Especialistas alertam para o aumento de multas, o fim da simplicidade nas exportações indiretas e a burocratização do drawback Por Silvia Pimentel A reforma tributária promete reestruturar as operações de comércio exterior no Brasil. Com a chegada do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS), empresas importadoras […]"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "Reforma Tributária: publicação detalha emissão e procedimentos de documentos fiscais eletrônicos",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/reforma-tributaria-publicacao-detalha-emissao-e-procedimentos-de-documentos-fiscais-eletronicos/",
-      "resumo": "Normativo consolida regras para 18 documentos, incluindo NF-e, NFC-e, NFS-e e CT-e, e prevê que novos prazos de cancelamento para nove modelos passem a valer em 2028 Por Comunicação Fenacon A Receita Federal do Brasil e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) publicaram o Ato Conjunto RFB/CGIBS nº 12, de 9 […]"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "Receita orienta sobre cashback para contas de luz, água, gás canalizado e telefonia",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/receita-orienta-sobre-cashback-para-contas-de-luz-agua-gas-canalizado-e-telefonia/",
-      "resumo": "Órgão divulga nota com orientações sobre incidência do cashback (devolução) de parte da Contribuição sobre Bens e Serviços (CBS) na forma de desconto sobre tarifas, em benefício do consumidor A Receita Federal divulgou nesta segunda-feira (14/12) um comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS). Confira abaixo: 1. ESCOPO 1.1. Este comunicado […]"
     }
   ],
   "nts_criticas_lucro_real": [
