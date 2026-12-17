@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T15:52:42-03:00",
+  "gerado_em": "2026-12-17T20:26:48-03:00",
   "versao": "2.0",
   "revisao_radar": "17 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-17T15:52:33-03:00"
+        "verificado_em": "2026-12-17T20:26:40-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-17T15:52:34-03:00"
+        "verificado_em": "2026-12-17T20:26:42-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-17T15:52:35-03:00"
+        "verificado_em": "2026-12-17T20:26:42-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-17T15:52:38-03:00"
+        "verificado_em": "2026-12-17T20:26:45-03:00"
       }
     ]
   },
@@ -93,11 +93,18 @@
   "noticias": [
     {
       "data": "17/12/2026",
+      "titulo": "CFC divulgará resultado final do EQT 2/2026 no dia 22 de dezembro",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/cfc-divulgara-resultado-final-do-eqt-2-2026-no-dia-22-de-dezembro/",
+      "resumo": "O Conselho Federal de Contabilidade (CFC) informa que o resultado final da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 será publicado no dia 22 de dezembro, em adequação ao cronograma inicialmente previsto para o dia 18 de dezembro. O ajuste pontual no cronograma destina-se à conclusão dos procedimentos de conferência e validação cadastral dos candidatos, etapa adm",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
       "titulo": "Destinação do Imposto de Renda pode transformar vidas sem custos adicionais para empresas",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
-      "resumo": "Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, contribuindo diretamente para projetos sociais se",
-      "novo": true
+      "resumo": "Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, contribuindo diretamente para projetos sociais se"
     },
     {
       "data": "17/12/2026",
@@ -129,43 +136,54 @@
     },
     {
       "data": "17/12/2026",
+      "titulo": "Reforma Tributária exige análise de contratos públicos",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
+      "resumo": "Nota técnica reúne critérios para avaliar impactos do IBS e da CBS em contratos administrativos. Leia mais em https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "STJ admite deduzir bônus e remuneração variável do IRPJ",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81902/stj-admite-deduzir-bonus-e-remuneracao-variavel-do-irpj/",
+      "resumo": "Decisão da 2ª Turma reconhece a dedutibilidade de remunerações variáveis de diretores e conselheiros contratados no lucro real , desde que cumpridos requisitos. Leia mais em https://www.contabeis.com.br/noticias/81902/stj-admite-deduzir-bonus-e-remuneracao-variavel-do-irpj/",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
       "titulo": "Senado aprova direitos para trabalhadores de cozinhas industriais",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/",
-      "resumo": "Projeto prevê piso salarial, jornada e proteção à saúde para profissionais de refeições coletivas. Leia mais em https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/",
-      "novo": true
+      "resumo": "Projeto prevê piso salarial, jornada e proteção à saúde para profissionais de refeições coletivas. Leia mais em https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/"
     },
     {
       "data": "17/12/2026",
       "titulo": "EFD-Contribuições: versão 6.2.1 do PGE corrige erro em SCP",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81894/efd-contribuicoes-versao-6-2-1-do-pge-corrige-erro-em-scp/",
-      "resumo": "A Receita Federal liberou o PGE 6.2.1 da EFD-Contribuições para corrigir falha na apuração de SCP. A versão anterior pode ser usada até 27 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81894/efd-contribuicoes-versao-6-2-1-do-pge-corrige-erro-em-scp/",
-      "novo": true
+      "resumo": "A Receita Federal liberou o PGE 6.2.1 da EFD-Contribuições para corrigir falha na apuração de SCP. A versão anterior pode ser usada até 27 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81894/efd-contribuicoes-versao-6-2-1-do-pge-corrige-erro-em-scp/"
     },
     {
       "data": "17/12/2026",
       "titulo": "Escala 5x2 pode mudar valores de VR, VA e VT?",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/",
-      "resumo": "Mudança na jornada não autoriza corte automático de benefícios; regras dependem da forma de concessão e de negociação coletiva. Leia mais em https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/",
-      "novo": true
+      "resumo": "Mudança na jornada não autoriza corte automático de benefícios; regras dependem da forma de concessão e de negociação coletiva. Leia mais em https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/"
     },
     {
       "data": "17/12/2026",
       "titulo": "STJ discute hoje (17) competência judicial para ações de IBS e CBS",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/",
-      "resumo": "Observatório do STJ se reúne nesta quinta (17), às 16h, para discutir competência judicial e prevenção de litígios sobre IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/",
-      "novo": true
+      "resumo": "Observatório do STJ se reúne nesta quinta (17), às 16h, para discutir competência judicial e prevenção de litígios sobre IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/"
     },
     {
       "data": "17/12/2026",
       "titulo": "Imposto Seletivo terá regras transitórias em fevereiro",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
-      "resumo": "Lei 15.588 define 2 de fevereiro de 2027 como início do regime gradual do Imposto Seletivo. Leia mais em https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
-      "novo": true
+      "resumo": "Lei 15.588 define 2 de fevereiro de 2027 como início do regime gradual do Imposto Seletivo. Leia mais em https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/"
     },
     {
       "data": "17/12/2026",
@@ -250,27 +268,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81826/sc-divulga-indices-municipais-do-ibs-para-2027/",
       "resumo": "Portaria publica índices de participação dos municípios catarinenses na arrecadação do IBS . Leia mais em https://www.contabeis.com.br/noticias/81826/sc-divulga-indices-municipais-do-ibs-para-2027/"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "CBS no delivery: taxa de aplicativo e gorjeta entram no cálculo?",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81805/cbs-no-delivery-taxa-de-aplicativo-e-gorjeta-entram-no-calculo/",
-      "resumo": "Veja quando a comissão do aplicativo e a gorjeta ficam fora da base da CBS e como tratar pedidos que incluem itens de regimes diferentes. Leia mais em https://www.contabeis.com.br/noticias/81805/cbs-no-delivery-taxa-de-aplicativo-e-gorjeta-entram-no-calculo/"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "Receita regulamenta emissão da NFS-e e DPS por prestadores de serviço",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81803/receita-regulamenta-emissao-da-nfs-e-e-dps-por-prestadores-de-servico/",
-      "resumo": "Ato Conjunto nº 12/2026 estabelece regras para emissão da NFS-e, envio da DPS, uso do emissor nacional e cancelamento de notas. Leia mais em https://www.contabeis.com.br/noticias/81803/receita-regulamenta-emissao-da-nfs-e-e-dps-por-prestadores-de-servico/"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "IBS e CBS: quando retificar ou cancelar a Duimp",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81799/ibs-e-cbs-quando-retificar-ou-cancelar-a-duimp/",
-      "resumo": "Ato da Receita Federal e do CGIBS define quais dados da Duimp podem ser corrigidos e quando o cancelamento é obrigatório ou vedado. Leia mais em https://www.contabeis.com.br/noticias/81799/ibs-e-cbs-quando-retificar-ou-cancelar-a-duimp/"
     }
   ],
   "nts_criticas_lucro_real": [
