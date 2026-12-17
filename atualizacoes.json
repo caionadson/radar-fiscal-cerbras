@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T02:13:05-03:00",
+  "gerado_em": "2026-12-17T09:40:09-03:00",
   "versao": "2.0",
   "revisao_radar": "17 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-17T02:12:56-03:00"
+        "verificado_em": "2026-12-17T09:40:02-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-17T02:12:57-03:00"
+        "verificado_em": "2026-12-17T09:40:03-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-17T02:12:58-03:00"
+        "verificado_em": "2026-12-17T09:40:04-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-17T02:13:01-03:00"
+        "verificado_em": "2026-12-17T09:40:06-03:00"
       }
     ]
   },
@@ -93,33 +93,41 @@
   "noticias": [
     {
       "data": "17/12/2026",
+      "titulo": "Ampliado o prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/ampliado-o-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027/",
+      "resumo": "Regime transitório dá mais tempo para quitar o saldo definitivo dos novos tributos, e o contribuinte deve recolher um valor estimado no mês seguinte ao de cada apuração A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) criaram um regime transitório para o pagamento da Contribuição Social sobre Bens e […]",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "Senado aprova mudanças na regulamentação da Reforma Tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
+      "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas Por Comunicação Fenacon O Senado Federal aprovou, nesta quarta-feira (16), um conjunto de propostas que altera pontos da regulamentação da Reforma Tributária. As medidas a",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
       "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria/",
-      "resumo": "Ministro sugeriu sessão virtual para discutir o tema O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira (16) uma liminar (decisão provisória) para adiar a entrada em vigor de uma das principais etapas da reforma tributária, mantendo o início da cobrança da nova Contribuição sobre Bens e Serviços (CBS) para 1º de […]",
-      "novo": true
+      "resumo": "Ministro sugeriu sessão virtual para discutir o tema O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira (16) uma liminar (decisão provisória) para adiar a entrada em vigor de uma das principais etapas da reforma tributária, mantendo o início da cobrança da nova Contribuição sobre Bens e Serviços (CBS) para 1º de […]"
     },
     {
       "data": "17/12/2026",
       "titulo": "Tesouro lança nova versão do Raio-X das Empresas dos Estados Brasileiros com dados inéditos sobre diversidade e inclusão",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/tesouro-lanca-nova-versao-do-raio-x-das-empresas-dos-estados-brasileiros-com-dados-ineditos-sobre-diversidade-e-inclusao/",
-      "resumo": "Plataforma ganha visualizações mais dinâmicas e passa a divulgar, pela primeira vez, informações sobre gênero, raça, pessoas com deficiência e participação em cargos de liderança nas empresas estatais estaduais e distritais O Tesouro Nacional lançou nesta quarta-feira (16/12) a nova edição do Raio-X das Empresas dos Estados Brasileiros, iniciativa que reúne informações sobre as",
+      "resumo": "Plataforma ganha visualizações mais dinâmicas e passa a divulgar, pela primeira vez, informações sobre gênero, raça, pessoas com deficiência e participação em cargos de liderança nas empresas estatais estaduais e distritais O Tesouro Nacional lançou nesta quarta-feira (16/12) a nova edição do Raio-X das Empresas dos Estados Brasileiros, iniciativa que reúne informações sobre as"
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "CBS e IBS 2027: ato adia pagamento e exige antecipação",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/",
+      "resumo": "Ato Conjunto RFB/CGIBS nº 15/2026 amplia prazos da CBS e do IBS em 2027, mas exige antecipação de saldo estimado. Veja calendário e regras. Leia mais em https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/",
       "novo": true
-    },
-    {
-      "data": "16/12/2026",
-      "titulo": "Redução da jornada de trabalho: Fenacon orienta sindicatos a iniciarem imediatamente negociações coletivas",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/reducao-da-jornada-de-trabalho-fenacon-orienta-sindicatos-a-iniciarem-imediatamente-negociacoes-coletivas/",
-      "resumo": "Com a redução da jornada semanal para 42 horas a partir de 16 de dezembro, Federação alerta para a necessidade de adequação das Convenções Coletivas de Trabalho e os riscos da omissão para a categoria empresarial A Fenacon encaminhou, nesta terça-feira (15/12), ofício aos sindicatos filiados ao Sistema Fenacon SESCAP/SESCON e Sinescontábil, orientando o início […]"
-    },
-    {
-      "data": "16/12/2026",
-      "titulo": "Receita divulga documentação da nova API do PGDAS-D",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/receita-divulga-documentacao-da-nova-api-do-pgdas-d/",
-      "resumo": "Serviço estará disponível em 1º de fevereiro de 2027 para a entrega das declarações referentes a janeiro de 2027. Iniciativa contribui para a adaptação dos sistemas às mudanças introduzidas pela Reforma Tributária sobre o Consumo. A Receita Federal publicou, no portal Receita Integra, a documentação técnica da nova API do Programa Gerador do Documento de […]"
     },
     {
       "data": "16/12/2026",
@@ -155,6 +163,20 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/",
       "resumo": "Receita Federal e CGIBS retiram temporariamente os totalizadores do retorno D-9199, mas mantêm o prazo de entrega dos eventos de novembro até 15 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/"
+    },
+    {
+      "data": "16/12/2026",
+      "titulo": "Redução da jornada de trabalho: Fenacon orienta sindicatos a iniciarem imediatamente negociações coletivas",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/reducao-da-jornada-de-trabalho-fenacon-orienta-sindicatos-a-iniciarem-imediatamente-negociacoes-coletivas/",
+      "resumo": "Com a redução da jornada semanal para 42 horas a partir de 16 de dezembro, Federação alerta para a necessidade de adequação das Convenções Coletivas de Trabalho e os riscos da omissão para a categoria empresarial A Fenacon encaminhou, nesta terça-feira (15/12), ofício aos sindicatos filiados ao Sistema Fenacon SESCAP/SESCON e Sinescontábil, orientando o início […]"
+    },
+    {
+      "data": "16/12/2026",
+      "titulo": "Receita divulga documentação da nova API do PGDAS-D",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/receita-divulga-documentacao-da-nova-api-do-pgdas-d/",
+      "resumo": "Serviço estará disponível em 1º de fevereiro de 2027 para a entrega das declarações referentes a janeiro de 2027. Iniciativa contribui para a adaptação dos sistemas às mudanças introduzidas pela Reforma Tributária sobre o Consumo. A Receita Federal publicou, no portal Receita Integra, a documentação técnica da nova API do Programa Gerador do Documento de […]"
     },
     {
       "data": "16/12/2026",
@@ -246,27 +268,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/receita-orienta-sobre-cashback-para-contas-de-luz-agua-gas-canalizado-e-telefonia/",
       "resumo": "Órgão divulga nota com orientações sobre incidência do cashback (devolução) de parte da Contribuição sobre Bens e Serviços (CBS) na forma de desconto sobre tarifas, em benefício do consumidor A Receita Federal divulgou nesta segunda-feira (14/12) um comunicado sobre Cashback Desconto da Contribuição sobre Bens e Serviços (CBS). Confira abaixo: 1. ESCOPO 1.1. Este comunicado […]"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "Receita regulamenta uso de créditos de PIS e Cofins para compensar CBS",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/receita-regulamenta-uso-de-creditos-de-pis-e-cofins-para-compensar-cbs/",
-      "resumo": "Instrução normativa estabelece requisitos, prazos e procedimentos para o aproveitamento dos saldos credores remanescentes na transição para o novo modelo tributário A Receita Federal regulamentou a utilização de créditos remanescentes de PIS/Pasep e Cofins para compensação de débitos próprios da CBS – Contribuição Social sobre Bens e Serviços. A medida, prevista na IN RFB 2.355"
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "Gabarito preliminar do 3º Exame de Suficiência de 2026 já está disponível",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-ja-esta-disponivel/",
-      "resumo": "Já estão disponíveis para consulta o gabarito preliminar e os cadernos de provas objetivas da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de Contabilidade (CFC). Os documentos foram publicados nesta segunda-feira (14) na página do exame no portal da Fundação Getulio Vargas (FGV), banca organizadora do certame. As provas foram aplicadas neste domingo (13)"
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "Reforma Tributária exige modernização dos sistemas",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/",
-      "resumo": "A Reforma Tributária exige que empresas modernizem sistemas, integrem dados e automatizem processos para se preparar para a transição prevista para 2027. Leia mais em https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/"
     }
   ],
   "nts_criticas_lucro_real": [
