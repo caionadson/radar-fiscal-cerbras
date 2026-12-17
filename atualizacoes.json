@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-16T20:52:10-03:00",
+  "gerado_em": "2026-12-17T02:13:05-03:00",
   "versao": "2.0",
-  "revisao_radar": "16 dez/2026",
+  "revisao_radar": "17 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-16T20:52:03-03:00"
+        "verificado_em": "2026-12-17T02:12:56-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-16T20:52:04-03:00"
+        "verificado_em": "2026-12-17T02:12:57-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-16T20:52:05-03:00"
+        "verificado_em": "2026-12-17T02:12:58-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-16T20:52:07-03:00"
+        "verificado_em": "2026-12-17T02:13:01-03:00"
       }
     ]
   },
@@ -92,6 +92,22 @@
   "novas_normas": [],
   "noticias": [
     {
+      "data": "17/12/2026",
+      "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria/",
+      "resumo": "Ministro sugeriu sessão virtual para discutir o tema O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira (16) uma liminar (decisão provisória) para adiar a entrada em vigor de uma das principais etapas da reforma tributária, mantendo o início da cobrança da nova Contribuição sobre Bens e Serviços (CBS) para 1º de […]",
+      "novo": true
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "Tesouro lança nova versão do Raio-X das Empresas dos Estados Brasileiros com dados inéditos sobre diversidade e inclusão",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/tesouro-lanca-nova-versao-do-raio-x-das-empresas-dos-estados-brasileiros-com-dados-ineditos-sobre-diversidade-e-inclusao/",
+      "resumo": "Plataforma ganha visualizações mais dinâmicas e passa a divulgar, pela primeira vez, informações sobre gênero, raça, pessoas com deficiência e participação em cargos de liderança nas empresas estatais estaduais e distritais O Tesouro Nacional lançou nesta quarta-feira (16/12) a nova edição do Raio-X das Empresas dos Estados Brasileiros, iniciativa que reúne informações sobre as",
+      "novo": true
+    },
+    {
       "data": "16/12/2026",
       "titulo": "Redução da jornada de trabalho: Fenacon orienta sindicatos a iniciarem imediatamente negociações coletivas",
       "fonte": "FENACON",
@@ -107,18 +123,10 @@
     },
     {
       "data": "16/12/2026",
-      "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/",
-      "resumo": "O aviso MS1271 não afeta o cumprimento da obrigação, e a entrega dos eventos de novembro de 2026 segue no prazo, até 15/12/2026 O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, desde esta terça-feira (15/12), o retorno do Fechamento Mensal (D-9199) […]"
-    },
-    {
-      "data": "16/12/2026",
       "titulo": "Passagens aéreas terão regra para IBS e CBS",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
-      "resumo": "Projeto define que alíquotas serão as da data de emissão do bilhete aéreo. Leia mais em https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
-      "novo": true
+      "resumo": "Projeto define que alíquotas serão as da data de emissão do bilhete aéreo. Leia mais em https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/"
     },
     {
       "data": "16/12/2026",
@@ -147,6 +155,13 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/",
       "resumo": "Receita Federal e CGIBS retiram temporariamente os totalizadores do retorno D-9199, mas mantêm o prazo de entrega dos eventos de novembro até 15 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/"
+    },
+    {
+      "data": "16/12/2026",
+      "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/",
+      "resumo": "O aviso MS1271 não afeta o cumprimento da obrigação, e a entrega dos eventos de novembro de 2026 segue no prazo, até 15/12/2026 O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, desde esta terça-feira (15/12), o retorno do Fechamento Mensal (D-9199) […]"
     },
     {
       "data": "16/12/2026",
@@ -252,20 +267,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/",
       "resumo": "A Reforma Tributária exige que empresas modernizem sistemas, integrem dados e automatizem processos para se preparar para a transição prevista para 2027. Leia mais em https://www.contabeis.com.br/noticias/81784/reforma-tributaria-exige-modernizacao-dos-sistemas/"
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "Cruzeiro da Reforma Tributária do Sescon GF reúne profissionais de todo o Brasil em imersão de conhecimento e networking",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/cruzeiro-da-reforma-tributaria-do-sescon-gf-reune-profissionais-de-todo-o-brasil-em-imersao-de-conhecimento-e-networking/",
-      "resumo": "Realizado a bordo do Navio Costa Diadema, encontro reuniu empresários contábeis, especialistas e representantes de entidades de diferentes estados para discutir os impactos da Reforma Tributária e os caminhos para preparar o setor Entre os dias 5 e 9 de dezembro de 2026, o SESCON Grande Florianópolis promoveu uma experiência diferente para discutir uma das […]"
-    },
-    {
-      "data": "14/12/2026",
-      "titulo": "Receita Federal fecha Ambiente Beta da CBS a partir desta segunda-feira (14)",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/receita-federal-fecha-ambiente-beta-da-cbs-a-partir-desta-segunda-feira-14/",
-      "resumo": "Medida prepara os sistemas da Reforma Tributária do Consumo para a entrada em operação em 2027; Ambiente de Produção Restrita – Piloto continua disponível para testes Por Comunicação Fenacon A Receita Federal inicia nesta segunda-feira, 14 de dezembro de 2026, o fechamento do Ambiente de Produção Beta da Contribuição sobre Bens e Serviços (CBS). A […]"
     }
   ],
   "nts_criticas_lucro_real": [
