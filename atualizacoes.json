@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-17T20:26:48-03:00",
+  "gerado_em": "2026-12-18T01:39:55-03:00",
   "versao": "2.0",
-  "revisao_radar": "17 dez/2026",
+  "revisao_radar": "18 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-17T20:26:40-03:00"
+        "verificado_em": "2026-12-18T01:39:44-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-17T20:26:42-03:00"
+        "verificado_em": "2026-12-18T01:39:47-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-17T20:26:42-03:00"
+        "verificado_em": "2026-12-18T01:39:47-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-17T20:26:45-03:00"
+        "verificado_em": "2026-12-18T01:39:50-03:00"
       }
     ]
   },
@@ -92,12 +92,27 @@
   "novas_normas": [],
   "noticias": [
     {
+      "data": "18/12/2026",
+      "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria/",
+      "resumo": "Robinson Barreirinhas diz que a Receita levará em conta a boa-fé dos contribuintes e alerta para possível lentidão no sistema Em audiência pública na Comissão de Finanças e Tributação da Câmara nesta quarta-feira (16), o secretário da Receita Federal, Robinson Barreirinhas, disse que o órgão pretende apoiar os contribuintes que não conseguirem se preparar a […]",
+      "novo": true
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Destinação do Imposto de Renda pode transformar vidas sem custos adicionais para empresas",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
+      "resumo": "Por Poliana NunesComunicação CFC Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, […]",
+      "novo": true
+    },
+    {
       "data": "17/12/2026",
       "titulo": "CFC divulgará resultado final do EQT 2/2026 no dia 22 de dezembro",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/cfc-divulgara-resultado-final-do-eqt-2-2026-no-dia-22-de-dezembro/",
-      "resumo": "O Conselho Federal de Contabilidade (CFC) informa que o resultado final da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 será publicado no dia 22 de dezembro, em adequação ao cronograma inicialmente previsto para o dia 18 de dezembro. O ajuste pontual no cronograma destina-se à conclusão dos procedimentos de conferência e validação cadastral dos candidatos, etapa adm",
-      "novo": true
+      "resumo": "O Conselho Federal de Contabilidade (CFC) informa que o resultado final da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 será publicado no dia 22 de dezembro, em adequação ao cronograma inicialmente previsto para o dia 18 de dezembro. O ajuste pontual no cronograma destina-se à conclusão dos procedimentos de conferência e validação cadastral dos candidatos, etapa adm"
     },
     {
       "data": "17/12/2026",
@@ -105,6 +120,14 @@
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
       "resumo": "Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, contribuindo diretamente para projetos sociais se"
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "Fenacon promove ação solidária de Natal para 40 crianças do Instituto Mãos Solidárias",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/fenacon-promove-acao-solidaria-de-natal-para-40-criancas-do-instituto-maos-solidarias/",
+      "resumo": "Diretores e colaboradores adotaram cartinhas e atenderam aos pedidos de Natal das crianças, em uma iniciativa marcada por união, carinho e generosidade A Fenacon realizou uma ação solidária de Natal que reuniu diretores e colaboradores em torno de um propósito: tornar a data mais especial para 40 crianças atendidas pelo Instituto Mãos Solidárias. A iniciativa […]",
+      "novo": true
     },
     {
       "data": "17/12/2026",
@@ -122,33 +145,25 @@
     },
     {
       "data": "17/12/2026",
-      "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria/",
-      "resumo": "Ministro sugeriu sessão virtual para discutir o tema O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira (16) uma liminar (decisão provisória) para adiar a entrada em vigor de uma das principais etapas da reforma tributária, mantendo o início da cobrança da nova Contribuição sobre Bens e Serviços (CBS) para 1º de […]"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "Tesouro lança nova versão do Raio-X das Empresas dos Estados Brasileiros com dados inéditos sobre diversidade e inclusão",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/tesouro-lanca-nova-versao-do-raio-x-das-empresas-dos-estados-brasileiros-com-dados-ineditos-sobre-diversidade-e-inclusao/",
-      "resumo": "Plataforma ganha visualizações mais dinâmicas e passa a divulgar, pela primeira vez, informações sobre gênero, raça, pessoas com deficiência e participação em cargos de liderança nas empresas estatais estaduais e distritais O Tesouro Nacional lançou nesta quarta-feira (16/12) a nova edição do Raio-X das Empresas dos Estados Brasileiros, iniciativa que reúne informações sobre as"
+      "titulo": "STF mantém início da CBS e do IBS em 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/",
+      "resumo": "Dias Toffoli negou pedido para adiar a cobrança da CBS e do IBS , prevista para 1º de janeiro de 2027. Decisão ainda será analisada pelo Plenário. Leia mais em https://www.contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/",
+      "novo": true
     },
     {
       "data": "17/12/2026",
       "titulo": "Reforma Tributária exige análise de contratos públicos",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
-      "resumo": "Nota técnica reúne critérios para avaliar impactos do IBS e da CBS em contratos administrativos. Leia mais em https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
-      "novo": true
+      "resumo": "Nota técnica reúne critérios para avaliar impactos do IBS e da CBS em contratos administrativos. Leia mais em https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/"
     },
     {
       "data": "17/12/2026",
       "titulo": "STJ admite deduzir bônus e remuneração variável do IRPJ",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81902/stj-admite-deduzir-bonus-e-remuneracao-variavel-do-irpj/",
-      "resumo": "Decisão da 2ª Turma reconhece a dedutibilidade de remunerações variáveis de diretores e conselheiros contratados no lucro real , desde que cumpridos requisitos. Leia mais em https://www.contabeis.com.br/noticias/81902/stj-admite-deduzir-bonus-e-remuneracao-variavel-do-irpj/",
-      "novo": true
+      "resumo": "Decisão da 2ª Turma reconhece a dedutibilidade de remunerações variáveis de diretores e conselheiros contratados no lucro real , desde que cumpridos requisitos. Leia mais em https://www.contabeis.com.br/noticias/81902/stj-admite-deduzir-bonus-e-remuneracao-variavel-do-irpj/"
     },
     {
       "data": "17/12/2026",
@@ -191,6 +206,20 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/",
       "resumo": "Ato Conjunto RFB/CGIBS nº 15/2026 amplia prazos da CBS e do IBS em 2027, mas exige antecipação de saldo estimado. Veja calendário e regras. Leia mais em https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/"
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria/",
+      "resumo": "Ministro sugeriu sessão virtual para discutir o tema O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira (16) uma liminar (decisão provisória) para adiar a entrada em vigor de uma das principais etapas da reforma tributária, mantendo o início da cobrança da nova Contribuição sobre Bens e Serviços (CBS) para 1º de […]"
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "Tesouro lança nova versão do Raio-X das Empresas dos Estados Brasileiros com dados inéditos sobre diversidade e inclusão",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/tesouro-lanca-nova-versao-do-raio-x-das-empresas-dos-estados-brasileiros-com-dados-ineditos-sobre-diversidade-e-inclusao/",
+      "resumo": "Plataforma ganha visualizações mais dinâmicas e passa a divulgar, pela primeira vez, informações sobre gênero, raça, pessoas com deficiência e participação em cargos de liderança nas empresas estatais estaduais e distritais O Tesouro Nacional lançou nesta quarta-feira (16/12) a nova edição do Raio-X das Empresas dos Estados Brasileiros, iniciativa que reúne informações sobre as"
     },
     {
       "data": "16/12/2026",
@@ -240,34 +269,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/receita-divulga-documentacao-da-nova-api-do-pgdas-d/",
       "resumo": "Serviço estará disponível em 1º de fevereiro de 2027 para a entrega das declarações referentes a janeiro de 2027. Iniciativa contribui para a adaptação dos sistemas às mudanças introduzidas pela Reforma Tributária sobre o Consumo. A Receita Federal publicou, no portal Receita Integra, a documentação técnica da nova API do Programa Gerador do Documento de […]"
-    },
-    {
-      "data": "16/12/2026",
-      "titulo": "Comitê Gestor e Receita Federal informam ajuste temporário no retorno do Fechamento Mensal da DeRE",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/",
-      "resumo": "O aviso MS1271 não afeta o cumprimento da obrigação, e a entrega dos eventos de novembro de 2026 segue no prazo, até 15/12/2026 O Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) e a Secretaria Especial da Receita Federal do Brasil (RFB) comunicam que, desde esta terça-feira (15/12), o retorno do Fechamento Mensal (D-9199) […]"
-    },
-    {
-      "data": "16/12/2026",
-      "titulo": "Mudança aprovada no Congresso pode cortar 300 mil vagas do Senai",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/mudanca-aprovada-no-congresso-pode-cortar-300-mil-vagas-do-senai/",
-      "resumo": "CNI prevê cortes após aumento da retenção de recursos do Sistema S Uma mudança aprovada pelo Congresso Nacional no pacote de ajuste fiscal poderá eliminar 300 mil vagas gratuitas em cursos de curta duração do Serviço Nacional de Aprendizagem Industrial (Senai) a partir de 2027, informou nesta terça-feira (15) a Confederação Nacional da Indústria (CNI). […]"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "Prazo para recursos contra o gabarito preliminar do 3º Exame de Suficiência de 2026 segue até quinta-feira (17)",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/prazo-para-recursos-contra-o-gabarito-preliminar-do-3o-exame-de-suficiencia-de-2026-segue-ate-quinta-feira-17/",
-      "resumo": "Teve início, às 12h desta terça-feira (15), o período para interposição de recursos contra o gabarito preliminar da terceira edição de 2026 do Exame de Suficiência do Conselho Federal de Contabilidade (CFC). Os candidatos que desejarem contestar as respostas das provas objetivas, aplicadas no último domingo (13), têm até as 12h desta quinta-feira (17), conforme o horário oficia"
-    },
-    {
-      "data": "15/12/2026",
-      "titulo": "SC divulga índices municipais do IBS para 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81826/sc-divulga-indices-municipais-do-ibs-para-2027/",
-      "resumo": "Portaria publica índices de participação dos municípios catarinenses na arrecadação do IBS . Leia mais em https://www.contabeis.com.br/noticias/81826/sc-divulga-indices-municipais-do-ibs-para-2027/"
     }
   ],
   "nts_criticas_lucro_real": [
