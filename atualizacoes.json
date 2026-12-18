@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-18T09:16:18-03:00",
+  "gerado_em": "2026-12-18T15:43:16-03:00",
   "versao": "2.0",
   "revisao_radar": "18 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
-    "fontes_ok": 3,
+    "fontes_ok": 2,
     "fontes_total": 4,
     "monitoramento": [
       {
@@ -15,16 +15,16 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-18T09:16:10-03:00"
+        "verificado_em": "2026-12-18T15:42:12-03:00"
       },
       {
         "id": "rfb",
         "label": "Receita Federal — RTC",
         "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
-        "ok": true,
-        "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
-        "erro": null,
-        "verificado_em": "2026-12-18T09:16:12-03:00"
+        "ok": false,
+        "titulo_pagina": null,
+        "erro": "<urlopen error [Errno 101] Network is unreachable>",
+        "verificado_em": "2026-12-18T15:42:32-03:00"
       },
       {
         "id": "nfe",
@@ -32,8 +32,8 @@
         "url": "https://www.nfe.fazenda.gov.br",
         "ok": false,
         "titulo_pagina": null,
-        "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-18T09:16:12-03:00"
+        "erro": "<urlopen error timed out>",
+        "verificado_em": "2026-12-18T15:42:52-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-18T09:16:14-03:00"
+        "verificado_em": "2026-12-18T15:42:55-03:00"
       }
     ]
   },
@@ -103,16 +103,14 @@
       "titulo": "Receita publica versão 2.0 do leiaute e atualiza o Manual da DeCripto",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/receita-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto/",
-      "resumo": "Novo leiaute aplica-se exclusivamente aos prestadores de serviços de criptoativos e aperfeiçoa a declaração das informações previstas no Crypto-Asset Reporting Framework A Receita Federal publicou na quarta-feira (16/12), a versão 2.0 do Leiaute de Arquivo Digital de Dados da DeCripto e a correspondente atualização do Manual da DeCripto. As alterações aplicam-se exclusivamente ",
-      "novo": true
+      "resumo": "Novo leiaute aplica-se exclusivamente aos prestadores de serviços de criptoativos e aperfeiçoa a declaração das informações previstas no Crypto-Asset Reporting Framework A Receita Federal publicou na quarta-feira (16/12), a versão 2.0 do Leiaute de Arquivo Digital de Dados da DeCripto e a correspondente atualização do Manual da DeCripto. As alterações aplicam-se exclusivamente "
     },
     {
       "data": "18/12/2026",
       "titulo": "Receita Federal amplia lista de benefícios tributários da Dirbi",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/",
-      "resumo": "Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027 A Receita Federal publicou a Instrução Normativa RFB nº 2.353, de 30 de novembro de 2026, que atualiza a lista de benefícios tributários que devem ser informados na Declaração de […]",
-      "novo": true
+      "resumo": "Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027 A Receita Federal publicou a Instrução Normativa RFB nº 2.353, de 30 de novembro de 2026, que atualiza a lista de benefícios tributários que devem ser informados na Declaração de […]"
     },
     {
       "data": "18/12/2026",
@@ -127,6 +125,70 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
       "resumo": "Por Poliana NunesComunicação CFC Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, […]"
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
+      "resumo": "Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
+      "novo": true
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "STF amplia prazo sem multas por riscos psicossociais na NR-1",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/",
+      "resumo": "André Mendonça prorrogou por 90 dias a suspensão de sanções relacionadas às regras de saúde mental no trabalho; empresas continuam obrigadas a cumprir medidas preventivas. Leia mais em https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/",
+      "novo": true
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Empresas podem destinar parte do IR a projetos sociais",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/",
+      "resumo": "Empresas do Lucro Real podem direcionar parte do Imposto de Renda devido a fundos e projetos incentivados, respeitando os limites legais. Leia mais em https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/",
+      "novo": true
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "STF mantém cronograma da CBS e do IBS para 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
+      "resumo": "STF rejeita pedido de adiamento e mantém a cobrança integral da CBS e a etapa do IBS previstas para 1º de janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
+      "novo": true
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Teto do Simples: ministro estima impacto de até R$ 100 bi ao ano",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/",
+      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Estimativa considera o teto de R$ 7 milhões previsto para 2029 no parecer em análise na Câmara. Limite vigente do Simples segue em R$ 4,8 milhões. Leia mais em https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/",
+      "novo": true
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Reporto: Receita e CGIBS regulamentam transferência de bens",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
+      "resumo": "Ato conjunto estabelece regras para transferir bens adquiridos com suspensão de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
+      "novo": true
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Escala 5x2: como calcular VR, VA e VT na primeira recarga",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81926/escala-5x2-como-calcular-vr-va-e-vt-na-primeira-recarga/",
+      "resumo": "Veja como o DP deve conferir dias de trabalho, deslocamentos e cláusulas coletivas antes de calcular os vales na transição para a escala 5x2. Leia mais em https://www.contabeis.com.br/noticias/81926/escala-5x2-como-calcular-vr-va-e-vt-na-primeira-recarga/",
+      "novo": true
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "CFC anuncia suspensão temporária de sistemas online",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81925/cfc-anuncia-suspensao-temporaria-de-sistemas-online/",
+      "resumo": "Foto: Scott Graham / Unsplash · Licença Unsplash CFC anuncia pausa preventiva nos sistemas web após atualizações de segurança da Microsoft. Comunicado não informa prazo de retorno. Leia mais em https://www.contabeis.com.br/noticias/81925/cfc-anuncia-suspensao-temporaria-de-sistemas-online/",
+      "novo": true
     },
     {
       "data": "17/12/2026",
@@ -151,13 +213,6 @@
     },
     {
       "data": "17/12/2026",
-      "titulo": "Senado aprova mudanças na regulamentação da Reforma Tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
-      "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas Por Comunicação Fenacon O Senado Federal aprovou, nesta quarta-feira (16), um conjunto de propostas que altera pontos da regulamentação da Reforma Tributária. As medidas a"
-    },
-    {
-      "data": "17/12/2026",
       "titulo": "STF mantém início da CBS e do IBS em 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/",
@@ -176,6 +231,13 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81902/stj-admite-deduzir-bonus-e-remuneracao-variavel-do-irpj/",
       "resumo": "Decisão da 2ª Turma reconhece a dedutibilidade de remunerações variáveis de diretores e conselheiros contratados no lucro real , desde que cumpridos requisitos. Leia mais em https://www.contabeis.com.br/noticias/81902/stj-admite-deduzir-bonus-e-remuneracao-variavel-do-irpj/"
+    },
+    {
+      "data": "17/12/2026",
+      "titulo": "Senado aprova mudanças na regulamentação da Reforma Tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
+      "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas Por Comunicação Fenacon O Senado Federal aprovou, nesta quarta-feira (16), um conjunto de propostas que altera pontos da regulamentação da Reforma Tributária. As medidas a"
     },
     {
       "data": "17/12/2026",
@@ -211,62 +273,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
       "resumo": "Lei 15.588 define 2 de fevereiro de 2027 como início do regime gradual do Imposto Seletivo. Leia mais em https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "CBS e IBS 2027: ato adia pagamento e exige antecipação",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/",
-      "resumo": "Ato Conjunto RFB/CGIBS nº 15/2026 amplia prazos da CBS e do IBS em 2027, mas exige antecipação de saldo estimado. Veja calendário e regras. Leia mais em https://www.contabeis.com.br/noticias/81886/cbs-e-ibs-2027-ato-adia-pagamento-e-exige-antecipacao/"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria/",
-      "resumo": "Ministro sugeriu sessão virtual para discutir o tema O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira (16) uma liminar (decisão provisória) para adiar a entrada em vigor de uma das principais etapas da reforma tributária, mantendo o início da cobrança da nova Contribuição sobre Bens e Serviços (CBS) para 1º de […]"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "Tesouro lança nova versão do Raio-X das Empresas dos Estados Brasileiros com dados inéditos sobre diversidade e inclusão",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/tesouro-lanca-nova-versao-do-raio-x-das-empresas-dos-estados-brasileiros-com-dados-ineditos-sobre-diversidade-e-inclusao/",
-      "resumo": "Plataforma ganha visualizações mais dinâmicas e passa a divulgar, pela primeira vez, informações sobre gênero, raça, pessoas com deficiência e participação em cargos de liderança nas empresas estatais estaduais e distritais O Tesouro Nacional lançou nesta quarta-feira (16/12) a nova edição do Raio-X das Empresas dos Estados Brasileiros, iniciativa que reúne informações sobre as"
-    },
-    {
-      "data": "16/12/2026",
-      "titulo": "Passagens aéreas terão regra para IBS e CBS",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/",
-      "resumo": "Projeto define que alíquotas serão as da data de emissão do bilhete aéreo. Leia mais em https://www.contabeis.com.br/noticias/81855/passagens-aereas-terao-regra-para-ibs-e-cbs/"
-    },
-    {
-      "data": "16/12/2026",
-      "titulo": "DeRE: o que significam os zeros no retorno do fechamento",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/",
-      "resumo": "Aviso MS1271 e campos zerados no D-9199 da DeRE não indicam rejeição nem imposto zero. Veja como confirmar o fechamento pelo recibo. Leia mais em https://www.contabeis.com.br/noticias/81847/dere-o-que-significam-os-zeros-no-retorno-do-fechamento/"
-    },
-    {
-      "data": "16/12/2026",
-      "titulo": "IBS e CBS: veja calendário de pagamento de 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81846/ibs-e-cbs-veja-calendario-de-pagamento-de-2027/",
-      "resumo": "Ato conjunto define prazos de recolhimento e pagamento estimado de IBS e CBS entre janeiro e outubro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81846/ibs-e-cbs-veja-calendario-de-pagamento-de-2027/"
-    },
-    {
-      "data": "16/12/2026",
-      "titulo": "IBS/CBS: índice provisório pode exigir ajuste em até 30 dias",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81842/ibs-cbs-indice-provisorio-pode-exigir-ajuste-em-ate-30-dias/",
-      "resumo": "Ato prevê documento fiscal de ajuste quando o IPCA oficial difere do índice provisório usado no IBS e na CBS . Prazo conta da divulgação pelo IBGE. Leia mais em https://www.contabeis.com.br/noticias/81842/ibs-cbs-indice-provisorio-pode-exigir-ajuste-em-ate-30-dias/"
-    },
-    {
-      "data": "16/12/2026",
-      "titulo": "DeRE: retorno do fechamento mensal passa por ajuste temporário",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/",
-      "resumo": "Receita Federal e CGIBS retiram temporariamente os totalizadores do retorno D-9199, mas mantêm o prazo de entrega dos eventos de novembro até 15 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/"
     }
   ],
   "nts_criticas_lucro_real": [
