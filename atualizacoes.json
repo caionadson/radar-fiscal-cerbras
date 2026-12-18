@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-18T01:39:55-03:00",
+  "gerado_em": "2026-12-18T09:16:18-03:00",
   "versao": "2.0",
   "revisao_radar": "18 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-18T01:39:44-03:00"
+        "verificado_em": "2026-12-18T09:16:10-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-18T01:39:47-03:00"
+        "verificado_em": "2026-12-18T09:16:12-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-18T01:39:47-03:00"
+        "verificado_em": "2026-12-18T09:16:12-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-18T01:39:50-03:00"
+        "verificado_em": "2026-12-18T09:16:14-03:00"
       }
     ]
   },
@@ -93,19 +93,40 @@
   "noticias": [
     {
       "data": "18/12/2026",
+      "titulo": "Fenacon promove ação solidária de Natal para 40 crianças do Instituto Mãos Solidárias",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/fenacon-promove-acao-solidaria-de-natal-para-40-criancas-do-instituto-maos-solidarias/",
+      "resumo": "Diretores e colaboradores adotaram cartinhas e atenderam aos pedidos de Natal das crianças, em uma iniciativa marcada por união, carinho e generosidade A Fenacon realizou uma ação solidária de Natal que reuniu diretores e colaboradores em torno de um propósito: tornar a data mais especial para 40 crianças atendidas pelo Instituto Mãos Solidárias. A iniciativa […]"
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Receita publica versão 2.0 do leiaute e atualiza o Manual da DeCripto",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/receita-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto/",
+      "resumo": "Novo leiaute aplica-se exclusivamente aos prestadores de serviços de criptoativos e aperfeiçoa a declaração das informações previstas no Crypto-Asset Reporting Framework A Receita Federal publicou na quarta-feira (16/12), a versão 2.0 do Leiaute de Arquivo Digital de Dados da DeCripto e a correspondente atualização do Manual da DeCripto. As alterações aplicam-se exclusivamente ",
+      "novo": true
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Receita Federal amplia lista de benefícios tributários da Dirbi",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/",
+      "resumo": "Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027 A Receita Federal publicou a Instrução Normativa RFB nº 2.353, de 30 de novembro de 2026, que atualiza a lista de benefícios tributários que devem ser informados na Declaração de […]",
+      "novo": true
+    },
+    {
+      "data": "18/12/2026",
       "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria/",
-      "resumo": "Robinson Barreirinhas diz que a Receita levará em conta a boa-fé dos contribuintes e alerta para possível lentidão no sistema Em audiência pública na Comissão de Finanças e Tributação da Câmara nesta quarta-feira (16), o secretário da Receita Federal, Robinson Barreirinhas, disse que o órgão pretende apoiar os contribuintes que não conseguirem se preparar a […]",
-      "novo": true
+      "resumo": "Robinson Barreirinhas diz que a Receita levará em conta a boa-fé dos contribuintes e alerta para possível lentidão no sistema Em audiência pública na Comissão de Finanças e Tributação da Câmara nesta quarta-feira (16), o secretário da Receita Federal, Robinson Barreirinhas, disse que o órgão pretende apoiar os contribuintes que não conseguirem se preparar a […]"
     },
     {
       "data": "18/12/2026",
       "titulo": "Destinação do Imposto de Renda pode transformar vidas sem custos adicionais para empresas",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
-      "resumo": "Por Poliana NunesComunicação CFC Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, […]",
-      "novo": true
+      "resumo": "Por Poliana NunesComunicação CFC Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, […]"
     },
     {
       "data": "17/12/2026",
@@ -120,14 +141,6 @@
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
       "resumo": "Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, contribuindo diretamente para projetos sociais se"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "Fenacon promove ação solidária de Natal para 40 crianças do Instituto Mãos Solidárias",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/fenacon-promove-acao-solidaria-de-natal-para-40-criancas-do-instituto-maos-solidarias/",
-      "resumo": "Diretores e colaboradores adotaram cartinhas e atenderam aos pedidos de Natal das crianças, em uma iniciativa marcada por união, carinho e generosidade A Fenacon realizou uma ação solidária de Natal que reuniu diretores e colaboradores em torno de um propósito: tornar a data mais especial para 40 crianças atendidas pelo Instituto Mãos Solidárias. A iniciativa […]",
-      "novo": true
     },
     {
       "data": "17/12/2026",
@@ -148,8 +161,7 @@
       "titulo": "STF mantém início da CBS e do IBS em 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/",
-      "resumo": "Dias Toffoli negou pedido para adiar a cobrança da CBS e do IBS , prevista para 1º de janeiro de 2027. Decisão ainda será analisada pelo Plenário. Leia mais em https://www.contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/",
-      "novo": true
+      "resumo": "Dias Toffoli negou pedido para adiar a cobrança da CBS e do IBS , prevista para 1º de janeiro de 2027. Decisão ainda será analisada pelo Plenário. Leia mais em https://www.contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/"
     },
     {
       "data": "17/12/2026",
@@ -255,20 +267,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/",
       "resumo": "Receita Federal e CGIBS retiram temporariamente os totalizadores do retorno D-9199, mas mantêm o prazo de entrega dos eventos de novembro até 15 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81837/dere-retorno-do-fechamento-mensal-passa-por-ajuste-temporario/"
-    },
-    {
-      "data": "16/12/2026",
-      "titulo": "Redução da jornada de trabalho: Fenacon orienta sindicatos a iniciarem imediatamente negociações coletivas",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/reducao-da-jornada-de-trabalho-fenacon-orienta-sindicatos-a-iniciarem-imediatamente-negociacoes-coletivas/",
-      "resumo": "Com a redução da jornada semanal para 42 horas a partir de 16 de dezembro, Federação alerta para a necessidade de adequação das Convenções Coletivas de Trabalho e os riscos da omissão para a categoria empresarial A Fenacon encaminhou, nesta terça-feira (15/12), ofício aos sindicatos filiados ao Sistema Fenacon SESCAP/SESCON e Sinescontábil, orientando o início […]"
-    },
-    {
-      "data": "16/12/2026",
-      "titulo": "Receita divulga documentação da nova API do PGDAS-D",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/receita-divulga-documentacao-da-nova-api-do-pgdas-d/",
-      "resumo": "Serviço estará disponível em 1º de fevereiro de 2027 para a entrega das declarações referentes a janeiro de 2027. Iniciativa contribui para a adaptação dos sistemas às mudanças introduzidas pela Reforma Tributária sobre o Consumo. A Receita Federal publicou, no portal Receita Integra, a documentação técnica da nova API do Programa Gerador do Documento de […]"
     }
   ],
   "nts_criticas_lucro_real": [
