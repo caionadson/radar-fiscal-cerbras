@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-18T15:43:16-03:00",
+  "gerado_em": "2026-12-18T20:26:45-03:00",
   "versao": "2.0",
   "revisao_radar": "18 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
-    "fontes_ok": 2,
+    "fontes_ok": 3,
     "fontes_total": 4,
     "monitoramento": [
       {
@@ -15,16 +15,16 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-18T15:42:12-03:00"
+        "verificado_em": "2026-12-18T20:26:38-03:00"
       },
       {
         "id": "rfb",
         "label": "Receita Federal — RTC",
         "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
-        "ok": false,
-        "titulo_pagina": null,
-        "erro": "<urlopen error [Errno 101] Network is unreachable>",
-        "verificado_em": "2026-12-18T15:42:32-03:00"
+        "ok": true,
+        "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
+        "erro": null,
+        "verificado_em": "2026-12-18T20:26:39-03:00"
       },
       {
         "id": "nfe",
@@ -32,8 +32,8 @@
         "url": "https://www.nfe.fazenda.gov.br",
         "ok": false,
         "titulo_pagina": null,
-        "erro": "<urlopen error timed out>",
-        "verificado_em": "2026-12-18T15:42:52-03:00"
+        "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+        "verificado_em": "2026-12-18T20:26:40-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-18T15:42:55-03:00"
+        "verificado_em": "2026-12-18T20:26:42-03:00"
       }
     ]
   },
@@ -128,67 +128,67 @@
     },
     {
       "data": "18/12/2026",
+      "titulo": "Bahia encerra prazo para negociar dívidas com até 95% de desconto",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/",
+      "resumo": "Contribuintes têm até 18 de dezembro para aderir à transação tributária estadual, que reduz multas e juros de débitos inscritos em dívida ativa. Leia mais em https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/",
+      "novo": true
+    },
+    {
+      "data": "18/12/2026",
       "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
-      "resumo": "Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
-      "novo": true
+      "resumo": "Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/"
     },
     {
       "data": "18/12/2026",
       "titulo": "STF amplia prazo sem multas por riscos psicossociais na NR-1",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/",
-      "resumo": "André Mendonça prorrogou por 90 dias a suspensão de sanções relacionadas às regras de saúde mental no trabalho; empresas continuam obrigadas a cumprir medidas preventivas. Leia mais em https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/",
-      "novo": true
+      "resumo": "André Mendonça prorrogou por 90 dias a suspensão de sanções relacionadas às regras de saúde mental no trabalho; empresas continuam obrigadas a cumprir medidas preventivas. Leia mais em https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/"
     },
     {
       "data": "18/12/2026",
       "titulo": "Empresas podem destinar parte do IR a projetos sociais",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/",
-      "resumo": "Empresas do Lucro Real podem direcionar parte do Imposto de Renda devido a fundos e projetos incentivados, respeitando os limites legais. Leia mais em https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/",
-      "novo": true
+      "resumo": "Empresas do Lucro Real podem direcionar parte do Imposto de Renda devido a fundos e projetos incentivados, respeitando os limites legais. Leia mais em https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/"
     },
     {
       "data": "18/12/2026",
       "titulo": "STF mantém cronograma da CBS e do IBS para 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
-      "resumo": "STF rejeita pedido de adiamento e mantém a cobrança integral da CBS e a etapa do IBS previstas para 1º de janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
-      "novo": true
+      "resumo": "STF rejeita pedido de adiamento e mantém a cobrança integral da CBS e a etapa do IBS previstas para 1º de janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/"
     },
     {
       "data": "18/12/2026",
       "titulo": "Teto do Simples: ministro estima impacto de até R$ 100 bi ao ano",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/",
-      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Estimativa considera o teto de R$ 7 milhões previsto para 2029 no parecer em análise na Câmara. Limite vigente do Simples segue em R$ 4,8 milhões. Leia mais em https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/",
-      "novo": true
+      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Estimativa considera o teto de R$ 7 milhões previsto para 2029 no parecer em análise na Câmara. Limite vigente do Simples segue em R$ 4,8 milhões. Leia mais em https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/"
     },
     {
       "data": "18/12/2026",
       "titulo": "Reporto: Receita e CGIBS regulamentam transferência de bens",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
-      "resumo": "Ato conjunto estabelece regras para transferir bens adquiridos com suspensão de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/",
-      "novo": true
+      "resumo": "Ato conjunto estabelece regras para transferir bens adquiridos com suspensão de IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/"
     },
     {
       "data": "18/12/2026",
       "titulo": "Escala 5x2: como calcular VR, VA e VT na primeira recarga",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81926/escala-5x2-como-calcular-vr-va-e-vt-na-primeira-recarga/",
-      "resumo": "Veja como o DP deve conferir dias de trabalho, deslocamentos e cláusulas coletivas antes de calcular os vales na transição para a escala 5x2. Leia mais em https://www.contabeis.com.br/noticias/81926/escala-5x2-como-calcular-vr-va-e-vt-na-primeira-recarga/",
-      "novo": true
+      "resumo": "Veja como o DP deve conferir dias de trabalho, deslocamentos e cláusulas coletivas antes de calcular os vales na transição para a escala 5x2. Leia mais em https://www.contabeis.com.br/noticias/81926/escala-5x2-como-calcular-vr-va-e-vt-na-primeira-recarga/"
     },
     {
       "data": "18/12/2026",
       "titulo": "CFC anuncia suspensão temporária de sistemas online",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81925/cfc-anuncia-suspensao-temporaria-de-sistemas-online/",
-      "resumo": "Foto: Scott Graham / Unsplash · Licença Unsplash CFC anuncia pausa preventiva nos sistemas web após atualizações de segurança da Microsoft. Comunicado não informa prazo de retorno. Leia mais em https://www.contabeis.com.br/noticias/81925/cfc-anuncia-suspensao-temporaria-de-sistemas-online/",
-      "novo": true
+      "resumo": "Foto: Scott Graham / Unsplash · Licença Unsplash CFC anuncia pausa preventiva nos sistemas web após atualizações de segurança da Microsoft. Comunicado não informa prazo de retorno. Leia mais em https://www.contabeis.com.br/noticias/81925/cfc-anuncia-suspensao-temporaria-de-sistemas-online/"
     },
     {
       "data": "17/12/2026",
@@ -266,13 +266,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/",
       "resumo": "Observatório do STJ se reúne nesta quinta (17), às 16h, para discutir competência judicial e prevenção de litígios sobre IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "Imposto Seletivo terá regras transitórias em fevereiro",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/",
-      "resumo": "Lei 15.588 define 2 de fevereiro de 2027 como início do regime gradual do Imposto Seletivo. Leia mais em https://www.contabeis.com.br/noticias/81882/imposto-seletivo-tera-regras-transitorias-em-fevereiro/"
     }
   ],
   "nts_criticas_lucro_real": [
