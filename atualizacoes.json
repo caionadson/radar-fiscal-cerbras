@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-18T20:26:45-03:00",
+  "gerado_em": "2026-12-21T01:46:54-03:00",
   "versao": "2.0",
-  "revisao_radar": "18 dez/2026",
+  "revisao_radar": "21 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-18T20:26:38-03:00"
+        "verificado_em": "2026-12-21T01:46:47-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-18T20:26:39-03:00"
+        "verificado_em": "2026-12-21T01:46:49-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-18T20:26:40-03:00"
+        "verificado_em": "2026-12-21T01:46:49-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-18T20:26:42-03:00"
+        "verificado_em": "2026-12-21T01:46:51-03:00"
       }
     ]
   },
@@ -92,47 +92,83 @@
   "novas_normas": [],
   "noticias": [
     {
-      "data": "18/12/2026",
-      "titulo": "Fenacon promove ação solidária de Natal para 40 crianças do Instituto Mãos Solidárias",
+      "data": "21/12/2026",
+      "titulo": "Fenacon e CFC reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
       "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/fenacon-promove-acao-solidaria-de-natal-para-40-criancas-do-instituto-maos-solidarias/",
-      "resumo": "Diretores e colaboradores adotaram cartinhas e atenderam aos pedidos de Natal das crianças, em uma iniciativa marcada por união, carinho e generosidade A Fenacon realizou uma ação solidária de Natal que reuniu diretores e colaboradores em torno de um propósito: tornar a data mais especial para 40 crianças atendidas pelo Instituto Mãos Solidárias. A iniciativa […]"
+      "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
+      "resumo": "A Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) e o Conselho Federal de Contabilidade (CFC) apoiam o acordo institucional que prevê a ampliação do prazo de preparação para a implementação da Reforma Tributária do Consumo, com o adiamento do início de seus efeitos para 1º […]",
+      "novo": true
     },
     {
-      "data": "18/12/2026",
-      "titulo": "Receita publica versão 2.0 do leiaute e atualiza o Manual da DeCripto",
+      "data": "21/12/2026",
+      "titulo": "Governo propõe adiar início da CBS e do IBS para março de 2027",
       "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/receita-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto/",
-      "resumo": "Novo leiaute aplica-se exclusivamente aos prestadores de serviços de criptoativos e aperfeiçoa a declaração das informações previstas no Crypto-Asset Reporting Framework A Receita Federal publicou na quarta-feira (16/12), a versão 2.0 do Leiaute de Arquivo Digital de Dados da DeCripto e a correspondente atualização do Manual da DeCripto. As alterações aplicam-se exclusivamente "
+      "url": "https://fenacon.org.br/noticias/governo-propoe-adiar-inicio-da-cbs-e-do-ibs-para-marco-de-2027/",
+      "resumo": "Acordo apresentado ao STF prevê mais dois meses de testes da Reforma Tributária para adaptação das empresas; proposta depende de homologação do Supremo O governo federal acolheu o pedido de confederações empresariais para propor ao Supremo Tribunal Federal (STF) o adiamento, por dois meses, do início da nova etapa da Reforma Tributária. A proposta prevê […]",
+      "novo": true
     },
     {
-      "data": "18/12/2026",
-      "titulo": "Receita Federal amplia lista de benefícios tributários da Dirbi",
+      "data": "21/12/2026",
+      "titulo": "NFS-e Nacional publica Nota Técnica nº 011/2026 com o novo modelo para Plataformas e Serviços Digitais",
       "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/",
-      "resumo": "Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027 A Receita Federal publicou a Instrução Normativa RFB nº 2.353, de 30 de novembro de 2026, que atualiza a lista de benefícios tributários que devem ser informados na Declaração de […]"
+      "url": "https://fenacon.org.br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais/",
+      "resumo": "A NFS-e Digi foi criada para atender às particularidades das plataformas e dos prestadores de serviços digitais, permitindo o processamento de grandes volumes de operações e o atendimento às exigências da Reforma Tributária do Consumo A Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço Eletrônica de Padrão Nacional (SE/CGNFS-e) publica a Nota Técnica nº […]",
+      "novo": true
     },
     {
-      "data": "18/12/2026",
-      "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria/",
-      "resumo": "Robinson Barreirinhas diz que a Receita levará em conta a boa-fé dos contribuintes e alerta para possível lentidão no sistema Em audiência pública na Comissão de Finanças e Tributação da Câmara nesta quarta-feira (16), o secretário da Receita Federal, Robinson Barreirinhas, disse que o órgão pretende apoiar os contribuintes que não conseguirem se preparar a […]"
+      "data": "20/12/2026",
+      "titulo": "IBS e CBS por fora: como recalcular preço e margem",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
+      "resumo": "Veja como calcular IBS e CBS por fora, simular o preço final e medir a perda de margem quando a empresa mantém o valor cobrado do cliente. Leia mais em https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
+      "novo": true
     },
     {
-      "data": "18/12/2026",
-      "titulo": "Destinação do Imposto de Renda pode transformar vidas sem custos adicionais para empresas",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
-      "resumo": "Por Poliana NunesComunicação CFC Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, […]"
+      "data": "19/12/2026",
+      "titulo": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
+      "resumo": "O Conselho Federal de Contabilidade (CFC) e a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) apoiam o acordo institucional que prevê a ampliação do prazo de preparação para a implementação da Reforma Tributária do Consumo, com o adiamento do início de seus efeitos para 1º de março de 2027.",
+      "novo": true
+    },
+    {
+      "data": "19/12/2026",
+      "titulo": "Prestação de contas do PEPC referente a 2026 será realizada em fevereiro de 2027",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/prestacao-de-contas-do-pepc-referente-a-2026-sera-realizada-em-fevereiro-de-2027/",
+      "resumo": "Profissionais da contabilidade sujeitos ao cumprimento do Programa deverão apresentar as informações relativas às atividades de educação profissional continuada desenvolvidas ao longo de 2026. O Conselho Federal de Contabilidade (CFC) informa que o período para a prestação de contas do Programa de Educação Profissional Continuada (PEPC), referente ao exercício de 2026, será de ",
+      "novo": true
+    },
+    {
+      "data": "19/12/2026",
+      "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
+      "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operações de seguros, resseguros, previdência complementar aberta, capitalização e intermediação sujeitas ",
+      "novo": true
+    },
+    {
+      "data": "19/12/2026",
+      "titulo": "EFD-Reinf: como lançar nota de dezembro paga em janeiro",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
+      "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota de prestador PJ emitida em dezembro e paga em janeiro pode gerar registros em duas competências. Veja como separar IRRF, INSS e CSLL . Leia mais em https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
+      "novo": true
+    },
+    {
+      "data": "19/12/2026",
+      "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
+      "resumo": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
+      "novo": true
     },
     {
       "data": "18/12/2026",
       "titulo": "Bahia encerra prazo para negociar dívidas com até 95% de desconto",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/",
-      "resumo": "Contribuintes têm até 18 de dezembro para aderir à transação tributária estadual, que reduz multas e juros de débitos inscritos em dívida ativa. Leia mais em https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/",
-      "novo": true
+      "resumo": "Contribuintes têm até 18 de dezembro para aderir à transação tributária estadual, que reduz multas e juros de débitos inscritos em dívida ativa. Leia mais em https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/"
     },
     {
       "data": "18/12/2026",
@@ -191,6 +227,41 @@
       "resumo": "Foto: Scott Graham / Unsplash · Licença Unsplash CFC anuncia pausa preventiva nos sistemas web após atualizações de segurança da Microsoft. Comunicado não informa prazo de retorno. Leia mais em https://www.contabeis.com.br/noticias/81925/cfc-anuncia-suspensao-temporaria-de-sistemas-online/"
     },
     {
+      "data": "18/12/2026",
+      "titulo": "Fenacon promove ação solidária de Natal para 40 crianças do Instituto Mãos Solidárias",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/fenacon-promove-acao-solidaria-de-natal-para-40-criancas-do-instituto-maos-solidarias/",
+      "resumo": "Diretores e colaboradores adotaram cartinhas e atenderam aos pedidos de Natal das crianças, em uma iniciativa marcada por união, carinho e generosidade A Fenacon realizou uma ação solidária de Natal que reuniu diretores e colaboradores em torno de um propósito: tornar a data mais especial para 40 crianças atendidas pelo Instituto Mãos Solidárias. A iniciativa […]"
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Receita publica versão 2.0 do leiaute e atualiza o Manual da DeCripto",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/receita-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto/",
+      "resumo": "Novo leiaute aplica-se exclusivamente aos prestadores de serviços de criptoativos e aperfeiçoa a declaração das informações previstas no Crypto-Asset Reporting Framework A Receita Federal publicou na quarta-feira (16/12), a versão 2.0 do Leiaute de Arquivo Digital de Dados da DeCripto e a correspondente atualização do Manual da DeCripto. As alterações aplicam-se exclusivamente "
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Receita Federal amplia lista de benefícios tributários da Dirbi",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/",
+      "resumo": "Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027 A Receita Federal publicou a Instrução Normativa RFB nº 2.353, de 30 de novembro de 2026, que atualiza a lista de benefícios tributários que devem ser informados na Declaração de […]"
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria/",
+      "resumo": "Robinson Barreirinhas diz que a Receita levará em conta a boa-fé dos contribuintes e alerta para possível lentidão no sistema Em audiência pública na Comissão de Finanças e Tributação da Câmara nesta quarta-feira (16), o secretário da Receita Federal, Robinson Barreirinhas, disse que o órgão pretende apoiar os contribuintes que não conseguirem se preparar a […]"
+    },
+    {
+      "data": "18/12/2026",
+      "titulo": "Destinação do Imposto de Renda pode transformar vidas sem custos adicionais para empresas",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
+      "resumo": "Por Poliana NunesComunicação CFC Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, […]"
+    },
+    {
       "data": "17/12/2026",
       "titulo": "CFC divulgará resultado final do EQT 2/2026 no dia 22 de dezembro",
       "fonte": "CFC",
@@ -203,69 +274,6 @@
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
       "resumo": "Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, contribuindo diretamente para projetos sociais se"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "Ampliado o prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/ampliado-o-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027/",
-      "resumo": "Regime transitório dá mais tempo para quitar o saldo definitivo dos novos tributos, e o contribuinte deve recolher um valor estimado no mês seguinte ao de cada apuração A Receita Federal e o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS) criaram um regime transitório para o pagamento da Contribuição Social sobre Bens e […]"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "STF mantém início da CBS e do IBS em 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/",
-      "resumo": "Dias Toffoli negou pedido para adiar a cobrança da CBS e do IBS , prevista para 1º de janeiro de 2027. Decisão ainda será analisada pelo Plenário. Leia mais em https://www.contabeis.com.br/noticias/81904/stf-mantem-inicio-da-cbs-e-do-ibs-em-2027/"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "Reforma Tributária exige análise de contratos públicos",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/",
-      "resumo": "Nota técnica reúne critérios para avaliar impactos do IBS e da CBS em contratos administrativos. Leia mais em https://www.contabeis.com.br/noticias/81913/reforma-tributaria-exige-analise-de-contratos-publicos/"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "STJ admite deduzir bônus e remuneração variável do IRPJ",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81902/stj-admite-deduzir-bonus-e-remuneracao-variavel-do-irpj/",
-      "resumo": "Decisão da 2ª Turma reconhece a dedutibilidade de remunerações variáveis de diretores e conselheiros contratados no lucro real , desde que cumpridos requisitos. Leia mais em https://www.contabeis.com.br/noticias/81902/stj-admite-deduzir-bonus-e-remuneracao-variavel-do-irpj/"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "Senado aprova mudanças na regulamentação da Reforma Tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/",
-      "resumo": "Propostas tratam de diferimento do IBS e da CBS para operações com produtos in natura e reciclagem, incentivos fiscais para diferentes setores e manutenção de créditos tributários para entidades filantrópicas Por Comunicação Fenacon O Senado Federal aprovou, nesta quarta-feira (16), um conjunto de propostas que altera pontos da regulamentação da Reforma Tributária. As medidas a"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "Senado aprova direitos para trabalhadores de cozinhas industriais",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/",
-      "resumo": "Projeto prevê piso salarial, jornada e proteção à saúde para profissionais de refeições coletivas. Leia mais em https://www.contabeis.com.br/noticias/81887/senado-aprova-direitos-para-trabalhadores-de-cozinhas-industriais/"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "EFD-Contribuições: versão 6.2.1 do PGE corrige erro em SCP",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81894/efd-contribuicoes-versao-6-2-1-do-pge-corrige-erro-em-scp/",
-      "resumo": "A Receita Federal liberou o PGE 6.2.1 da EFD-Contribuições para corrigir falha na apuração de SCP. A versão anterior pode ser usada até 27 de dezembro. Leia mais em https://www.contabeis.com.br/noticias/81894/efd-contribuicoes-versao-6-2-1-do-pge-corrige-erro-em-scp/"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "Escala 5x2 pode mudar valores de VR, VA e VT?",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/",
-      "resumo": "Mudança na jornada não autoriza corte automático de benefícios; regras dependem da forma de concessão e de negociação coletiva. Leia mais em https://www.contabeis.com.br/noticias/81891/escala-5x2-pode-mudar-valores-de-vr-va-e-vt/"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "STJ discute hoje (17) competência judicial para ações de IBS e CBS",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/",
-      "resumo": "Observatório do STJ se reúne nesta quinta (17), às 16h, para discutir competência judicial e prevenção de litígios sobre IBS e CBS . Leia mais em https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/"
     }
   ],
   "nts_criticas_lucro_real": [
