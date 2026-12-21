@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-21T01:46:54-03:00",
+  "gerado_em": "2026-12-21T11:39:17-03:00",
   "versao": "2.0",
   "revisao_radar": "21 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-21T01:46:47-03:00"
+        "verificado_em": "2026-12-21T11:39:11-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-21T01:46:49-03:00"
+        "verificado_em": "2026-12-21T11:39:12-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-21T01:46:49-03:00"
+        "verificado_em": "2026-12-21T11:39:12-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-21T01:46:51-03:00"
+        "verificado_em": "2026-12-21T11:39:15-03:00"
       }
     ]
   },
@@ -96,23 +96,28 @@
       "titulo": "Fenacon e CFC reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
-      "resumo": "A Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) e o Conselho Federal de Contabilidade (CFC) apoiam o acordo institucional que prevê a ampliação do prazo de preparação para a implementação da Reforma Tributária do Consumo, com o adiamento do início de seus efeitos para 1º […]",
-      "novo": true
+      "resumo": "A Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) e o Conselho Federal de Contabilidade (CFC) apoiam o acordo institucional que prevê a ampliação do prazo de preparação para a implementação da Reforma Tributária do Consumo, com o adiamento do início de seus efeitos para 1º […]"
     },
     {
       "data": "21/12/2026",
       "titulo": "Governo propõe adiar início da CBS e do IBS para março de 2027",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/governo-propoe-adiar-inicio-da-cbs-e-do-ibs-para-marco-de-2027/",
-      "resumo": "Acordo apresentado ao STF prevê mais dois meses de testes da Reforma Tributária para adaptação das empresas; proposta depende de homologação do Supremo O governo federal acolheu o pedido de confederações empresariais para propor ao Supremo Tribunal Federal (STF) o adiamento, por dois meses, do início da nova etapa da Reforma Tributária. A proposta prevê […]",
-      "novo": true
+      "resumo": "Acordo apresentado ao STF prevê mais dois meses de testes da Reforma Tributária para adaptação das empresas; proposta depende de homologação do Supremo O governo federal acolheu o pedido de confederações empresariais para propor ao Supremo Tribunal Federal (STF) o adiamento, por dois meses, do início da nova etapa da Reforma Tributária. A proposta prevê […]"
     },
     {
       "data": "21/12/2026",
       "titulo": "NFS-e Nacional publica Nota Técnica nº 011/2026 com o novo modelo para Plataformas e Serviços Digitais",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais/",
-      "resumo": "A NFS-e Digi foi criada para atender às particularidades das plataformas e dos prestadores de serviços digitais, permitindo o processamento de grandes volumes de operações e o atendimento às exigências da Reforma Tributária do Consumo A Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço Eletrônica de Padrão Nacional (SE/CGNFS-e) publica a Nota Técnica nº […]",
+      "resumo": "A NFS-e Digi foi criada para atender às particularidades das plataformas e dos prestadores de serviços digitais, permitindo o processamento de grandes volumes de operações e o atendimento às exigências da Reforma Tributária do Consumo A Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço Eletrônica de Padrão Nacional (SE/CGNFS-e) publica a Nota Técnica nº […]"
+    },
+    {
+      "data": "21/12/2026",
+      "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
+      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
       "novo": true
     },
     {
@@ -120,48 +125,42 @@
       "titulo": "IBS e CBS por fora: como recalcular preço e margem",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
-      "resumo": "Veja como calcular IBS e CBS por fora, simular o preço final e medir a perda de margem quando a empresa mantém o valor cobrado do cliente. Leia mais em https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
-      "novo": true
+      "resumo": "Veja como calcular IBS e CBS por fora, simular o preço final e medir a perda de margem quando a empresa mantém o valor cobrado do cliente. Leia mais em https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/"
     },
     {
       "data": "19/12/2026",
       "titulo": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
-      "resumo": "O Conselho Federal de Contabilidade (CFC) e a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) apoiam o acordo institucional que prevê a ampliação do prazo de preparação para a implementação da Reforma Tributária do Consumo, com o adiamento do início de seus efeitos para 1º de março de 2027.",
-      "novo": true
+      "resumo": "O Conselho Federal de Contabilidade (CFC) e a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) apoiam o acordo institucional que prevê a ampliação do prazo de preparação para a implementação da Reforma Tributária do Consumo, com o adiamento do início de seus efeitos para 1º de março de 2027."
     },
     {
       "data": "19/12/2026",
       "titulo": "Prestação de contas do PEPC referente a 2026 será realizada em fevereiro de 2027",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/prestacao-de-contas-do-pepc-referente-a-2026-sera-realizada-em-fevereiro-de-2027/",
-      "resumo": "Profissionais da contabilidade sujeitos ao cumprimento do Programa deverão apresentar as informações relativas às atividades de educação profissional continuada desenvolvidas ao longo de 2026. O Conselho Federal de Contabilidade (CFC) informa que o período para a prestação de contas do Programa de Educação Profissional Continuada (PEPC), referente ao exercício de 2026, será de ",
-      "novo": true
+      "resumo": "Profissionais da contabilidade sujeitos ao cumprimento do Programa deverão apresentar as informações relativas às atividades de educação profissional continuada desenvolvidas ao longo de 2026. O Conselho Federal de Contabilidade (CFC) informa que o período para a prestação de contas do Programa de Educação Profissional Continuada (PEPC), referente ao exercício de 2026, será de "
     },
     {
       "data": "19/12/2026",
       "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
-      "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operações de seguros, resseguros, previdência complementar aberta, capitalização e intermediação sujeitas ",
-      "novo": true
+      "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operações de seguros, resseguros, previdência complementar aberta, capitalização e intermediação sujeitas "
     },
     {
       "data": "19/12/2026",
       "titulo": "EFD-Reinf: como lançar nota de dezembro paga em janeiro",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
-      "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota de prestador PJ emitida em dezembro e paga em janeiro pode gerar registros em duas competências. Veja como separar IRRF, INSS e CSLL . Leia mais em https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
-      "novo": true
+      "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota de prestador PJ emitida em dezembro e paga em janeiro pode gerar registros em duas competências. Veja como separar IRRF, INSS e CSLL . Leia mais em https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/"
     },
     {
       "data": "19/12/2026",
       "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
-      "resumo": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
-      "novo": true
+      "resumo": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/"
     },
     {
       "data": "18/12/2026",
@@ -267,13 +266,6 @@
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/cfc-divulgara-resultado-final-do-eqt-2-2026-no-dia-22-de-dezembro/",
       "resumo": "O Conselho Federal de Contabilidade (CFC) informa que o resultado final da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 será publicado no dia 22 de dezembro, em adequação ao cronograma inicialmente previsto para o dia 18 de dezembro. O ajuste pontual no cronograma destina-se à conclusão dos procedimentos de conferência e validação cadastral dos candidatos, etapa adm"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "Destinação do Imposto de Renda pode transformar vidas sem custos adicionais para empresas",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
-      "resumo": "Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, contribuindo diretamente para projetos sociais se"
     }
   ],
   "nts_criticas_lucro_real": [
