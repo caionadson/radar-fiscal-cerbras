@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-21T11:39:17-03:00",
+  "gerado_em": "2026-12-21T19:52:52-03:00",
   "versao": "2.0",
   "revisao_radar": "21 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-21T11:39:11-03:00"
+        "verificado_em": "2026-12-21T19:52:46-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-21T11:39:12-03:00"
+        "verificado_em": "2026-12-21T19:52:47-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-21T11:39:12-03:00"
+        "verificado_em": "2026-12-21T19:52:48-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-21T11:39:15-03:00"
+        "verificado_em": "2026-12-21T19:52:49-03:00"
       }
     ]
   },
@@ -93,6 +93,22 @@
   "noticias": [
     {
       "data": "21/12/2026",
+      "titulo": "Reforma Tributária adiada: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/reforma-tributaria-cobranca-dos-novos-tributos-comeca-em-1o-de-marco-de-2027-fenacon-e-cfc-reforcam-atuacao-no-stf/",
+      "resumo": "Decisão homologa acordo que amplia o prazo de adaptação dos contribuintes ao novo sistema tributário. Entidades buscam contribuir tecnicamente para o debate jurídico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou, nesta segunda-feira (21/12), o acordo que estabelece o dia 1º de março de 2027 como marco temporal excepcional, único e improrrogável para […]",
+      "novo": true
+    },
+    {
+      "data": "21/12/2026",
+      "titulo": "Fenacon e CFC solicitam ingresso como amicus curiae no STF em ação sobre a Reforma Tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ingresso-como-amicus-curiae-no-stf-em-acao-sobre-a-reforma-tributaria/",
+      "resumo": "Entidades buscam contribuir tecnicamente para o debate jurídico, reforçando a necessidade de segurança jurídica, previsibilidade e condições operacionais adequadas aos contribuintes A Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) e o Conselho Federal de Contabilidade (CFC) requereram ingresso ",
+      "novo": true
+    },
+    {
+      "data": "21/12/2026",
       "titulo": "Fenacon e CFC reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
@@ -114,11 +130,26 @@
     },
     {
       "data": "21/12/2026",
+      "titulo": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
+      "resumo": "Decisão de Dias Toffoli fixa 1º de março de 2027 para a nova cobrança e mantém as regras atuais em janeiro e fevereiro. O acordo segue para exame do Plenário. Leia mais em https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
+      "novo": true
+    },
+    {
+      "data": "21/12/2026",
+      "titulo": "Balanço de 2026: mudanças que afetam empresas e trabalhadores",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
+      "resumo": "Veja as principais mudanças tributárias e trabalhistas de 2026, do IR zero até R$ 5 mil à adaptação à reforma tributária e às regras para 2027. Leia mais em https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
+      "novo": true
+    },
+    {
+      "data": "21/12/2026",
       "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
-      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
-      "novo": true
+      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/"
     },
     {
       "data": "20/12/2026",
@@ -146,7 +177,7 @@
       "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
-      "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas referentes com a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operações de seguros, resseguros, previdência complementar aberta, capitalização e intermediação sujeitas "
+      "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas sobre a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operações de seguros, resseguros, previdência complementar aberta, capitalização e intermediação sujeitas ao regime"
     },
     {
       "data": "19/12/2026",
@@ -238,34 +269,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/receita-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto/",
       "resumo": "Novo leiaute aplica-se exclusivamente aos prestadores de serviços de criptoativos e aperfeiçoa a declaração das informações previstas no Crypto-Asset Reporting Framework A Receita Federal publicou na quarta-feira (16/12), a versão 2.0 do Leiaute de Arquivo Digital de Dados da DeCripto e a correspondente atualização do Manual da DeCripto. As alterações aplicam-se exclusivamente "
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "Receita Federal amplia lista de benefícios tributários da Dirbi",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi/",
-      "resumo": "Atualização inclui 38 novos itens na declaração, contempla a Contribuição sobre Bens e Serviços (CBS) e estabelece novas obrigações a partir de janeiro de 2027 A Receita Federal publicou a Instrução Normativa RFB nº 2.353, de 30 de novembro de 2026, que atualiza a lista de benefícios tributários que devem ser informados na Declaração de […]"
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria/",
-      "resumo": "Robinson Barreirinhas diz que a Receita levará em conta a boa-fé dos contribuintes e alerta para possível lentidão no sistema Em audiência pública na Comissão de Finanças e Tributação da Câmara nesta quarta-feira (16), o secretário da Receita Federal, Robinson Barreirinhas, disse que o órgão pretende apoiar os contribuintes que não conseguirem se preparar a […]"
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "Destinação do Imposto de Renda pode transformar vidas sem custos adicionais para empresas",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/destinacao-do-imposto-de-renda-pode-transformar-vidas-sem-custos-adicionais-para-empresas/",
-      "resumo": "Por Poliana NunesComunicação CFC Parte do imposto que já seria pago aos cofres públicos pode se transformar em oportunidades, proteção e melhores condições de vida para crianças, adolescentes e pessoas idosas. Até o último dia do expediente bancário de dezembro, empresas tributadas pelo Lucro Real podem destinar recursos aos fundos que atendem a esses públicos, […]"
-    },
-    {
-      "data": "17/12/2026",
-      "titulo": "CFC divulgará resultado final do EQT 2/2026 no dia 22 de dezembro",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/cfc-divulgara-resultado-final-do-eqt-2-2026-no-dia-22-de-dezembro/",
-      "resumo": "O Conselho Federal de Contabilidade (CFC) informa que o resultado final da 2ª edição do Exame de Qualificação Técnica (EQT) de 2026 será publicado no dia 22 de dezembro, em adequação ao cronograma inicialmente previsto para o dia 18 de dezembro. O ajuste pontual no cronograma destina-se à conclusão dos procedimentos de conferência e validação cadastral dos candidatos, etapa adm"
     }
   ],
   "nts_criticas_lucro_real": [
