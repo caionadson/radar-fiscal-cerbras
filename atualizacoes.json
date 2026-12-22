@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-22T03:00:40-03:00",
+  "gerado_em": "2026-12-22T12:39:56-03:00",
   "versao": "2.0",
   "revisao_radar": "22 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-22T03:00:33-03:00"
+        "verificado_em": "2026-12-22T12:39:49-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-22T03:00:34-03:00"
+        "verificado_em": "2026-12-22T12:39:50-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-22T03:00:35-03:00"
+        "verificado_em": "2026-12-22T12:39:51-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-22T03:00:37-03:00"
+        "verificado_em": "2026-12-22T12:39:53-03:00"
       }
     ]
   },
@@ -103,15 +103,21 @@
       "titulo": "Adiamento da Reforma Tributária não deve interromper preparação das empresas, afirma diretor da Fenacon",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/adiamento-da-reforma-tributaria-nao-deve-interromper-preparacao-das-empresas-afirma-diretor-da-fenacon/",
-      "resumo": "Em entrevista ao Jornal do Comércio, Wilson Gimenez Junior comentou a negociação com o STF e os desafios operacionais da transição tributária O diretor técnico da Fenacon, Wilson Gimenez Junior, concedeu entrevista ao Jornal do Comércio, do Rio Grande do Sul, sobre a possibilidade de o Supremo Tribunal Federal (STF) homologar o acordo que prevê […]",
-      "novo": true
+      "resumo": "Em entrevista ao Jornal do Comércio, Wilson Gimenez Junior comentou a negociação com o STF e os desafios operacionais da transição tributária O diretor técnico da Fenacon, Wilson Gimenez Junior, concedeu entrevista ao Jornal do Comércio, do Rio Grande do Sul, sobre a possibilidade de o Supremo Tribunal Federal (STF) homologar o acordo que prevê […]"
     },
     {
       "data": "22/12/2026",
       "titulo": "Informe Técnico divulga tabelas do Imposto Seletivo para documentos fiscais eletrônicos",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/",
-      "resumo": "Documento 2026.004 apresenta códigos de classificação tributária, indicadores de situação tributária e relação de produtos sujeitos ao imposto, com orientações para o preenchimento da NF-e e da NFC-e Por Comunicação Fenacon Foi publicado em 18 de dezembro de 2026 o Informe Técnico 2026.004, versão 1.00, que divulga as tabelas necessárias à classificação e à tributação […]",
+      "resumo": "Documento 2026.004 apresenta códigos de classificação tributária, indicadores de situação tributária e relação de produtos sujeitos ao imposto, com orientações para o preenchimento da NF-e e da NFC-e Por Comunicação Fenacon Foi publicado em 18 de dezembro de 2026 o Informe Técnico 2026.004, versão 1.00, que divulga as tabelas necessárias à classificação e à tributação […]"
+    },
+    {
+      "data": "22/12/2026",
+      "titulo": "Férias coletivas: regras, prazos e pagamento previstos na CLT",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/",
+      "resumo": "Entenda quem pode entrar em férias coletivas, os prazos de comunicação, como funciona o pagamento e quais regras a empresa deve cumprir. Leia mais em https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/",
       "novo": true
     },
     {
@@ -260,13 +266,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81926/escala-5x2-como-calcular-vr-va-e-vt-na-primeira-recarga/",
       "resumo": "Veja como o DP deve conferir dias de trabalho, deslocamentos e cláusulas coletivas antes de calcular os vales na transição para a escala 5x2. Leia mais em https://www.contabeis.com.br/noticias/81926/escala-5x2-como-calcular-vr-va-e-vt-na-primeira-recarga/"
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "CFC anuncia suspensão temporária de sistemas online",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81925/cfc-anuncia-suspensao-temporaria-de-sistemas-online/",
-      "resumo": "Foto: Scott Graham / Unsplash · Licença Unsplash CFC anuncia pausa preventiva nos sistemas web após atualizações de segurança da Microsoft. Comunicado não informa prazo de retorno. Leia mais em https://www.contabeis.com.br/noticias/81925/cfc-anuncia-suspensao-temporaria-de-sistemas-online/"
     }
   ],
   "nts_criticas_lucro_real": [
