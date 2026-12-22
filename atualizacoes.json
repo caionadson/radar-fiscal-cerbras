@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-21T19:52:52-03:00",
+  "gerado_em": "2026-12-22T03:00:40-03:00",
   "versao": "2.0",
-  "revisao_radar": "21 dez/2026",
+  "revisao_radar": "22 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-21T19:52:46-03:00"
+        "verificado_em": "2026-12-22T03:00:33-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-21T19:52:47-03:00"
+        "verificado_em": "2026-12-22T03:00:34-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-21T19:52:48-03:00"
+        "verificado_em": "2026-12-22T03:00:35-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-21T19:52:49-03:00"
+        "verificado_em": "2026-12-22T03:00:37-03:00"
       }
     ]
   },
@@ -92,11 +92,26 @@
   "novas_normas": [],
   "noticias": [
     {
-      "data": "21/12/2026",
+      "data": "22/12/2026",
       "titulo": "Reforma Tributária adiada: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/reforma-tributaria-cobranca-dos-novos-tributos-comeca-em-1o-de-marco-de-2027-fenacon-e-cfc-reforcam-atuacao-no-stf/",
-      "resumo": "Decisão homologa acordo que amplia o prazo de adaptação dos contribuintes ao novo sistema tributário. Entidades buscam contribuir tecnicamente para o debate jurídico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou, nesta segunda-feira (21/12), o acordo que estabelece o dia 1º de março de 2027 como marco temporal excepcional, único e improrrogável para […]",
+      "resumo": "Decisão homologa acordo que amplia o prazo de adaptação dos contribuintes ao novo sistema tributário. Entidades buscam contribuir tecnicamente para o debate jurídico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou, nesta segunda-feira (21/12), o acordo que estabelece o dia 1º de março de 2027 como marco temporal excepcional, único e improrrogável para […]"
+    },
+    {
+      "data": "22/12/2026",
+      "titulo": "Adiamento da Reforma Tributária não deve interromper preparação das empresas, afirma diretor da Fenacon",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/adiamento-da-reforma-tributaria-nao-deve-interromper-preparacao-das-empresas-afirma-diretor-da-fenacon/",
+      "resumo": "Em entrevista ao Jornal do Comércio, Wilson Gimenez Junior comentou a negociação com o STF e os desafios operacionais da transição tributária O diretor técnico da Fenacon, Wilson Gimenez Junior, concedeu entrevista ao Jornal do Comércio, do Rio Grande do Sul, sobre a possibilidade de o Supremo Tribunal Federal (STF) homologar o acordo que prevê […]",
+      "novo": true
+    },
+    {
+      "data": "22/12/2026",
+      "titulo": "Informe Técnico divulga tabelas do Imposto Seletivo para documentos fiscais eletrônicos",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/",
+      "resumo": "Documento 2026.004 apresenta códigos de classificação tributária, indicadores de situação tributária e relação de produtos sujeitos ao imposto, com orientações para o preenchimento da NF-e e da NFC-e Por Comunicação Fenacon Foi publicado em 18 de dezembro de 2026 o Informe Técnico 2026.004, versão 1.00, que divulga as tabelas necessárias à classificação e à tributação […]",
       "novo": true
     },
     {
@@ -104,8 +119,7 @@
       "titulo": "Fenacon e CFC solicitam ingresso como amicus curiae no STF em ação sobre a Reforma Tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ingresso-como-amicus-curiae-no-stf-em-acao-sobre-a-reforma-tributaria/",
-      "resumo": "Entidades buscam contribuir tecnicamente para o debate jurídico, reforçando a necessidade de segurança jurídica, previsibilidade e condições operacionais adequadas aos contribuintes A Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) e o Conselho Federal de Contabilidade (CFC) requereram ingresso ",
-      "novo": true
+      "resumo": "Entidades buscam contribuir tecnicamente para o debate jurídico, reforçando a necessidade de segurança jurídica, previsibilidade e condições operacionais adequadas aos contribuintes A Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) e o Conselho Federal de Contabilidade (CFC) requereram ingresso "
     },
     {
       "data": "21/12/2026",
@@ -113,6 +127,27 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
       "resumo": "A Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) e o Conselho Federal de Contabilidade (CFC) apoiam o acordo institucional que prevê a ampliação do prazo de preparação para a implementação da Reforma Tributária do Consumo, com o adiamento do início de seus efeitos para 1º […]"
+    },
+    {
+      "data": "21/12/2026",
+      "titulo": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
+      "resumo": "Decisão de Dias Toffoli fixa 1º de março de 2027 para a nova cobrança e mantém as regras atuais em janeiro e fevereiro. O acordo segue para exame do Plenário. Leia mais em https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/"
+    },
+    {
+      "data": "21/12/2026",
+      "titulo": "Balanço de 2026: mudanças que afetam empresas e trabalhadores",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
+      "resumo": "Veja as principais mudanças tributárias e trabalhistas de 2026, do IR zero até R$ 5 mil à adaptação à reforma tributária e às regras para 2027. Leia mais em https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/"
+    },
+    {
+      "data": "21/12/2026",
+      "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
+      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/"
     },
     {
       "data": "21/12/2026",
@@ -127,29 +162,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais/",
       "resumo": "A NFS-e Digi foi criada para atender às particularidades das plataformas e dos prestadores de serviços digitais, permitindo o processamento de grandes volumes de operações e o atendimento às exigências da Reforma Tributária do Consumo A Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço Eletrônica de Padrão Nacional (SE/CGNFS-e) publica a Nota Técnica nº […]"
-    },
-    {
-      "data": "21/12/2026",
-      "titulo": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
-      "resumo": "Decisão de Dias Toffoli fixa 1º de março de 2027 para a nova cobrança e mantém as regras atuais em janeiro e fevereiro. O acordo segue para exame do Plenário. Leia mais em https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
-      "novo": true
-    },
-    {
-      "data": "21/12/2026",
-      "titulo": "Balanço de 2026: mudanças que afetam empresas e trabalhadores",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
-      "resumo": "Veja as principais mudanças tributárias e trabalhistas de 2026, do IR zero até R$ 5 mil à adaptação à reforma tributária e às regras para 2027. Leia mais em https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
-      "novo": true
-    },
-    {
-      "data": "21/12/2026",
-      "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
-      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/"
     },
     {
       "data": "20/12/2026",
@@ -255,20 +267,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81925/cfc-anuncia-suspensao-temporaria-de-sistemas-online/",
       "resumo": "Foto: Scott Graham / Unsplash · Licença Unsplash CFC anuncia pausa preventiva nos sistemas web após atualizações de segurança da Microsoft. Comunicado não informa prazo de retorno. Leia mais em https://www.contabeis.com.br/noticias/81925/cfc-anuncia-suspensao-temporaria-de-sistemas-online/"
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "Fenacon promove ação solidária de Natal para 40 crianças do Instituto Mãos Solidárias",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/fenacon-promove-acao-solidaria-de-natal-para-40-criancas-do-instituto-maos-solidarias/",
-      "resumo": "Diretores e colaboradores adotaram cartinhas e atenderam aos pedidos de Natal das crianças, em uma iniciativa marcada por união, carinho e generosidade A Fenacon realizou uma ação solidária de Natal que reuniu diretores e colaboradores em torno de um propósito: tornar a data mais especial para 40 crianças atendidas pelo Instituto Mãos Solidárias. A iniciativa […]"
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "Receita publica versão 2.0 do leiaute e atualiza o Manual da DeCripto",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/receita-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto/",
-      "resumo": "Novo leiaute aplica-se exclusivamente aos prestadores de serviços de criptoativos e aperfeiçoa a declaração das informações previstas no Crypto-Asset Reporting Framework A Receita Federal publicou na quarta-feira (16/12), a versão 2.0 do Leiaute de Arquivo Digital de Dados da DeCripto e a correspondente atualização do Manual da DeCripto. As alterações aplicam-se exclusivamente "
     }
   ],
   "nts_criticas_lucro_real": [
