@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-22T23:00:17-03:00",
+  "gerado_em": "2026-12-23T05:40:59-03:00",
   "versao": "2.0",
-  "revisao_radar": "22 dez/2026",
+  "revisao_radar": "23 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-22T23:00:06-03:00"
+        "verificado_em": "2026-12-23T05:40:50-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-22T23:00:11-03:00"
+        "verificado_em": "2026-12-23T05:40:52-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-22T23:00:12-03:00"
+        "verificado_em": "2026-12-23T05:40:53-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-22T23:00:14-03:00"
+        "verificado_em": "2026-12-23T05:40:55-03:00"
       }
     ]
   },
@@ -92,18 +92,34 @@
   "novas_normas": [],
   "noticias": [
     {
+      "data": "23/12/2026",
+      "titulo": "Contabilidade ganha voz no STF: Fenacon e CFC integram debate sobre a Reforma Tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/",
+      "resumo": "STF admite Fenacon e CFC em ação sobre a Reforma Tributária do Consumo. Após pedido de destaque do ministro Flávio Dino, a análise da homologação do acordo seguirá no Plenário físico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, […]"
+    },
+    {
+      "data": "23/12/2026",
+      "titulo": "Da guia única ao crédito tributário: a encruzilhada dos pequenos negócios na reforma tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/da-guia-unica-ao-credito-tributario-a-encruzilhada-dos-pequenos-negocios-na-reforma-tributaria/",
+      "resumo": "Embora o regime continue existindo, negócios que atendem outras empresas enfrentam alta exposição a partir de 2027; especialista detalha cinco etapas para evitar perdas financeiras Por Silvia Pimentel Mais de 76% das empresas ativas no país – o equivalente a 20,9 milhões de negócios em um universo de 27,99 milhões – pagam seus tributos por […]",
+      "novo": true
+    },
+    {
+      "data": "23/12/2026",
+      "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/reforma-tributaria/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros-e-servidores/",
+      "resumo": "Membros exercerão funções consultivas, preventivas, educativas, orientadoras e de instrução ética O Comitê Gestor do Imposto Sobre Bens e Serviços formalizou a instalação, durante reunião realizada por videoconferência nesta terça-feira (22/12), de sua Comissão de Ética, instituída por intermédio da Resolução CGIBS nº 21, de 30 de novembro de 2026. A Portaria CGIBS nº 15 […]",
+      "novo": true
+    },
+    {
       "data": "22/12/2026",
       "titulo": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/",
       "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu o CFC e a Fenacon como amici curiae na Ação Direta de Inconstitucionalidade (ADI) 8.053, que trata da implementação da Reforma Tributária do Consumo. No voto de 21 de dezembro, o relator também registrou a adesão das entidades ao acordo que estabelece um prazo adicional para a adaptação ao novo sistema tributár"
-    },
-    {
-      "data": "22/12/2026",
-      "titulo": "Contabilidade ganha voz no STF: Fenacon e CFC integram debate sobre a Reforma Tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/",
-      "resumo": "STF admite Fenacon e CFC em ação sobre a Reforma Tributária do Consumo. Após pedido de destaque do ministro Flávio Dino, a análise da homologação do acordo seguirá no Plenário físico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, […]"
     },
     {
       "data": "22/12/2026",
@@ -121,24 +137,17 @@
     },
     {
       "data": "22/12/2026",
-      "titulo": "Informe Técnico divulga tabelas do Imposto Seletivo para documentos fiscais eletrônicos",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/",
-      "resumo": "Documento 2026.004 apresenta códigos de classificação tributária, indicadores de situação tributária e relação de produtos sujeitos ao imposto, com orientações para o preenchimento da NF-e e da NFC-e Por Comunicação Fenacon Foi publicado em 18 de dezembro de 2026 o Informe Técnico 2026.004, versão 1.00, que divulga as tabelas necessárias à classificação e à tributação […]"
-    },
-    {
-      "data": "22/12/2026",
       "titulo": "Férias coletivas: regras, prazos e pagamento previstos na CLT",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/",
       "resumo": "Entenda quem pode entrar em férias coletivas, os prazos de comunicação, como funciona o pagamento e quais regras a empresa deve cumprir. Leia mais em https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/"
     },
     {
-      "data": "21/12/2026",
-      "titulo": "Fenacon e CFC solicitam ingresso como amicus curiae no STF em ação sobre a Reforma Tributária",
+      "data": "22/12/2026",
+      "titulo": "Informe Técnico divulga tabelas do Imposto Seletivo para documentos fiscais eletrônicos",
       "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ingresso-como-amicus-curiae-no-stf-em-acao-sobre-a-reforma-tributaria/",
-      "resumo": "Entidades buscam contribuir tecnicamente para o debate jurídico, reforçando a necessidade de segurança jurídica, previsibilidade e condições operacionais adequadas aos contribuintes A Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) e o Conselho Federal de Contabilidade (CFC) requereram ingresso "
+      "url": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/",
+      "resumo": "Documento 2026.004 apresenta códigos de classificação tributária, indicadores de situação tributária e relação de produtos sujeitos ao imposto, com orientações para o preenchimento da NF-e e da NFC-e Por Comunicação Fenacon Foi publicado em 18 de dezembro de 2026 o Informe Técnico 2026.004, versão 1.00, que divulga as tabelas necessárias à classificação e à tributação […]"
     },
     {
       "data": "21/12/2026",
@@ -160,6 +169,13 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
       "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/"
+    },
+    {
+      "data": "21/12/2026",
+      "titulo": "Fenacon e CFC solicitam ingresso como amicus curiae no STF em ação sobre a Reforma Tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ingresso-como-amicus-curiae-no-stf-em-acao-sobre-a-reforma-tributaria/",
+      "resumo": "Entidades buscam contribuir tecnicamente para o debate jurídico, reforçando a necessidade de segurança jurídica, previsibilidade e condições operacionais adequadas aos contribuintes A Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) e o Conselho Federal de Contabilidade (CFC) requereram ingresso "
     },
     {
       "data": "21/12/2026",
@@ -251,20 +267,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/",
       "resumo": "Empresas do Lucro Real podem direcionar parte do Imposto de Renda devido a fundos e projetos incentivados, respeitando os limites legais. Leia mais em https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/"
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "STF mantém cronograma da CBS e do IBS para 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/",
-      "resumo": "STF rejeita pedido de adiamento e mantém a cobrança integral da CBS e a etapa do IBS previstas para 1º de janeiro de 2027. Leia mais em https://www.contabeis.com.br/noticias/81939/stf-mantem-cronograma-da-cbs-e-do-ibs-para-2027/"
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "Teto do Simples: ministro estima impacto de até R$ 100 bi ao ano",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/",
-      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash Estimativa considera o teto de R$ 7 milhões previsto para 2029 no parecer em análise na Câmara. Limite vigente do Simples segue em R$ 4,8 milhões. Leia mais em https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/"
     }
   ],
   "nts_criticas_lucro_real": [
