@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T05:40:59-03:00",
+  "gerado_em": "2026-12-23T14:06:09-03:00",
   "versao": "2.0",
   "revisao_radar": "23 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-23T05:40:50-03:00"
+        "verificado_em": "2026-12-23T14:06:02-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-23T05:40:52-03:00"
+        "verificado_em": "2026-12-23T14:06:03-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-23T05:40:53-03:00"
+        "verificado_em": "2026-12-23T14:06:04-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-23T05:40:55-03:00"
+        "verificado_em": "2026-12-23T14:06:06-03:00"
       }
     ]
   },
@@ -93,6 +93,14 @@
   "noticias": [
     {
       "data": "23/12/2026",
+      "titulo": "Lavagem de dinheiro: saiba reconhecer os sinais de alerta na atividade contábil",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/lavagem-de-dinheiro-saiba-reconhecer-os-sinais-de-alerta/",
+      "resumo": "Conhecimento técnico e atenção às operações dos clientes ajudam a prevenir a utilização de empresas e serviços contábeis na ocultação de recursos ilícitos. Uma empresa recém-constituída que apresenta movimentação financeira incompatível com sua estrutura. Sócios que não demonstram capacidade econômica para realizar investimentos elevados. Operações financeiras sem justificativa",
+      "novo": true
+    },
+    {
+      "data": "23/12/2026",
       "titulo": "Contabilidade ganha voz no STF: Fenacon e CFC integram debate sobre a Reforma Tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/",
@@ -103,16 +111,14 @@
       "titulo": "Da guia única ao crédito tributário: a encruzilhada dos pequenos negócios na reforma tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/da-guia-unica-ao-credito-tributario-a-encruzilhada-dos-pequenos-negocios-na-reforma-tributaria/",
-      "resumo": "Embora o regime continue existindo, negócios que atendem outras empresas enfrentam alta exposição a partir de 2027; especialista detalha cinco etapas para evitar perdas financeiras Por Silvia Pimentel Mais de 76% das empresas ativas no país – o equivalente a 20,9 milhões de negócios em um universo de 27,99 milhões – pagam seus tributos por […]",
-      "novo": true
+      "resumo": "Embora o regime continue existindo, negócios que atendem outras empresas enfrentam alta exposição a partir de 2027; especialista detalha cinco etapas para evitar perdas financeiras Por Silvia Pimentel Mais de 76% das empresas ativas no país – o equivalente a 20,9 milhões de negócios em um universo de 27,99 milhões – pagam seus tributos por […]"
     },
     {
       "data": "23/12/2026",
       "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/reforma-tributaria/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros-e-servidores/",
-      "resumo": "Membros exercerão funções consultivas, preventivas, educativas, orientadoras e de instrução ética O Comitê Gestor do Imposto Sobre Bens e Serviços formalizou a instalação, durante reunião realizada por videoconferência nesta terça-feira (22/12), de sua Comissão de Ética, instituída por intermédio da Resolução CGIBS nº 21, de 30 de novembro de 2026. A Portaria CGIBS nº 15 […]",
-      "novo": true
+      "resumo": "Membros exercerão funções consultivas, preventivas, educativas, orientadoras e de instrução ética O Comitê Gestor do Imposto Sobre Bens e Serviços formalizou a instalação, durante reunião realizada por videoconferência nesta terça-feira (22/12), de sua Comissão de Ética, instituída por intermédio da Resolução CGIBS nº 21, de 30 de novembro de 2026. A Portaria CGIBS nº 15 […]"
     },
     {
       "data": "22/12/2026",
@@ -260,13 +266,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/",
       "resumo": "André Mendonça prorrogou por 90 dias a suspensão de sanções relacionadas às regras de saúde mental no trabalho; empresas continuam obrigadas a cumprir medidas preventivas. Leia mais em https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/"
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "Empresas podem destinar parte do IR a projetos sociais",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/",
-      "resumo": "Empresas do Lucro Real podem direcionar parte do Imposto de Renda devido a fundos e projetos incentivados, respeitando os limites legais. Leia mais em https://www.contabeis.com.br/noticias/81941/empresas-podem-destinar-parte-do-ir-a-projetos-sociais/"
     }
   ],
   "nts_criticas_lucro_real": [
