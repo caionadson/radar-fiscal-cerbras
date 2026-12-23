@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-22T18:17:33-03:00",
+  "gerado_em": "2026-12-22T23:00:17-03:00",
   "versao": "2.0",
   "revisao_radar": "22 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-22T18:17:26-03:00"
+        "verificado_em": "2026-12-22T23:00:06-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-22T18:17:27-03:00"
+        "verificado_em": "2026-12-22T23:00:11-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-22T18:17:28-03:00"
+        "verificado_em": "2026-12-22T23:00:12-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-22T18:17:30-03:00"
+        "verificado_em": "2026-12-22T23:00:14-03:00"
       }
     ]
   },
@@ -96,16 +96,14 @@
       "titulo": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/",
-      "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu o CFC e a Fenacon como amici curiae na Ação Direta de Inconstitucionalidade (ADI) 8.053, que trata da implementação da Reforma Tributária do Consumo. No voto de 21 de dezembro, o relator também registrou a adesão das entidades ao acordo que estabelece um prazo adicional para a adaptação ao novo sistema tributár",
-      "novo": true
+      "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu o CFC e a Fenacon como amici curiae na Ação Direta de Inconstitucionalidade (ADI) 8.053, que trata da implementação da Reforma Tributária do Consumo. No voto de 21 de dezembro, o relator também registrou a adesão das entidades ao acordo que estabelece um prazo adicional para a adaptação ao novo sistema tributár"
     },
     {
       "data": "22/12/2026",
       "titulo": "Contabilidade ganha voz no STF: Fenacon e CFC integram debate sobre a Reforma Tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/",
-      "resumo": "STF admite Fenacon e CFC em ação sobre a Reforma Tributária do Consumo. Após pedido de destaque do ministro Flávio Dino, a análise da homologação do acordo seguirá no Plenário físico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, […]",
-      "novo": true
+      "resumo": "STF admite Fenacon e CFC em ação sobre a Reforma Tributária do Consumo. Após pedido de destaque do ministro Flávio Dino, a análise da homologação do acordo seguirá no Plenário físico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, […]"
     },
     {
       "data": "22/12/2026",
