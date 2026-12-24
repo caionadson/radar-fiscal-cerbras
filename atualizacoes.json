@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T10:30:40-03:00",
+  "gerado_em": "2026-12-24T16:51:39-03:00",
   "versao": "2.0",
   "revisao_radar": "24 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-24T10:30:32-03:00"
+        "verificado_em": "2026-12-24T16:51:30-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-24T10:30:34-03:00"
+        "verificado_em": "2026-12-24T16:51:32-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-24T10:30:34-03:00"
+        "verificado_em": "2026-12-24T16:51:32-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-24T10:30:36-03:00"
+        "verificado_em": "2026-12-24T16:51:35-03:00"
       }
     ]
   },
@@ -91,6 +91,14 @@
   ],
   "novas_normas": [],
   "noticias": [
+    {
+      "data": "24/12/2026",
+      "titulo": "Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027 para testes com documentos reais",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
+      "resumo": "Receita reabre o ambiente Beta da CBS em 4 de janeiro. Confira onde simular pagamentos, testar a apuração e preparar os sistemas antes da cobrança em março. Leia mais em https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
+      "novo": true
+    },
     {
       "data": "23/12/2026",
       "titulo": "Lavagem de dinheiro: saiba reconhecer os sinais de alerta na atividade contábil",
@@ -258,13 +266,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
       "resumo": "Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/"
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "STF amplia prazo sem multas por riscos psicossociais na NR-1",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/",
-      "resumo": "André Mendonça prorrogou por 90 dias a suspensão de sanções relacionadas às regras de saúde mental no trabalho; empresas continuam obrigadas a cumprir medidas preventivas. Leia mais em https://www.contabeis.com.br/noticias/81943/stf-amplia-prazo-sem-multas-por-riscos-psicossociais-na-nr-1/"
     }
   ],
   "nts_criticas_lucro_real": [
