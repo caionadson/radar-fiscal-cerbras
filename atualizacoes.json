@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-24T16:51:39-03:00",
+  "gerado_em": "2026-12-24T21:00:08-03:00",
   "versao": "2.0",
   "revisao_radar": "24 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
-    "fontes_ok": 3,
+    "fontes_ok": 2,
     "fontes_total": 4,
     "monitoramento": [
       {
@@ -15,16 +15,16 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-24T16:51:30-03:00"
+        "verificado_em": "2026-12-24T20:59:02-03:00"
       },
       {
         "id": "rfb",
         "label": "Receita Federal — RTC",
         "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
-        "ok": true,
-        "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
-        "erro": null,
-        "verificado_em": "2026-12-24T16:51:32-03:00"
+        "ok": false,
+        "titulo_pagina": null,
+        "erro": "<urlopen error [Errno 101] Network is unreachable>",
+        "verificado_em": "2026-12-24T20:59:22-03:00"
       },
       {
         "id": "nfe",
@@ -32,8 +32,8 @@
         "url": "https://www.nfe.fazenda.gov.br",
         "ok": false,
         "titulo_pagina": null,
-        "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-24T16:51:32-03:00"
+        "erro": "<urlopen error timed out>",
+        "verificado_em": "2026-12-24T20:59:43-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-24T16:51:35-03:00"
+        "verificado_em": "2026-12-24T20:59:44-03:00"
       }
     ]
   },
@@ -96,8 +96,7 @@
       "titulo": "Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027 para testes com documentos reais",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
-      "resumo": "Receita reabre o ambiente Beta da CBS em 4 de janeiro. Confira onde simular pagamentos, testar a apuração e preparar os sistemas antes da cobrança em março. Leia mais em https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
-      "novo": true
+      "resumo": "Receita reabre o ambiente Beta da CBS em 4 de janeiro. Confira onde simular pagamentos, testar a apuração e preparar os sistemas antes da cobrança em março. Leia mais em https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/"
     },
     {
       "data": "23/12/2026",
