@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-24T21:00:08-03:00",
+  "gerado_em": "2026-12-25T02:45:35-03:00",
   "versao": "2.0",
-  "revisao_radar": "24 dez/2026",
+  "revisao_radar": "25 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-24T20:59:02-03:00"
+        "verificado_em": "2026-12-25T02:44:33-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [Errno 101] Network is unreachable>",
-        "verificado_em": "2026-12-24T20:59:22-03:00"
+        "verificado_em": "2026-12-25T02:44:53-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error timed out>",
-        "verificado_em": "2026-12-24T20:59:43-03:00"
+        "verificado_em": "2026-12-25T02:45:13-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-24T20:59:44-03:00"
+        "verificado_em": "2026-12-25T02:45:14-03:00"
       }
     ]
   },
