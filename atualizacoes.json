@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-25T10:21:17-03:00",
+  "gerado_em": "2026-12-25T16:38:48-03:00",
   "versao": "2.0",
   "revisao_radar": "25 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-25T10:21:09-03:00"
+        "verificado_em": "2026-12-25T16:38:41-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-25T10:21:11-03:00"
+        "verificado_em": "2026-12-25T16:38:43-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-25T10:21:11-03:00"
+        "verificado_em": "2026-12-25T16:38:43-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-25T10:21:13-03:00"
+        "verificado_em": "2026-12-25T16:38:45-03:00"
       }
     ]
   },
@@ -96,8 +96,7 @@
       "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
-      "resumo": "Novo leiaute do DANFE passa a apresentar IBS , CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir. Leia mais em https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
-      "novo": true
+      "resumo": "Novo leiaute do DANFE passa a apresentar IBS , CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir. Leia mais em https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/"
     },
     {
       "data": "24/12/2026",
