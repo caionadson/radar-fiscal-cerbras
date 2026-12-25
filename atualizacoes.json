@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-25T02:45:35-03:00",
+  "gerado_em": "2026-12-25T10:21:17-03:00",
   "versao": "2.0",
   "revisao_radar": "25 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
-    "fontes_ok": 2,
+    "fontes_ok": 3,
     "fontes_total": 4,
     "monitoramento": [
       {
@@ -15,16 +15,16 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-25T02:44:33-03:00"
+        "verificado_em": "2026-12-25T10:21:09-03:00"
       },
       {
         "id": "rfb",
         "label": "Receita Federal — RTC",
         "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
-        "ok": false,
-        "titulo_pagina": null,
-        "erro": "<urlopen error [Errno 101] Network is unreachable>",
-        "verificado_em": "2026-12-25T02:44:53-03:00"
+        "ok": true,
+        "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
+        "erro": null,
+        "verificado_em": "2026-12-25T10:21:11-03:00"
       },
       {
         "id": "nfe",
@@ -32,8 +32,8 @@
         "url": "https://www.nfe.fazenda.gov.br",
         "ok": false,
         "titulo_pagina": null,
-        "erro": "<urlopen error timed out>",
-        "verificado_em": "2026-12-25T02:45:13-03:00"
+        "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+        "verificado_em": "2026-12-25T10:21:11-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-25T02:45:14-03:00"
+        "verificado_em": "2026-12-25T10:21:13-03:00"
       }
     ]
   },
@@ -91,6 +91,14 @@
   ],
   "novas_normas": [],
   "noticias": [
+    {
+      "data": "25/12/2026",
+      "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
+      "resumo": "Novo leiaute do DANFE passa a apresentar IBS , CBS e Imposto Seletivo. Entenda os campos incluídos e o que empresas devem conferir. Leia mais em https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/",
+      "novo": true
+    },
     {
       "data": "24/12/2026",
       "titulo": "Receita reabre ambiente Beta da CBS em 4 de janeiro de 2027 para testes com documentos reais",
@@ -258,13 +266,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/",
       "resumo": "Contribuintes têm até 18 de dezembro para aderir à transação tributária estadual, que reduz multas e juros de débitos inscritos em dívida ativa. Leia mais em https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/"
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "Drawback dispensa habilitação extra para IBS e CBS até 2027",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/",
-      "resumo": "Ato conjunto da Receita e do Comitê Gestor do IBS permite usar ato concessório válido para suspender os tributos até junho de 2027. Leia mais em https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/"
     }
   ],
   "nts_criticas_lucro_real": [
