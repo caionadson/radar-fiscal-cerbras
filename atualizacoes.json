@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-25T20:47:20-03:00",
+  "gerado_em": "2026-12-28T02:29:40-03:00",
   "versao": "2.0",
-  "revisao_radar": "25 dez/2026",
+  "revisao_radar": "28 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-25T20:47:12-03:00"
+        "verificado_em": "2026-12-28T02:29:31-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-25T20:47:14-03:00"
+        "verificado_em": "2026-12-28T02:29:33-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-25T20:47:15-03:00"
+        "verificado_em": "2026-12-28T02:29:34-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-25T20:47:17-03:00"
+        "verificado_em": "2026-12-28T02:29:36-03:00"
       }
     ]
   },
@@ -91,6 +91,22 @@
   ],
   "novas_normas": [],
   "noticias": [
+    {
+      "data": "27/12/2026",
+      "titulo": "CNPJ baixado, inapto, nulo ou ativo? Entenda as diferenças",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
+      "resumo": "Situação cadastral indica se a inscrição da empresa está ativa, irregular ou encerrada; veja o que cada status significa e como consultar o registro. Leia mais em https://www.contabeis.com.br/noticias/81325/cnpj-baixado-inapto-nulo-ou-ativo-entenda-as-diferencas/",
+      "novo": true
+    },
+    {
+      "data": "26/12/2026",
+      "titulo": "Fechamento de caixa: 7 conferências para fazer em dezembro",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81141/fechamento-de-caixa-7-conferencias-para-fazer-em-dezembro/",
+      "resumo": "Foto: Towfiqu barbhuiya / Unsplash · Licença Unsplash Antes de encerrar 2026, empresários devem conferir saldos, recebimentos, pagamentos e estoque para identificar pendências e planejar o caixa de janeiro. Leia mais em https://www.contabeis.com.br/noticias/81141/fechamento-de-caixa-7-conferencias-para-fazer-em-dezembro/",
+      "novo": true
+    },
     {
       "data": "25/12/2026",
       "titulo": "Novo DANFE da Reforma Tributária: veja campos de IBS e CBS",
@@ -251,20 +267,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/",
       "resumo": "Foto: Kelly Sikkema / Unsplash · Licença Unsplash Nota de prestador PJ emitida em dezembro e paga em janeiro pode gerar registros em duas competências. Veja como separar IRRF, INSS e CSLL . Leia mais em https://www.contabeis.com.br/noticias/81806/efd-reinf-como-lancar-nota-de-dezembro-paga-em-janeiro/"
-    },
-    {
-      "data": "19/12/2026",
-      "titulo": "CBS 2027: empresas do mesmo setor podem pagar impostos diferentes",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/",
-      "resumo": "A alíquota da CBS será de 10,4% em 2027, mas o valor a pagar depende dos créditos, dos custos e do regime tributário de cada empresa. Leia mais em https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/"
-    },
-    {
-      "data": "18/12/2026",
-      "titulo": "Bahia encerra prazo para negociar dívidas com até 95% de desconto",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/",
-      "resumo": "Contribuintes têm até 18 de dezembro para aderir à transação tributária estadual, que reduz multas e juros de débitos inscritos em dívida ativa. Leia mais em https://www.contabeis.com.br/noticias/81944/bahia-encerra-prazo-para-negociar-dividas-com-ate-95-de-desconto/"
     }
   ],
   "nts_criticas_lucro_real": [
