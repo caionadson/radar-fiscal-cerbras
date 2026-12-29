@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-29T14:47:20-03:00",
+  "gerado_em": "2026-12-29T20:16:06-03:00",
   "versao": "2.0",
   "revisao_radar": "29 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-29T14:47:10-03:00"
+        "verificado_em": "2026-12-29T20:15:57-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-29T14:47:12-03:00"
+        "verificado_em": "2026-12-29T20:15:59-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-29T14:47:13-03:00"
+        "verificado_em": "2026-12-29T20:15:59-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-29T14:47:16-03:00"
+        "verificado_em": "2026-12-29T20:16:02-03:00"
       }
     ]
   },
@@ -93,19 +93,25 @@
   "noticias": [
     {
       "data": "29/12/2026",
+      "titulo": "Fenacon e CFC solicitam ajustes em normas após adiamento da Reforma Tributária",
+      "fonte": "FENACON",
+      "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ajustes-em-normas-apos-adiamento-da-reforma-tributaria/",
+      "resumo": "Entidades apresentam propostas para adequar a regulamentação ao novo calendário da Reforma Tributária e pedem definições ainda em dezembro sobre estoques e retenções na fonte.",
+      "novo": true
+    },
+    {
+      "data": "29/12/2026",
       "titulo": "Crédito para empresas: opções para reforçar o caixa em 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81543/credito-para-empresas-opcoes-para-reforcar-o-caixa-em-2027/",
-      "resumo": "Conheça linhas como Pronampe , ProCred 360 e BNDES, além de alternativas bancárias para financiar o capital de giro no início de 2027. Leia mais em https://www.contabeis.com.br/noticias/81543/credito-para-empresas-opcoes-para-reforcar-o-caixa-em-2027/",
-      "novo": true
+      "resumo": "Conheça linhas como Pronampe , ProCred 360 e BNDES, além de alternativas bancárias para financiar o capital de giro no início de 2027. Leia mais em https://www.contabeis.com.br/noticias/81543/credito-para-empresas-opcoes-para-reforcar-o-caixa-em-2027/"
     },
     {
       "data": "29/12/2026",
       "titulo": "Tributos, impostos, taxas e contribuições: saiba o que muda de um para outro",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81459/tributos-impostos-taxas-e-contribuicoes-saiba-o-que-muda-de-um-para-outro/",
-      "resumo": "Impostos, taxas e contribuições fazem parte do sistema tributário brasileiro, mas têm regras diferentes. Entenda os conceitos, conheça exemplos e veja o que muda com a Reforma Tributária . Leia mais em https://www.contabeis.com.br/noticias/81459/tributos-impostos-taxas-e-contribuicoes-saiba-o-que-muda-de-um-para-outro/",
-      "novo": true
+      "resumo": "Impostos, taxas e contribuições fazem parte do sistema tributário brasileiro, mas têm regras diferentes. Entenda os conceitos, conheça exemplos e veja o que muda com a Reforma Tributária . Leia mais em https://www.contabeis.com.br/noticias/81459/tributos-impostos-taxas-e-contribuicoes-saiba-o-que-muda-de-um-para-outro/"
     },
     {
       "data": "28/12/2026",
@@ -260,13 +266,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais/",
       "resumo": "A NFS-e Digi foi criada para atender às particularidades das plataformas e dos prestadores de serviços digitais, permitindo o processamento de grandes volumes de operações e o atendimento às exigências da Reforma Tributária do Consumo A Secretaria-Executiva do Comitê Gestor da Nota Fiscal de Serviço Eletrônica de Padrão Nacional (SE/CGNFS-e) publica a Nota Técnica nº […]"
-    },
-    {
-      "data": "20/12/2026",
-      "titulo": "IBS e CBS por fora: como recalcular preço e margem",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
-      "resumo": "Veja como calcular IBS e CBS por fora, simular o preço final e medir a perda de margem quando a empresa mantém o valor cobrado do cliente. Leia mais em https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/"
     }
   ],
   "nts_criticas_lucro_real": [
