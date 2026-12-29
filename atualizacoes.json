@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-28T12:56:12-03:00",
+  "gerado_em": "2026-12-28T21:34:06-03:00",
   "versao": "2.0",
   "revisao_radar": "28 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-28T12:56:03-03:00"
+        "verificado_em": "2026-12-28T21:33:55-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-28T12:56:05-03:00"
+        "verificado_em": "2026-12-28T21:33:58-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-28T12:56:06-03:00"
+        "verificado_em": "2026-12-28T21:33:58-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-28T12:56:08-03:00"
+        "verificado_em": "2026-12-28T21:34:01-03:00"
       }
     ]
   },
@@ -93,11 +93,18 @@
   "noticias": [
     {
       "data": "28/12/2026",
+      "titulo": "Certidão negativa: importância e como emitir",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81544/certidao-negativa-importancia-e-como-emitir/",
+      "resumo": "Saiba para que serve a certidão negativa de débitos, quando ela é exigida e como emitir o documento para a empresa. Leia mais em https://www.contabeis.com.br/noticias/81544/certidao-negativa-importancia-e-como-emitir/",
+      "novo": true
+    },
+    {
+      "data": "28/12/2026",
       "titulo": "Vai se aposentar em 2027? O maior erro pode estar nos seus documentos!",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81296/vai-se-aposentar-em-2027-o-maior-erro-pode-estar-nos-seus-documentos/",
-      "resumo": "Vai pedir aposentadoria em 2027? Veja quais documentos e períodos de contribuição conferir para evitar problemas na análise do INSS . Leia mais em https://www.contabeis.com.br/noticias/81296/vai-se-aposentar-em-2027-o-maior-erro-pode-estar-nos-seus-documentos/",
-      "novo": true
+      "resumo": "Vai pedir aposentadoria em 2027? Veja quais documentos e períodos de contribuição conferir para evitar problemas na análise do INSS . Leia mais em https://www.contabeis.com.br/noticias/81296/vai-se-aposentar-em-2027-o-maior-erro-pode-estar-nos-seus-documentos/"
     },
     {
       "data": "27/12/2026",
@@ -259,13 +266,6 @@
       "fonte": "CFC",
       "url": "https://cfc.org.br/noticias/prestacao-de-contas-do-pepc-referente-a-2026-sera-realizada-em-fevereiro-de-2027/",
       "resumo": "Profissionais da contabilidade sujeitos ao cumprimento do Programa deverão apresentar as informações relativas às atividades de educação profissional continuada desenvolvidas ao longo de 2026. O Conselho Federal de Contabilidade (CFC) informa que o período para a prestação de contas do Programa de Educação Profissional Continuada (PEPC), referente ao exercício de 2026, será de "
-    },
-    {
-      "data": "19/12/2026",
-      "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/",
-      "resumo": "O Conselho Federal de Contabilidade (CFC) publicou novas orientações técnicas sobre a Reforma Tributária, esclarecendo dúvidas acerca dos aspectos contábeis relacionados ao Imposto sobre Bens e Serviços (IBS) e à Contribuição Social sobre Bens e Serviços (CBS) nas operações de seguros, resseguros, previdência complementar aberta, capitalização e intermediação sujeitas ao regime"
     }
   ],
   "nts_criticas_lucro_real": [
