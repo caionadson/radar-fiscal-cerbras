@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-29T06:16:13-03:00",
+  "gerado_em": "2026-12-29T14:47:20-03:00",
   "versao": "2.0",
   "revisao_radar": "29 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-29T06:16:06-03:00"
+        "verificado_em": "2026-12-29T14:47:10-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-29T06:16:08-03:00"
+        "verificado_em": "2026-12-29T14:47:12-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-29T06:16:08-03:00"
+        "verificado_em": "2026-12-29T14:47:13-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-29T06:16:10-03:00"
+        "verificado_em": "2026-12-29T14:47:16-03:00"
       }
     ]
   },
@@ -91,6 +91,22 @@
   ],
   "novas_normas": [],
   "noticias": [
+    {
+      "data": "29/12/2026",
+      "titulo": "Crédito para empresas: opções para reforçar o caixa em 2027",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81543/credito-para-empresas-opcoes-para-reforcar-o-caixa-em-2027/",
+      "resumo": "Conheça linhas como Pronampe , ProCred 360 e BNDES, além de alternativas bancárias para financiar o capital de giro no início de 2027. Leia mais em https://www.contabeis.com.br/noticias/81543/credito-para-empresas-opcoes-para-reforcar-o-caixa-em-2027/",
+      "novo": true
+    },
+    {
+      "data": "29/12/2026",
+      "titulo": "Tributos, impostos, taxas e contribuições: saiba o que muda de um para outro",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81459/tributos-impostos-taxas-e-contribuicoes-saiba-o-que-muda-de-um-para-outro/",
+      "resumo": "Impostos, taxas e contribuições fazem parte do sistema tributário brasileiro, mas têm regras diferentes. Entenda os conceitos, conheça exemplos e veja o que muda com a Reforma Tributária . Leia mais em https://www.contabeis.com.br/noticias/81459/tributos-impostos-taxas-e-contribuicoes-saiba-o-que-muda-de-um-para-outro/",
+      "novo": true
+    },
     {
       "data": "28/12/2026",
       "titulo": "Certidão negativa: importância e como emitir",
@@ -251,20 +267,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/",
       "resumo": "Veja como calcular IBS e CBS por fora, simular o preço final e medir a perda de margem quando a empresa mantém o valor cobrado do cliente. Leia mais em https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/"
-    },
-    {
-      "data": "19/12/2026",
-      "titulo": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
-      "resumo": "O Conselho Federal de Contabilidade (CFC) e a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) apoiam o acordo institucional que prevê a ampliação do prazo de preparação para a implementação da Reforma Tributária do Consumo, com o adiamento do início de seus efeitos para 1º de março de 2027."
-    },
-    {
-      "data": "19/12/2026",
-      "titulo": "Prestação de contas do PEPC referente a 2026 será realizada em fevereiro de 2027",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/prestacao-de-contas-do-pepc-referente-a-2026-sera-realizada-em-fevereiro-de-2027/",
-      "resumo": "Profissionais da contabilidade sujeitos ao cumprimento do Programa deverão apresentar as informações relativas às atividades de educação profissional continuada desenvolvidas ao longo de 2026. O Conselho Federal de Contabilidade (CFC) informa que o período para a prestação de contas do Programa de Educação Profissional Continuada (PEPC), referente ao exercício de 2026, será de "
     }
   ],
   "nts_criticas_lucro_real": [
