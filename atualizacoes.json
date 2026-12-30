@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-29T20:16:06-03:00",
+  "gerado_em": "2026-12-30T02:38:02-03:00",
   "versao": "2.0",
-  "revisao_radar": "29 dez/2026",
+  "revisao_radar": "30 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-29T20:15:57-03:00"
+        "verificado_em": "2026-12-30T02:37:55-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-29T20:15:59-03:00"
+        "verificado_em": "2026-12-30T02:37:57-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-29T20:15:59-03:00"
+        "verificado_em": "2026-12-30T02:37:57-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-29T20:16:02-03:00"
+        "verificado_em": "2026-12-30T02:37:59-03:00"
       }
     ]
   },
@@ -96,8 +96,7 @@
       "titulo": "Fenacon e CFC solicitam ajustes em normas após adiamento da Reforma Tributária",
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ajustes-em-normas-apos-adiamento-da-reforma-tributaria/",
-      "resumo": "Entidades apresentam propostas para adequar a regulamentação ao novo calendário da Reforma Tributária e pedem definições ainda em dezembro sobre estoques e retenções na fonte.",
-      "novo": true
+      "resumo": "Entidades apresentam propostas para adequar a regulamentação ao novo calendário da Reforma Tributária e pedem definições ainda em dezembro sobre estoques e retenções na fonte."
     },
     {
       "data": "29/12/2026",
