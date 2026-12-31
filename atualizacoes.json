@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-30T17:36:52-03:00",
+  "gerado_em": "2026-12-30T23:18:56-03:00",
   "versao": "2.0",
   "revisao_radar": "30 dez/2026",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-30T17:36:46-03:00"
+        "verificado_em": "2026-12-30T23:18:48-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-30T17:36:47-03:00"
+        "verificado_em": "2026-12-30T23:18:49-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-30T17:36:47-03:00"
+        "verificado_em": "2026-12-30T23:18:50-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-30T17:36:49-03:00"
+        "verificado_em": "2026-12-30T23:18:52-03:00"
       }
     ]
   },
@@ -96,16 +96,14 @@
       "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
-      "resumo": "Saiba para que serve o XML da NF-e, quanto tempo o arquivo deve ser guardado e quais são as obrigações das empresas. Leia mais em https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
-      "novo": true
+      "resumo": "Saiba para que serve o XML da NF-e, quanto tempo o arquivo deve ser guardado e quais são as obrigações das empresas. Leia mais em https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/"
     },
     {
       "data": "30/12/2026",
       "titulo": "Nota fiscal: veja o que muda para empresas em 2027",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
-      "resumo": "Reforma Tributária altera prazos e exigências para emissão de notas fiscais. Veja o que empresas devem revisar antes da virada do ano. Leia mais em https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
-      "novo": true
+      "resumo": "Reforma Tributária altera prazos e exigências para emissão de notas fiscais. Veja o que empresas devem revisar antes da virada do ano. Leia mais em https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/"
     },
     {
       "data": "29/12/2026",
