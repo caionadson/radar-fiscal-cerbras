@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-31T09:01:04-03:00",
+  "gerado_em": "2026-12-31T16:46:11-03:00",
   "versao": "2.0",
   "revisao_radar": "31 dez/2026",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
-    "fontes_ok": 2,
+    "fontes_ok": 3,
     "fontes_total": 4,
     "monitoramento": [
       {
@@ -15,16 +15,16 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-31T09:00:00-03:00"
+        "verificado_em": "2026-12-31T16:46:02-03:00"
       },
       {
         "id": "rfb",
         "label": "Receita Federal — RTC",
         "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo",
-        "ok": false,
-        "titulo_pagina": null,
-        "erro": "<urlopen error [Errno 101] Network is unreachable>",
-        "verificado_em": "2026-12-31T09:00:20-03:00"
+        "ok": true,
+        "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
+        "erro": null,
+        "verificado_em": "2026-12-31T16:46:04-03:00"
       },
       {
         "id": "nfe",
@@ -32,8 +32,8 @@
         "url": "https://www.nfe.fazenda.gov.br",
         "ok": false,
         "titulo_pagina": null,
-        "erro": "<urlopen error timed out>",
-        "verificado_em": "2026-12-31T09:00:40-03:00"
+        "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
+        "verificado_em": "2026-12-31T16:46:05-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-31T09:00:42-03:00"
+        "verificado_em": "2026-12-31T16:46:07-03:00"
       }
     ]
   },
@@ -91,6 +91,22 @@
   ],
   "novas_normas": [],
   "noticias": [
+    {
+      "data": "31/12/2026",
+      "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+      "fonte": "CFC",
+      "url": "https://cfc.org.br/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial/",
+      "resumo": "Iniciativa reúne tecnologia, conhecimento técnico e colaboração institucional para esclarecer dúvidas dos profissionais da contabilidade sobre as novas regras tributárias. Receita Federal e o Conselho Federal de Contabilidade (CFC), em parceria com a Fenacon e o Sebrae, avançam nas ações de orientação sobre a Reforma Tributária do Consumo com a disponibilização de uma nova plat",
+      "novo": true
+    },
+    {
+      "data": "31/12/2026",
+      "titulo": "Resolução CGSN nº 200 mantém tabelas do Simples até fevereiro e confirma fim do regime de caixa em janeiro",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/82031/resolucao-cgsn-no-200-mantem-tabelas-do-simples-ate-fevereiro-e-confirma-fim-do-regime-de-caixa-em-janeiro/",
+      "resumo": "Resolução CGSN nº 200 mantém as tabelas do Simples em janeiro e fevereiro de 2027. Confira quando termina o regime de caixa e o que muda para o IBS e a CBS . Leia mais em https://www.contabeis.com.br/noticias/82031/resolucao-cgsn-no-200-mantem-tabelas-do-simples-ate-fevereiro-e-confirma-fim-do-regime-de-caixa-em-janeiro/",
+      "novo": true
+    },
     {
       "data": "30/12/2026",
       "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
@@ -251,20 +267,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
       "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/"
-    },
-    {
-      "data": "21/12/2026",
-      "titulo": "Fenacon e CFC solicitam ingresso como amicus curiae no STF em ação sobre a Reforma Tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ingresso-como-amicus-curiae-no-stf-em-acao-sobre-a-reforma-tributaria/",
-      "resumo": "Entidades buscam contribuir tecnicamente para o debate jurídico, reforçando a necessidade de segurança jurídica, previsibilidade e condições operacionais adequadas aos contribuintes A Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) e o Conselho Federal de Contabilidade (CFC) requereram ingresso "
-    },
-    {
-      "data": "21/12/2026",
-      "titulo": "Fenacon e CFC reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
-      "resumo": "A Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Fenacon) e o Conselho Federal de Contabilidade (CFC) apoiam o acordo institucional que prevê a ampliação do prazo de preparação para a implementação da Reforma Tributária do Consumo, com o adiamento do início de seus efeitos para 1º […]"
     }
   ],
   "nts_criticas_lucro_real": [
