@@ -1,7 +1,7 @@
 {
-  "gerado_em": "2026-12-31T22:16:50-03:00",
+  "gerado_em": "2027-01-01T06:29:25-03:00",
   "versao": "2.0",
-  "revisao_radar": "31 dez/2026",
+  "revisao_radar": "01 jan/2027",
   "automacao": {
     "origem": "github_actions",
     "status_ia": "fallback_erro_api",
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2026-12-31T22:16:40-03:00"
+        "verificado_em": "2027-01-01T06:29:19-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2026-12-31T22:16:42-03:00"
+        "verificado_em": "2027-01-01T06:29:20-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2026-12-31T22:16:43-03:00"
+        "verificado_em": "2027-01-01T06:29:21-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2026-12-31T22:16:45-03:00"
+        "verificado_em": "2027-01-01T06:29:23-03:00"
       }
     ]
   },
@@ -104,6 +104,86 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/82031/resolucao-cgsn-no-200-mantem-tabelas-do-simples-ate-fevereiro-e-confirma-fim-do-regime-de-caixa-em-janeiro/",
       "resumo": "Resolução CGSN nº 200 mantém as tabelas do Simples em janeiro e fevereiro de 2027. Confira quando termina o regime de caixa e o que muda para o IBS e a CBS . Leia mais em https://www.contabeis.com.br/noticias/82031/resolucao-cgsn-no-200-mantem-tabelas-do-simples-ate-fevereiro-e-confirma-fim-do-regime-de-caixa-em-janeiro/"
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Marcel Fernandes da Silva é o novo coordenador de tributos indiretos da Mars",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/como-anda-o-mercado/marcel-fernandes-da-silva-coordenador-tributos-indiretos-mars/",
+      "resumo": "Profissional está há 15 anos na dona de M&M’s e Pedigree e era analista fiscal sênior O post Marcel Fernandes da Silva é o novo coordenador de tributos indiretos da Mars apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "A neutralidade no IVA europeu e no IBS/CBS: 27 argumentos em diálogo",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/neutralidade-iva-europeu-ibs-cbs/",
+      "resumo": "Eurico Santi analisa o estudo de José Casalta Nabais e Fábio Pallaretti Calcini sobre a neutralidade e diz com quais argumentos concorda, com quais não concorda e por quê. O post A neutralidade no IVA europeu e no IBS/CBS: 27 argumentos em diálogo apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "IBS/CBS: veja o que estabelecem os 26 atos e portarias publicados pelo Fisco em dezembro",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/iva/atos-conjuntos-cbs-ibs-dezembro-2026/",
+      "resumo": "Receita Federal e Comitê Gestor do IBS detalharam regras para importação, imóveis, notas fiscais, split payment e créditos presumidos. Leia o resumo de cada norma O post IBS/CBS: veja o que estabelecem os 26 atos e portarias publicados pelo Fisco em dezembro apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Cescon Barrieu promove Fernanda Stoeckli e Raphael Penteado a sócios da área tributária",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/como-anda-o-mercado/fernanda-stoeckli-raphael-penteado-socios-tributario-cescon-barrieu/",
+      "resumo": "Advogados atuam em consultoria tributária, com foco em óleo, gás e energia e em tributos sobre o consumo. O escritório passa a ter 93 sócios. O post Cescon Barrieu promove Fernanda Stoeckli e Raphael Penteado a sócios da área tributária apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Recusou, perdeu, devolveu: as notas que mudam em 1º de janeiro",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/opiniao/recusa-mercadoria-nota-fiscal-ajuste-sinief-49/",
+      "resumo": "Cliente que recusa parte da carga passa a emitir a nota. Na recusa total, se o cliente não se manifestar em 90 dias, a venda é considerada concretizada. O post Recusou, perdeu, devolveu: as notas que mudam em 1º de janeiro apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Fisco define alíquotas de IBS e CBS para 2027 em operações específicas",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/aliquotas-ibs-cbs-2027-operacoes-especificas/",
+      "resumo": "Ato conjunto traz percentuais para serviços financeiros, FGTS e imóveis e redução de 39,7% nas compras públicas. O post Fisco define alíquotas de IBS e CBS para 2027 em operações específicas apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Receita e Comitê Gestor prorrogam regras do Programa Nacional de Conformidade Tributária até fevereiro de 2027",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/programa-nacional-conformidade-tributaria-fevereiro-2027/",
+      "resumo": "Ato conjunto mantém as regras de 2026 em janeiro e fevereiro e dá até 28.fev.2027 para corrigir inconsistências. O post Receita e Comitê Gestor prorrogam regras do Programa Nacional de Conformidade Tributária até fevereiro de 2027 apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Sara Souza Paiva é a nova coordenadora fiscal da Fini",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/como-anda-o-mercado/sara-souza-paiva-coordenadora-fiscal-fini/",
+      "resumo": "Profissional está há 5 anos na fabricante de doces e era especialista fiscal desde 2023 O post Sara Souza Paiva é a nova coordenadora fiscal da Fini apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Carta do CEO: Para as empresas, 2027 já começou",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/carta-do-ceo-revista-8a-edicao/",
+      "resumo": "Na carta do CEO da 8ª edição da Revista, Lucas Ribeiro trata da alíquota da CBS, do novo Congresso e do efeito do crédito financeiro sobre os contratos das empresas O post Carta do CEO: Para as empresas, 2027 já começou apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "CFO da Tele Sena compartilha estratégia para a reforma tributária na nova edição da Revista",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/carta-do-editor-revista-8a-edicao/",
+      "resumo": "Na carta do editor, Douglas Rodrigues apresenta a 8ª edição, com a CFO da Liderança Capitalização, do Grupo Silvio Santos, na capa e entrevistas de Riachuelo, Electrolux e M. Dias Branco O post CFO da Tele Sena compartilha estratégia para a reforma tributária na nova edição da Revista apareceu primeiro em Portal Reforma Tributária .",
+      "novo": true
     },
     {
       "data": "30/12/2026",
@@ -195,76 +275,6 @@
       "fonte": "FENACON",
       "url": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/",
       "resumo": "STF admite Fenacon e CFC em ação sobre a Reforma Tributária do Consumo. Após pedido de destaque do ministro Flávio Dino, a análise da homologação do acordo seguirá no Plenário físico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, […]"
-    },
-    {
-      "data": "23/12/2026",
-      "titulo": "Da guia única ao crédito tributário: a encruzilhada dos pequenos negócios na reforma tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/da-guia-unica-ao-credito-tributario-a-encruzilhada-dos-pequenos-negocios-na-reforma-tributaria/",
-      "resumo": "Embora o regime continue existindo, negócios que atendem outras empresas enfrentam alta exposição a partir de 2027; especialista detalha cinco etapas para evitar perdas financeiras Por Silvia Pimentel Mais de 76% das empresas ativas no país – o equivalente a 20,9 milhões de negócios em um universo de 27,99 milhões – pagam seus tributos por […]"
-    },
-    {
-      "data": "23/12/2026",
-      "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros-e-servidores/",
-      "resumo": "Membros exercerão funções consultivas, preventivas, educativas, orientadoras e de instrução ética O Comitê Gestor do Imposto Sobre Bens e Serviços formalizou a instalação, durante reunião realizada por videoconferência nesta terça-feira (22/12), de sua Comissão de Ética, instituída por intermédio da Resolução CGIBS nº 21, de 30 de novembro de 2026. A Portaria CGIBS nº 15 […]"
-    },
-    {
-      "data": "22/12/2026",
-      "titulo": "Contabilidade ganha voz no STF: CFC e Fenacon integram debate sobre a Reforma Tributária",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/stf-admite-cfc-e-fenacon-em-acao-sobre-a-reforma-tributaria/",
-      "resumo": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu o CFC e a Fenacon como amici curiae na Ação Direta de Inconstitucionalidade (ADI) 8.053, que trata da implementação da Reforma Tributária do Consumo. No voto de 21 de dezembro, o relator também registrou a adesão das entidades ao acordo que estabelece um prazo adicional para a adaptação ao novo sistema tributár"
-    },
-    {
-      "data": "22/12/2026",
-      "titulo": "Reforma Tributária: cobrança dos novos tributos começa em 1º de março de 2027; Fenacon e CFC reforçam atuação no STF",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/reforma-tributaria-cobranca-dos-novos-tributos-comeca-em-1o-de-marco-de-2027-fenacon-e-cfc-reforcam-atuacao-no-stf/",
-      "resumo": "Decisão homologa acordo que amplia o prazo de adaptação dos contribuintes ao novo sistema tributário. Entidades buscam contribuir tecnicamente para o debate jurídico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou, nesta segunda-feira (21/12), o acordo que estabelece o dia 1º de março de 2027 como marco temporal excepcional, único e improrrogável para […]"
-    },
-    {
-      "data": "22/12/2026",
-      "titulo": "Adiamento da Reforma Tributária não deve interromper preparação das empresas, afirma diretor da Fenacon",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/adiamento-da-reforma-tributaria-nao-deve-interromper-preparacao-das-empresas-afirma-diretor-da-fenacon/",
-      "resumo": "Em entrevista ao Jornal do Comércio, Wilson Gimenez Junior comentou a negociação com o STF e os desafios operacionais da transição tributária O diretor técnico da Fenacon, Wilson Gimenez Junior, concedeu entrevista ao Jornal do Comércio, do Rio Grande do Sul, sobre a possibilidade de o Supremo Tribunal Federal (STF) homologar o acordo que prevê […]"
-    },
-    {
-      "data": "22/12/2026",
-      "titulo": "Férias coletivas: regras, prazos e pagamento previstos na CLT",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/",
-      "resumo": "Entenda quem pode entrar em férias coletivas, os prazos de comunicação, como funciona o pagamento e quais regras a empresa deve cumprir. Leia mais em https://www.contabeis.com.br/noticias/81301/ferias-coletivas-regras-prazos-e-pagamento-previstos-na-clt/"
-    },
-    {
-      "data": "22/12/2026",
-      "titulo": "Informe Técnico divulga tabelas do Imposto Seletivo para documentos fiscais eletrônicos",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/",
-      "resumo": "Documento 2026.004 apresenta códigos de classificação tributária, indicadores de situação tributária e relação de produtos sujeitos ao imposto, com orientações para o preenchimento da NF-e e da NFC-e Por Comunicação Fenacon Foi publicado em 18 de dezembro de 2026 o Informe Técnico 2026.004, versão 1.00, que divulga as tabelas necessárias à classificação e à tributação […]"
-    },
-    {
-      "data": "21/12/2026",
-      "titulo": "Toffoli homologa acordo e adia cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo para 1º de março",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/",
-      "resumo": "Decisão de Dias Toffoli fixa 1º de março de 2027 para a nova cobrança e mantém as regras atuais em janeiro e fevereiro. O acordo segue para exame do Plenário. Leia mais em https://www.contabeis.com.br/noticias/81977/toffoli-homologa-acordo-e-adia-cobranca-da-cbs-das-novas-aliquotas-do-ibs-e-do-imposto-seletivo-para-1o-de-marco/"
-    },
-    {
-      "data": "21/12/2026",
-      "titulo": "Balanço de 2026: mudanças que afetam empresas e trabalhadores",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/",
-      "resumo": "Veja as principais mudanças tributárias e trabalhistas de 2026, do IR zero até R$ 5 mil à adaptação à reforma tributária e às regras para 2027. Leia mais em https://www.contabeis.com.br/noticias/80369/balanco-de-2026-mudancas-que-afetam-empresas-e-trabalhadores/"
-    },
-    {
-      "data": "21/12/2026",
-      "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
-      "fonte": "Portal Contábeis",
-      "url": "https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/",
-      "resumo": "Foto: Daniel Dan / Unsplash · Licença Unsplash O prazo da segunda parcela do 13º salário terminou em 20 de dezembro. Veja como conferir o pagamento, cobrar a empresa e registrar uma denúncia. Leia mais em https://www.contabeis.com.br/noticias/81347/nao-recebi-o-13o-salario-em-2026-o-que-fazer-apos-o-prazo/"
     }
   ],
   "nts_criticas_lucro_real": [
