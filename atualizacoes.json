@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2027-01-01T06:29:25-03:00",
+  "gerado_em": "2027-01-01T14:59:14-03:00",
   "versao": "2.0",
   "revisao_radar": "01 jan/2027",
   "automacao": {
@@ -15,7 +15,7 @@
         "ok": true,
         "titulo_pagina": "Portal da Reforma Tributária - Notícias, artigos e estudos",
         "erro": null,
-        "verificado_em": "2027-01-01T06:29:19-03:00"
+        "verificado_em": "2027-01-01T14:59:07-03:00"
       },
       {
         "id": "rfb",
@@ -24,7 +24,7 @@
         "ok": true,
         "titulo_pagina": "Programa da Reforma Tributária do Consumo — Receita Federal",
         "erro": null,
-        "verificado_em": "2027-01-01T06:29:20-03:00"
+        "verificado_em": "2027-01-01T14:59:09-03:00"
       },
       {
         "id": "nfe",
@@ -33,7 +33,7 @@
         "ok": false,
         "titulo_pagina": null,
         "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.",
-        "verificado_em": "2027-01-01T06:29:21-03:00"
+        "verificado_em": "2027-01-01T14:59:09-03:00"
       },
       {
         "id": "cfc",
@@ -42,7 +42,7 @@
         "ok": true,
         "titulo_pagina": "::Conselho Federal de Contabilidade:: |",
         "erro": null,
-        "verificado_em": "2027-01-01T06:29:23-03:00"
+        "verificado_em": "2027-01-01T14:59:11-03:00"
       }
     ]
   },
@@ -92,6 +92,22 @@
   "novas_normas": [],
   "noticias": [
     {
+      "data": "01/01/2027",
+      "titulo": "Contabilidade consultiva: o que é e como funciona na prática",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81461/contabilidade-consultiva-o-que-e-e-como-funciona-na-pratica/",
+      "resumo": "Entenda como funciona a contabilidade consultiva, quais serviços envolve e como o contador utiliza dados financeiros para orientar empresas. Leia mais em https://www.contabeis.com.br/noticias/81461/contabilidade-consultiva-o-que-e-e-como-funciona-na-pratica/",
+      "novo": true
+    },
+    {
+      "data": "01/01/2027",
+      "titulo": "Carreira contábil em 2027: áreas em alta e principais desafios",
+      "fonte": "Portal Contábeis",
+      "url": "https://www.contabeis.com.br/noticias/81299/carreira-contabil-em-2027-areas-em-alta-e-principais-desafios/",
+      "resumo": "Reforma Tributária , inteligência artificial e uso de dados devem transformar a carreira contábil em 2027; veja oportunidades e competências exigidas. Leia mais em https://www.contabeis.com.br/noticias/81299/carreira-contabil-em-2027-areas-em-alta-e-principais-desafios/",
+      "novo": true
+    },
+    {
       "data": "31/12/2026",
       "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
       "fonte": "CFC",
@@ -107,86 +123,6 @@
     },
     {
       "data": "30/12/2026",
-      "titulo": "Marcel Fernandes da Silva é o novo coordenador de tributos indiretos da Mars",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/como-anda-o-mercado/marcel-fernandes-da-silva-coordenador-tributos-indiretos-mars/",
-      "resumo": "Profissional está há 15 anos na dona de M&M’s e Pedigree e era analista fiscal sênior O post Marcel Fernandes da Silva é o novo coordenador de tributos indiretos da Mars apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "30/12/2026",
-      "titulo": "A neutralidade no IVA europeu e no IBS/CBS: 27 argumentos em diálogo",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/neutralidade-iva-europeu-ibs-cbs/",
-      "resumo": "Eurico Santi analisa o estudo de José Casalta Nabais e Fábio Pallaretti Calcini sobre a neutralidade e diz com quais argumentos concorda, com quais não concorda e por quê. O post A neutralidade no IVA europeu e no IBS/CBS: 27 argumentos em diálogo apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "30/12/2026",
-      "titulo": "IBS/CBS: veja o que estabelecem os 26 atos e portarias publicados pelo Fisco em dezembro",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/iva/atos-conjuntos-cbs-ibs-dezembro-2026/",
-      "resumo": "Receita Federal e Comitê Gestor do IBS detalharam regras para importação, imóveis, notas fiscais, split payment e créditos presumidos. Leia o resumo de cada norma O post IBS/CBS: veja o que estabelecem os 26 atos e portarias publicados pelo Fisco em dezembro apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "30/12/2026",
-      "titulo": "Cescon Barrieu promove Fernanda Stoeckli e Raphael Penteado a sócios da área tributária",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/como-anda-o-mercado/fernanda-stoeckli-raphael-penteado-socios-tributario-cescon-barrieu/",
-      "resumo": "Advogados atuam em consultoria tributária, com foco em óleo, gás e energia e em tributos sobre o consumo. O escritório passa a ter 93 sócios. O post Cescon Barrieu promove Fernanda Stoeckli e Raphael Penteado a sócios da área tributária apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "30/12/2026",
-      "titulo": "Recusou, perdeu, devolveu: as notas que mudam em 1º de janeiro",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/opiniao/recusa-mercadoria-nota-fiscal-ajuste-sinief-49/",
-      "resumo": "Cliente que recusa parte da carga passa a emitir a nota. Na recusa total, se o cliente não se manifestar em 90 dias, a venda é considerada concretizada. O post Recusou, perdeu, devolveu: as notas que mudam em 1º de janeiro apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "30/12/2026",
-      "titulo": "Fisco define alíquotas de IBS e CBS para 2027 em operações específicas",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/aliquotas-ibs-cbs-2027-operacoes-especificas/",
-      "resumo": "Ato conjunto traz percentuais para serviços financeiros, FGTS e imóveis e redução de 39,7% nas compras públicas. O post Fisco define alíquotas de IBS e CBS para 2027 em operações específicas apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "30/12/2026",
-      "titulo": "Receita e Comitê Gestor prorrogam regras do Programa Nacional de Conformidade Tributária até fevereiro de 2027",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/programa-nacional-conformidade-tributaria-fevereiro-2027/",
-      "resumo": "Ato conjunto mantém as regras de 2026 em janeiro e fevereiro e dá até 28.fev.2027 para corrigir inconsistências. O post Receita e Comitê Gestor prorrogam regras do Programa Nacional de Conformidade Tributária até fevereiro de 2027 apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "30/12/2026",
-      "titulo": "Sara Souza Paiva é a nova coordenadora fiscal da Fini",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/como-anda-o-mercado/sara-souza-paiva-coordenadora-fiscal-fini/",
-      "resumo": "Profissional está há 5 anos na fabricante de doces e era especialista fiscal desde 2023 O post Sara Souza Paiva é a nova coordenadora fiscal da Fini apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "30/12/2026",
-      "titulo": "Carta do CEO: Para as empresas, 2027 já começou",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/carta-do-ceo-revista-8a-edicao/",
-      "resumo": "Na carta do CEO da 8ª edição da Revista, Lucas Ribeiro trata da alíquota da CBS, do novo Congresso e do efeito do crédito financeiro sobre os contratos das empresas O post Carta do CEO: Para as empresas, 2027 já começou apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "30/12/2026",
-      "titulo": "CFO da Tele Sena compartilha estratégia para a reforma tributária na nova edição da Revista",
-      "fonte": "Portal da Reforma Tributária",
-      "url": "https://www.reformatributaria.com/carta-do-editor-revista-8a-edicao/",
-      "resumo": "Na carta do editor, Douglas Rodrigues apresenta a 8ª edição, com a CFO da Liderança Capitalização, do Grupo Silvio Santos, na capa e entrevistas de Riachuelo, Electrolux e M. Dias Branco O post CFO da Tele Sena compartilha estratégia para a reforma tributária na nova edição da Revista apareceu primeiro em Portal Reforma Tributária .",
-      "novo": true
-    },
-    {
-      "data": "30/12/2026",
       "titulo": "XML da nota fiscal: entenda o que é e por que armazenar",
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81327/xml-da-nota-fiscal-entenda-o-que-e-e-por-que-armazenar/",
@@ -198,6 +134,76 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/",
       "resumo": "Reforma Tributária altera prazos e exigências para emissão de notas fiscais. Veja o que empresas devem revisar antes da virada do ano. Leia mais em https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/"
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Marcel Fernandes da Silva é o novo coordenador de tributos indiretos da Mars",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/como-anda-o-mercado/marcel-fernandes-da-silva-coordenador-tributos-indiretos-mars/",
+      "resumo": "Profissional está há 15 anos na dona de M&M’s e Pedigree e era analista fiscal sênior O post Marcel Fernandes da Silva é o novo coordenador de tributos indiretos da Mars apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "A neutralidade no IVA europeu e no IBS/CBS: 27 argumentos em diálogo",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/neutralidade-iva-europeu-ibs-cbs/",
+      "resumo": "Eurico Santi analisa o estudo de José Casalta Nabais e Fábio Pallaretti Calcini sobre a neutralidade e diz com quais argumentos concorda, com quais não concorda e por quê. O post A neutralidade no IVA europeu e no IBS/CBS: 27 argumentos em diálogo apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "IBS/CBS: veja o que estabelecem os 26 atos e portarias publicados pelo Fisco em dezembro",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/iva/atos-conjuntos-cbs-ibs-dezembro-2026/",
+      "resumo": "Receita Federal e Comitê Gestor do IBS detalharam regras para importação, imóveis, notas fiscais, split payment e créditos presumidos. Leia o resumo de cada norma O post IBS/CBS: veja o que estabelecem os 26 atos e portarias publicados pelo Fisco em dezembro apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Cescon Barrieu promove Fernanda Stoeckli e Raphael Penteado a sócios da área tributária",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/como-anda-o-mercado/fernanda-stoeckli-raphael-penteado-socios-tributario-cescon-barrieu/",
+      "resumo": "Advogados atuam em consultoria tributária, com foco em óleo, gás e energia e em tributos sobre o consumo. O escritório passa a ter 93 sócios. O post Cescon Barrieu promove Fernanda Stoeckli e Raphael Penteado a sócios da área tributária apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Recusou, perdeu, devolveu: as notas que mudam em 1º de janeiro",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/opiniao/recusa-mercadoria-nota-fiscal-ajuste-sinief-49/",
+      "resumo": "Cliente que recusa parte da carga passa a emitir a nota. Na recusa total, se o cliente não se manifestar em 90 dias, a venda é considerada concretizada. O post Recusou, perdeu, devolveu: as notas que mudam em 1º de janeiro apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Fisco define alíquotas de IBS e CBS para 2027 em operações específicas",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/aliquotas-ibs-cbs-2027-operacoes-especificas/",
+      "resumo": "Ato conjunto traz percentuais para serviços financeiros, FGTS e imóveis e redução de 39,7% nas compras públicas. O post Fisco define alíquotas de IBS e CBS para 2027 em operações específicas apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Receita e Comitê Gestor prorrogam regras do Programa Nacional de Conformidade Tributária até fevereiro de 2027",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/programa-nacional-conformidade-tributaria-fevereiro-2027/",
+      "resumo": "Ato conjunto mantém as regras de 2026 em janeiro e fevereiro e dá até 28.fev.2027 para corrigir inconsistências. O post Receita e Comitê Gestor prorrogam regras do Programa Nacional de Conformidade Tributária até fevereiro de 2027 apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Sara Souza Paiva é a nova coordenadora fiscal da Fini",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/como-anda-o-mercado/sara-souza-paiva-coordenadora-fiscal-fini/",
+      "resumo": "Profissional está há 5 anos na fabricante de doces e era especialista fiscal desde 2023 O post Sara Souza Paiva é a nova coordenadora fiscal da Fini apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "Carta do CEO: Para as empresas, 2027 já começou",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/carta-do-ceo-revista-8a-edicao/",
+      "resumo": "Na carta do CEO da 8ª edição da Revista, Lucas Ribeiro trata da alíquota da CBS, do novo Congresso e do efeito do crédito financeiro sobre os contratos das empresas O post Carta do CEO: Para as empresas, 2027 já começou apareceu primeiro em Portal Reforma Tributária ."
+    },
+    {
+      "data": "30/12/2026",
+      "titulo": "CFO da Tele Sena compartilha estratégia para a reforma tributária na nova edição da Revista",
+      "fonte": "Portal da Reforma Tributária",
+      "url": "https://www.reformatributaria.com/carta-do-editor-revista-8a-edicao/",
+      "resumo": "Na carta do editor, Douglas Rodrigues apresenta a 8ª edição, com a CFO da Liderança Capitalização, do Grupo Silvio Santos, na capa e entrevistas de Riachuelo, Electrolux e M. Dias Branco O post CFO da Tele Sena compartilha estratégia para a reforma tributária na nova edição da Revista apareceu primeiro em Portal Reforma Tributária ."
     },
     {
       "data": "29/12/2026",
@@ -261,20 +267,6 @@
       "fonte": "Portal Contábeis",
       "url": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/",
       "resumo": "Receita reabre o ambiente Beta da CBS em 4 de janeiro. Confira onde simular pagamentos, testar a apuração e preparar os sistemas antes da cobrança em março. Leia mais em https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/"
-    },
-    {
-      "data": "23/12/2026",
-      "titulo": "Lavagem de dinheiro: saiba reconhecer os sinais de alerta na atividade contábil",
-      "fonte": "CFC",
-      "url": "https://cfc.org.br/noticias/lavagem-de-dinheiro-saiba-reconhecer-os-sinais-de-alerta/",
-      "resumo": "Conhecimento técnico e atenção às operações dos clientes ajudam a prevenir a utilização de empresas e serviços contábeis na ocultação de recursos ilícitos. Uma empresa recém-constituída que apresenta movimentação financeira incompatível com sua estrutura. Sócios que não demonstram capacidade econômica para realizar investimentos elevados. Operações financeiras sem justificativa"
-    },
-    {
-      "data": "23/12/2026",
-      "titulo": "Contabilidade ganha voz no STF: Fenacon e CFC integram debate sobre a Reforma Tributária",
-      "fonte": "FENACON",
-      "url": "https://fenacon.org.br/noticias/stf-admite-fenacon-e-cfc-em-acao-sobre-a-reforma-tributaria-do-consumo/",
-      "resumo": "STF admite Fenacon e CFC em ação sobre a Reforma Tributária do Consumo. Após pedido de destaque do ministro Flávio Dino, a análise da homologação do acordo seguirá no Plenário físico O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), admitiu a Federação Nacional das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, […]"
     }
   ],
   "nts_criticas_lucro_real": [
